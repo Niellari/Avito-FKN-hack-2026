@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "repository": "streetsoulZIP/FKN-hack",
+  "backend": "github_issues",
+  "title_prefix": "[FKN-EXP]",
+  "issue_form": ".github/ISSUE_TEMPLATE/experiment.yml",
+  "card_template": "experiments/CARD_TEMPLATE.md",
+  "statuses": {
+    "QUEUE": {"terminal": false, "issue_state": "open"},
+    "RUNNING": {"terminal": false, "issue_state": "open"},
+    "BLOCKED": {"terminal": false, "issue_state": "open"},
+    "DONE": {"terminal": true, "issue_state": "closed", "state_reason": "completed"},
+    "STOPPED": {"terminal": true, "issue_state": "closed", "state_reason": "not_planned"}
+  },
+  "search": {
+    "all": "repo:streetsoulZIP/FKN-hack is:issue in:title \"[FKN-EXP]\"",
+    "active": "repo:streetsoulZIP/FKN-hack is:issue is:open in:title \"[FKN-EXP]\"",
+    "recent_terminal": "repo:streetsoulZIP/FKN-hack is:issue is:closed in:title \"[FKN-EXP]\" sort:updated-desc"
+  },
+  "access": {
+    "read_write": "personal GitHub account or Codex GitHub connector",
+    "shared_secret_allowed": false
+  }
+}
