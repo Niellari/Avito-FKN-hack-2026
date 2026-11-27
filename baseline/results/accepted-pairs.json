@@ -9,6 +9,12 @@
       "primary_result": "solutions/llm_baseline/results/1bd202c2-64bb-478b-90f4-b09a7a0b6aa0.json"
     },
     {
+      "pair": "1-2",
+      "input": "baseline/countertests/1-2.in",
+      "origin": "solutions/llm_baseline/countertests/1-2.in",
+      "primary_result": "solutions/llm_baseline/results/febf6f5d-7b6c-4b6f-865e-322b2de1f2c5.json"
+    },
+    {
       "pair": "2-1",
       "input": "baseline/countertests/2-1.in",
       "origin": "solutions/common_cpp_set/countertests/2-1.in",
@@ -37,6 +43,12 @@
       "input": "baseline/countertests/4-1.in",
       "origin": "manual baseline",
       "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "4-2",
+      "input": "baseline/countertests/4-2.in",
+      "origin": "solutions/llm_baseline/countertests/4-2.in",
+      "primary_result": "solutions/llm_baseline/results/febf6f5d-7b6c-4b6f-865e-322b2de1f2c5.json"
     },
     {
       "pair": "4-3",

@@ -15,6 +15,8 @@
 
 | 2026-11-28 | [Перебор турнирных очков](2026-11-28-tournament-enumeration.md) | [#6](https://github.com/streetsoulZIP/FKN-hack/issues/6) | две пары официально приняты | 70 новых допустимых случаев выявили `7-3` и `7-4`; `7-5` осталась открытой | [`solutions/tournament_enumeration/`](../solutions/tournament_enumeration/README.md) |
 
+| 2026-11-28 | [Прямая LLM-генерация Python-входов](2026-11-28-python-llm-wave.md) | [#3](https://github.com/streetsoulZIP/FKN-hack/issues/3) | две пары официально приняты | Восемь вызовов дали `1-2` и `4-2`; затем нужен прицельный поиск | [`solutions/llm_baseline/`](../solutions/llm_baseline/README.md) |
+
 ## Как добавить
 
 1. Создайте или получите claim на карточку `[FKN-EXP]`.

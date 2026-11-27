@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T233740Z-1-5-59ebd8f2",
+  "pair": "1-5",
+  "source_hashes": {
+    "statement": "a29657f6dacb5d3a33e0d3cdc45bf3ebd2ea1e4c17375d4288c34a0f0afc50cb",
+    "reference": "079efdbfdf35e832fcf70bf27bad2814e95d40ad64e7660e654e4a99bf5459ce",
+    "wrong": "680dcef09193c7c88ac113e85e072ce366da1153a50f81d66334fca470593bd6"
+  },
+  "model": "Qwen/Qwen3-Coder-Next",
+  "replay": false,
+  "actual_api_calls": 1,
+  "seed": null,
+  "limits": {
+    "rounds": 1,
+    "max_candidates_per_call": 8,
+    "max_input_bytes": 131072,
+    "confirmations": 2,
+    "max_completion_tokens": 4096,
+    "program_timeout_seconds": 3.0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "response_sha256": "dd60e9049dd4880edaf85cb4f2bd4b634fa11ae76f6c04cbe3c676d72d678351",
+      "elapsed_seconds": 37.558771299998625,
+      "usage": {
+        "prompt_tokens": 1752,
+        "total_tokens": 5601,
+        "completion_tokens": 3849,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 1072,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "candidates": [
+        {
+          "candidate": 1,
+          "sha256": "856c2a94b4fff23b28b59059a0048463e4b429a70bf65480074c65df8deff31b",
+          "verdict": "INVALID_INPUT",
+          "detail": "число 1: допустимый диапазон 1..1000000",
+          "reference_status": "not_run",
+          "wrong_status": null
+        },
+        {
+          "candidate": 2,
+          "sha256": "e80fea1e5c2bec77b582f381bfa7555869d68601624b9e205593b87597081109",
+          "verdict": "INVALID_INPUT",
+          "detail": "число 1: допустимый диапазон 1..1000000",
+          "reference_status": "not_run",
+          "wrong_status": null
+        },
+        {
+          "candidate": 3,
+          "sha256": "8ad32199085cf62004ec6c332051c45a08ebf7857a857443c6292d0de899f4d0",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 4,
+          "sha256": "6906839ed5cc4c84cc5b9879b623507dd471d0eda2e09585e384f800cc87050e",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 5,
+          "sha256": "9dbe181560d94e49005a6e8f3295319ad2e10f188263219c6b5f436b8710a0c6",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 6,
+          "sha256": "1b2256f70f542f469a1231db9b76b55cada5607021abeec28cdf6416c5216914",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 7,
+          "sha256": "f64e8b77479ab2be379ec9f06e19767f9e80499f021eca461fa2fbc9c6b0347e",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 8,
+          "sha256": "1dd2db4947b6e98989bf0abeb4479b85a7c1138361a46358f4644a39f82f0afe",
+          "verdict": "INVALID_INPUT",
+          "detail": "число 1: допустимый диапазон 1..1000000",
+          "reference_status": "not_run",
+          "wrong_status": null
+        }
+      ]
+    }
+  ],
+  "status": "not_found",
+  "verdict": null,
+  "candidate_sha256": null
+}

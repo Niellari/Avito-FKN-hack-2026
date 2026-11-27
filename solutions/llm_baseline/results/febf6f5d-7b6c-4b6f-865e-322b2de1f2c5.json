@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-27T23:34:27.573490+00:00",
+  "archive": {
+    "workspace": "solutions/llm_baseline",
+    "archive": "solutions/llm_baseline/submission.zip",
+    "sha256": "37ba64d9cf0f5bf0d8dcc2fd158b9c88383648a914cf77cf451c95b2cc26871b",
+    "countertests": [
+      "1-1.in",
+      "1-2.in",
+      "4-2.in"
+    ]
+  },
+  "submission_id": "febf6f5d-7b6c-4b6f-865e-322b2de1f2c5",
+  "summary": {
+    "total_hacks": 3
+  },
+  "response": {
+    "results": {
+      "1-1": "HACKED",
+      "1-2": "HACKED",
+      "4-2": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "febf6f5d-7b6c-4b6f-865e-322b2de1f2c5"
+  }
+}

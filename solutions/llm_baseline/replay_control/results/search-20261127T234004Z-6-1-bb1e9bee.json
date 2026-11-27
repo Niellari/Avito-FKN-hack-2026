@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T234004Z-6-1-bb1e9bee",
+  "pair": "6-1",
+  "source_hashes": {
+    "statement": "839bacea006efc303b4ebca9d9c09fa57e57d9182bd83e59a9a0c4894fdb5142",
+    "reference": "62fd0c8d2e28a5d4cbfef7e6a92fe4ae2a0bd55682fa28da014f0d4a3b41a5b6",
+    "wrong": "19c7b9ffe212967ac849fa2de259e872fcde888132337aa4dabef47d31d48576"
+  },
+  "model": null,
+  "replay": true,
+  "actual_api_calls": 0,
+  "seed": null,
+  "limits": {
+    "rounds": 1,
+    "max_candidates_per_call": 8,
+    "max_input_bytes": 131072,
+    "confirmations": 2,
+    "max_completion_tokens": 2048,
+    "program_timeout_seconds": 3.0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "response_sha256": "b5f6340568bf4d5c647aeef3de7242627ecba4be71ab636de920eb66f150e728",
+      "elapsed_seconds": 0.0,
+      "usage": {},
+      "candidates": [
+        {
+          "candidate": 1,
+          "sha256": "4beebcb6bed26a6cc2374128e10522ec306f979b0e603c25eda4cce778c99eda",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 2,
+          "sha256": "648cbf6aa9c3feadd86daa0119aff37232d5250b6ac2a7dfc28937050ebbb88c",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 3,
+          "sha256": "44b7c59699346c56cdab0389ca76cab14209a1b26e7466dcb763694bdfaae816",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 4,
+          "sha256": "86ec9a01470d514b0e2928d16056b8b692c139e404035fdd2d0735eb17a953a2",
+          "verdict": "SAME",
+          "detail": "ответы совпадают",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        }
+      ]
+    }
+  ],
+  "status": "not_found",
+  "verdict": null,
+  "candidate_sha256": null
+}

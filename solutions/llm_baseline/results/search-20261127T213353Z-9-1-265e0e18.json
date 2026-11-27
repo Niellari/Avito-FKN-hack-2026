@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T213353Z-9-1-265e0e18",
+  "pair": "9-1",
+  "source_hashes": {
+    "statement": "23b1a75f01a5f5d825094d316bcd6d153cf7d2675167880ecc35a391520c9eb7",
+    "reference": "fccf877dcee38b30b298dedac1d044a4c0797b6f75e889ea90acaba44c3269ef",
+    "wrong": "5b3588e064578c5a7dbd2af4795e6b0b9a66abd89f2d8fc62e62033fb39c4c9c"
+  },
+  "model": "Qwen/Qwen3-Coder-Next",
+  "replay": false,
+  "actual_api_calls": 1,
+  "seed": null,
+  "limits": {
+    "rounds": 1,
+    "max_candidates_per_call": 8,
+    "max_input_bytes": 131072,
+    "confirmations": 2,
+    "max_completion_tokens": 2048,
+    "program_timeout_seconds": 3.0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "response_sha256": "0cf081b97065b76cde090bdc0efc5b5cdf506d8db7b5146cee6dfe695108c2f5",
+      "elapsed_seconds": 25.7069330000013,
+      "usage": {
+        "prompt_tokens": 1108,
+        "total_tokens": 3156,
+        "completion_tokens": 2048,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 1072,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "candidates": [
+        {
+          "candidate": 1,
+          "sha256": "44ff3889ab724cedc0ac99fd1cb35eb4855e87dcce1028dd1a01afc9d042d389",
+          "verdict": "SAME",
+          "detail": "Outputs are equal",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 2,
+          "sha256": "ca8eaa74165b8695c458dace182f995c0fb36ed5a7a45fb8a3b0cf080ff6fa1d",
+          "verdict": "SAME",
+          "detail": "Outputs are equal",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 3,
+          "sha256": "ae02810569543b7d8c8b01261d397320bce0e2e36cc96fbe525c059583fa6072",
+          "verdict": "SAME",
+          "detail": "Outputs are equal",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 4,
+          "sha256": "ad0fadf63cc7cd779ce475e345bf4063565b63a3c2efef1eebc89790aaa6acba",
+          "verdict": "SAME",
+          "detail": "Outputs are equal",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        },
+        {
+          "candidate": 5,
+          "sha256": "a6e2b7a040683432de03a18fd8a1939a2fdf82585b364bfc874bdd4095c4cae1",
+          "verdict": "SAME",
+          "detail": "Outputs are equal",
+          "reference_status": "ok",
+          "wrong_status": "ok"
+        }
+      ]
+    }
+  ],
+  "status": "not_found",
+  "verdict": null,
+  "candidate_sha256": null
+}
