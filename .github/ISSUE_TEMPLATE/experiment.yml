@@ -1,0 +1,46 @@
+name: Эксперимент
+description: Добавить эксперимент в общий реестр до начала содержательной работы
+title: "[FKN-EXP][QUEUE] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        До запуска проверьте открытые и завершённые карточки `[FKN-EXP]`. Одинаковая гипотеза на тех же данных — дубликат даже при другом названии.
+  - type: textarea
+    id: question
+    attributes:
+      label: Проверяемый вопрос
+      description: Одна гипотеза или сравнение, способное изменить решение команды.
+      placeholder: "Если ..., то метрика/исход ... по сравнению с ..."
+    validations:
+      required: true
+  - type: textarea
+    id: duplicate_check
+    attributes:
+      label: Проверка дублей
+      description: Ссылки на близкие карточки и существенное отличие; если их нет, напишите «не найдено».
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: План до запуска
+      description: Задачи/данные, исключения, версия кода, метод, baseline, метрика с единицей и критерий решения.
+    validations:
+      required: true
+  - type: textarea
+    id: coordination
+    attributes:
+      label: Приоритет, ресурсы и зависимости
+      description: Priority P0–P3, ожидаемая длительность/ресурсы, зависимости и связанные эксперименты.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safeguards
+    attributes:
+      label: Перед созданием
+      options:
+        - label: Я просмотрел активные и близкие завершённые `[FKN-EXP]` Issues.
+          required: true
+        - label: Карточка не содержит токенов, паролей, подписанных URL или официальных исходников задач.
+          required: true
