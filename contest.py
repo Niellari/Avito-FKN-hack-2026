@@ -134,9 +134,13 @@ def validate_archive(path: Path, countertests: Path) -> list[str]:
             archive.read(name) != sources[name] for name in names
         )
         if archive_is_stale:
+            try:
+                workspace = countertests.parent.relative_to(ROOT).as_posix()
+                rebuild = f'python contest.py prepare --workspace "{workspace}"'
+            except ValueError:
+                rebuild = "rebuild submission.zip from the current countertests"
             raise ContestError(
-                "Archive is out of sync with baseline/countertests. "
-                "Run: python baseline/build_submission.py"
+                f"Archive is out of sync with {countertests}. Run: {rebuild}"
             )
     return sorted(names)
 
