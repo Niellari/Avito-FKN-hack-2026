@@ -31,6 +31,18 @@
 
 Ключ сохраняется в игнорируемом каталоге `.secrets/` и не должен попадать в Git, логи или сообщения команды.
 
+## Живой реестр экспериментов
+
+Перед предложением или запуском эксперимента откройте
+[`experiments/README.md`](experiments/README.md): GitHub Issues с префиксом
+`[FKN-EXP]` показывают, что ожидает исполнителя, что уже выполняется, что
+заблокировано и какие результаты получены. Новая гипотеза регистрируется до запуска,
+а результат — в рамках той же работы. Это предотвращает параллельное повторение
+одного и того же эксперимента разными участниками и агентами.
+
+[Открыть живую доску](https://github.com/streetsoulZIP/FKN-hack/issues?q=is%3Aissue+in%3Atitle+%22%5BFKN-EXP%5D%22) ·
+[создать эксперимент](https://github.com/streetsoulZIP/FKN-hack/issues/new?template=experiment.yml)
+
 ## Куда идти с конкретной задачей
 
 | Нужно | Документ или каталог |
@@ -38,6 +50,7 @@
 | Быстро понять правила и метрику | [`docs/hackathon.md`](docs/hackathon.md) |
 | Понять текущий контур решения | [`docs/architecture.md`](docs/architecture.md) |
 | Начать работу в команде | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| Проверить или занять эксперимент | [`experiments/`](experiments/README.md) |
 | Посмотреть или оформить исследование | [`research/`](research/README.md) |
 | Сравнить baseline и будущие решения | [`solutions/`](solutions/README.md) |
 | Запустить текущий baseline | [`baseline/`](baseline/README.md) |
