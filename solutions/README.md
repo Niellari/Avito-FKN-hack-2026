@@ -5,6 +5,7 @@
 | Вариант | Подход | Покрытие | Официальный результат | Статус |
 |---|---|---|---:|---|
 | [`baseline`](../baseline/README.md) | ручной анализ + малые направленные входы | задачи 4 и 5, Python | 5 / 50 | работает, ограниченный |
+| [`llm_baseline`](llm_baseline/README.md) | Qwen3-Coder-Next + структурированные кандидаты + differential runner | Python; C++ при наличии компилятора | 1 / 50 | работает; подтверждено на паре `1-1` |
 
 Официальный результат baseline подтверждён снимком [`baseline/results/progress.json`](../baseline/results/progress.json) от 27 ноября 2026 года.
 
