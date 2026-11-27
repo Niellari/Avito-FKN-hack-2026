@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-27T23:06:53.533057+00:00",
+  "archive": {
+    "workspace": "solutions/common_cpp_set",
+    "archive": "solutions/common_cpp_set/submission.zip",
+    "sha256": "45a1410feffc2394898c0cfe70d1e7fd9ad5d2e3ca327002b485b1728fc65d18",
+    "countertests": [
+      "2-1.in",
+      "2-2.in",
+      "2-3.in",
+      "2-4.in",
+      "8-1.in"
+    ]
+  },
+  "submission_id": "c311eb7e-a417-48af-93a9-2468543b6a1d",
+  "summary": {
+    "total_hacks": 5
+  },
+  "response": {
+    "results": {
+      "2-1": "HACKED",
+      "2-2": "HACKED",
+      "2-3": "HACKED",
+      "2-4": "HACKED",
+      "8-1": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "c311eb7e-a417-48af-93a9-2468543b6a1d"
+  }
+}

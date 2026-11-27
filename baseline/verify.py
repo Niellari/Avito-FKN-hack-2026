@@ -1,46 +1,54 @@
+"""Recheck saved baseline inputs against the documented contract and both programs."""
+
 from pathlib import Path
-import subprocess
 import sys
+
+from checks import ValidatingRunner
+from core import BaselineError, load_target
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PROBLEMS = ROOT / "official" / "problems"
-TESTS = Path(__file__).resolve().parent / "countertests"
-
+HERE = Path(__file__).resolve().parent
 EXPECTED = {
-    "4-1": ("2", "1"),
-    "4-3": ("1", "2"),
-    "5-1": ("1440", "0"),
-    "5-2": ("1", "10"),
-    "5-3": ("1410", "0"),
+    "1-1": (b"3 1", b"2 1"),
+    "4-1": (b"2", b"1"),
+    "4-3": (b"1", b"2"),
+    "5-1": (b"1440", b"0"),
+    "5-2": (b"1", b"10"),
+    "5-3": (b"1410", b"0"),
 }
 
 
-def run(source: Path, test_input: bytes) -> str:
-    result = subprocess.run(
-        [sys.executable, str(source)],
-        input=test_input,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        timeout=3,
-        check=True,
-    )
-    return result.stdout.decode().strip()
-
-
-def main() -> None:
-    for test_path in sorted(TESTS.glob("*.in")):
-        problem, wrong = test_path.stem.split("-")
-        test_input = test_path.read_bytes()
-        correct_output = run(PROBLEMS / problem / f"{problem}-correct.py", test_input)
-        wrong_output = run(PROBLEMS / problem / f"{problem}-{wrong}.py", test_input)
-        expected_correct, expected_wrong = EXPECTED[test_path.stem]
-
-        assert correct_output == expected_correct, (test_path.name, correct_output)
-        assert wrong_output == expected_wrong, (test_path.name, wrong_output)
-        assert correct_output != wrong_output
-        print(f"{test_path.name}: reference={correct_output}, wrong={wrong_output}")
+def main() -> int:
+    tests = sorted((HERE / "countertests").glob("*.in"))
+    if not tests:
+        print("Тестовые входы не найдены", file=sys.stderr)
+        return 1
+    runner = ValidatingRunner(HERE / ".runs" / "cache")
+    for path in tests:
+        try:
+            problem, wrong = (int(part) for part in path.stem.split("-", 1))
+            target = load_target(ROOT / "official" / "problems", problem, wrong)
+            value = path.read_bytes()
+            first = runner.check(target, value)
+            second = runner.check(target, value)
+        except (BaselineError, ValueError, OSError) as error:
+            print(f"{path.name}: ошибка проверки: {error}", file=sys.stderr)
+            return 1
+        if not first.accepted or first.verdict != second.verdict or not second.accepted:
+            print(f"{path.name}: {first.verdict} / {second.verdict}: {first.detail}", file=sys.stderr)
+            return 1
+        if first.reference.stdout != second.reference.stdout or first.wrong.stdout != second.wrong.stdout:
+            print(f"{path.name}: нестабильный результат", file=sys.stderr)
+            return 1
+        if path.stem in EXPECTED:
+            expected = EXPECTED[path.stem]
+            if (first.reference.stdout.strip(), first.wrong.stdout.strip()) != expected:
+                print(f"{path.name}: результат изменился", file=sys.stderr)
+                return 1
+        print(f"{path.name}: допустимый вход, {first.verdict}, повтор подтверждён")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

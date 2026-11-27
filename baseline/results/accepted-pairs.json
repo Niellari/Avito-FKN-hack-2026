@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "official_snapshot": "baseline/results/progress.json",
+  "pairs": [
+    {
+      "pair": "1-1",
+      "input": "baseline/countertests/1-1.in",
+      "origin": "solutions/llm_baseline/countertests/1-1.in",
+      "primary_result": "solutions/llm_baseline/results/1bd202c2-64bb-478b-90f4-b09a7a0b6aa0.json"
+    },
+    {
+      "pair": "2-1",
+      "input": "baseline/countertests/2-1.in",
+      "origin": "solutions/common_cpp_set/countertests/2-1.in",
+      "primary_result": "solutions/common_cpp_set/results/c311eb7e-a417-48af-93a9-2468543b6a1d.json"
+    },
+    {
+      "pair": "2-2",
+      "input": "baseline/countertests/2-2.in",
+      "origin": "solutions/common_cpp_set/countertests/2-2.in",
+      "primary_result": "solutions/common_cpp_set/results/c311eb7e-a417-48af-93a9-2468543b6a1d.json"
+    },
+    {
+      "pair": "2-3",
+      "input": "baseline/countertests/2-3.in",
+      "origin": "solutions/common_cpp_set/countertests/2-3.in",
+      "primary_result": "solutions/common_cpp_set/results/c311eb7e-a417-48af-93a9-2468543b6a1d.json"
+    },
+    {
+      "pair": "2-4",
+      "input": "baseline/countertests/2-4.in",
+      "origin": "solutions/common_cpp_set/countertests/2-4.in",
+      "primary_result": "solutions/common_cpp_set/results/c311eb7e-a417-48af-93a9-2468543b6a1d.json"
+    },
+    {
+      "pair": "4-1",
+      "input": "baseline/countertests/4-1.in",
+      "origin": "manual baseline",
+      "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "4-3",
+      "input": "baseline/countertests/4-3.in",
+      "origin": "manual baseline",
+      "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "5-1",
+      "input": "baseline/countertests/5-1.in",
+      "origin": "manual baseline",
+      "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "5-2",
+      "input": "baseline/countertests/5-2.in",
+      "origin": "manual baseline",
+      "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "5-3",
+      "input": "baseline/countertests/5-3.in",
+      "origin": "manual baseline",
+      "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "7-1",
+      "input": "baseline/countertests/7-1.in",
+      "origin": "solutions/common_cpp_set/countertests/7-1.in",
+      "primary_result": "solutions/common_cpp_set/results/a1a26ab6-d2f9-46a9-9254-541503c38ec6.json"
+    },
+    {
+      "pair": "7-2",
+      "input": "baseline/countertests/7-2.in",
+      "origin": "solutions/common_cpp_set/countertests/7-2.in",
+      "primary_result": "solutions/common_cpp_set/results/a1a26ab6-d2f9-46a9-9254-541503c38ec6.json"
+    },
+    {
+      "pair": "8-1",
+      "input": "baseline/countertests/8-1.in",
+      "origin": "solutions/common_cpp_set/countertests/8-1.in",
+      "primary_result": "solutions/common_cpp_set/results/c311eb7e-a417-48af-93a9-2468543b6a1d.json"
+    }
+  ]
+}

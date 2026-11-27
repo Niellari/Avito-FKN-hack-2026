@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "pair": "7-1",
+  "source_hashes": {
+    "statement": "407c28e1120bdf51209fc2ed821aa1c3a0a5f3458999b40de63bb82b40133cfb",
+    "reference": "c717dad42d845dd1fb1db583a54d8838240cdb7ca722c13e207d77896c94f435",
+    "wrong": "0101522be26f139f6466ddaf158a13b632fcf586c8362bdb66594e93cb2cf81f"
+  },
+  "compiler": "cl.exe",
+  "candidate_set_sha256": "286f8ca1a9a96aebf99338bd2c7c76be93bc20d7705ad5960b78d4e10936d92e",
+  "seed": null,
+  "candidates": [
+    {
+      "candidate": 1,
+      "sha256": "5d90ef7fc0d040fd56a1e48697cfa99e0dfaf4fd803aefefc3b5053ec1d36aea",
+      "bytes": 4,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 2,
+      "sha256": "59c118e1b1cf764838f57f79e2cdc27ef3f230769cf58331fdf20f321d7e42ba",
+      "bytes": 6,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 3,
+      "sha256": "3c5b54a75e483fd7863419c9c44f76601871d171c02a7a1e7490efaf809bd1da",
+      "bytes": 6,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 4,
+      "sha256": "d11131a9ea7fb5e2359f862236a68874a6e50facb33287f6d9813dad9a9cfb72",
+      "bytes": 8,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 5,
+      "sha256": "4740e7dbe2cb3352dc899730445fa3e91373b2016d5d3c467de8f63cc6c4939f",
+      "bytes": 8,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 6,
+      "sha256": "ac6a402648c5637636d889d1645ee55c74bf2dea0a596936b373d4101dc21d77",
+      "bytes": 8,
+      "verdict": "WA",
+      "detail": "таблица не прошла checker",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 7,
+      "sha256": "8d3caa7a341d7759f7bdf5c12310b90c32c775c9f03650b54b471e764da245be",
+      "bytes": 10,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 8,
+      "sha256": "a8b2c9613ca40d35a33fb09ed109e743f3fe8d25e7de00c2d9b4248f64cad653",
+      "bytes": 10,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 9,
+      "sha256": "2fd701b8a31d896eb5cbe34b5fd2a5cf54640f7798699a302bcd2f204b4402b6",
+      "bytes": 10,
+      "verdict": "WA",
+      "detail": "таблица не прошла checker",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 10,
+      "sha256": "f059816b37e4f38bcf132dac42fb9f7cc3a8db5916c24dfe919083ccfc4c1814",
+      "bytes": 10,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 11,
+      "sha256": "939a6d1d30b50560e7f926515d4afd95a9ff2c4c260d01c9aa892dc7a8b6ce5c",
+      "bytes": 12,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 12,
+      "sha256": "342f4e8859e66fb6e59cb8789ba7aed1d0f9f2f09e32c8793d73339b1e903efc",
+      "bytes": 12,
+      "verdict": "SAME",
+      "detail": "обе таблицы допустимы",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 13,
+      "sha256": "8f78cdaeefd4100d6a566fcbb9b994a3f3e74c89e4e7aca0932b6997f44899f3",
+      "bytes": 12,
+      "verdict": "WA",
+      "detail": "таблица не прошла checker",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 14,
+      "sha256": "2b5fbac5b2baf027c48aae00ad00131ef2718d6193f5dbc7b4b19c91dd013320",
+      "bytes": 14,
+      "verdict": "WA",
+      "detail": "таблица не прошла checker",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 15,
+      "sha256": "29238dbcdad1120217a64320f893c59430530d301876b32ec45bbbd4fe69a75d",
+      "bytes": 26,
+      "verdict": "WA",
+      "detail": "таблица не прошла checker",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 16,
+      "sha256": "ff2c7a0448b06ec9054c822bb317e9c534ef2d31f731f1a9c3686285411d07d8",
+      "bytes": 337,
+      "verdict": "WA",
+      "detail": "таблица не прошла checker",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    }
+  ],
+  "saved_input": "solutions/common_cpp_set/countertests/7-1.in"
+}

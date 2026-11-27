@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T231421Z-2-5-40a3fab1",
+  "pair": "2-5",
+  "source_hashes": {
+    "statement": "0b6786afc24eba52caaf4cb1970e7133ef9731e1a25ed6a134c376ea7669a72a",
+    "reference": "8574f764a39af739c573d818eaaa298821d818d88cfe04f78cf4ae854c6e19a1",
+    "wrong": "ab109d2c6092f87504c1ccc5beb8141ab8d074643952703ea37b28f434f807e9"
+  },
+  "model": "Qwen/Qwen3-Coder-Next",
+  "replay": false,
+  "actual_api_calls": 1,
+  "seed": null,
+  "limits": {
+    "rounds": 1,
+    "max_candidates_per_call": 8,
+    "max_input_bytes": 131072,
+    "confirmations": 2,
+    "max_completion_tokens": 2048,
+    "program_timeout_seconds": 3.0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "response_sha256": "081be5755db36de14b2de4ca9d1695288c67ca3866534dffbc50e1a35b82934c",
+      "elapsed_seconds": 23.40370769999572,
+      "usage": {
+        "prompt_tokens": 922,
+        "total_tokens": 2970,
+        "completion_tokens": 2048,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "candidates": []
+    }
+  ],
+  "status": "not_found",
+  "verdict": null,
+  "candidate_sha256": null
+}

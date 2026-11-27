@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "pair": "2-3",
+  "source_hashes": {
+    "statement": "0b6786afc24eba52caaf4cb1970e7133ef9731e1a25ed6a134c376ea7669a72a",
+    "reference": "8574f764a39af739c573d818eaaa298821d818d88cfe04f78cf4ae854c6e19a1",
+    "wrong": "add45fe53a237232cefa44915dd0d7bee834d4929d5f78bf9439c45b218fc21c"
+  },
+  "compiler": "cl.exe",
+  "candidate_set_sha256": "3d35f289c8d2ec9d07cd70ce87b482a9a54d3955c0aae531464191bb099b7974",
+  "seed": null,
+  "candidates": [
+    {
+      "candidate": 1,
+      "sha256": "ad0fadf63cc7cd779ce475e345bf4063565b63a3c2efef1eebc89790aaa6acba",
+      "bytes": 4,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 2,
+      "sha256": "e1799a325686d59e370ceb604fe5cfc38e5622b46fc9ebef2847feff47334f2a",
+      "bytes": 13,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 3,
+      "sha256": "aebe29bb1252201385cc92ddf5dbd8c682d2ca4885f42322ed684c07404f5ae8",
+      "bytes": 13,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 4,
+      "sha256": "c30aa4709fd674a4be6b64073deae9ada68c772df7786dd00d155c1b8b1e40ca",
+      "bytes": 22,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 5,
+      "sha256": "4a9a8c8029ce67640ee5b34386cab357fe3ba233ddf705a320ce45df5792d56e",
+      "bytes": 21,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 6,
+      "sha256": "09b41fcf43064a087774c2d16d611511376487385558b177954568b5809b0a36",
+      "bytes": 20,
+      "verdict": "WA",
+      "detail": "ответы различаются",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 7,
+      "sha256": "7f9816ad5e05d09750a187006d324347a2fc12cdd38754f2b96b0b32653063fb",
+      "bytes": 7,
+      "verdict": "WA",
+      "detail": "ответы различаются",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 8,
+      "sha256": "2439ca31ffe756e89ccf91f143f944744809bc96acf6502a906ba7fa4bbc7f41",
+      "bytes": 14,
+      "verdict": "WA",
+      "detail": "ответы различаются",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    },
+    {
+      "candidate": 9,
+      "sha256": "75fd9da33b3563d9dea02757ab01f183adf1cca6a52c1d86127272c61f39b531",
+      "bytes": 18,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 10,
+      "sha256": "1eb10edb47c3810f3cdb09bf78e15819c50e85d743e4ed25f9e83db9e93b6a84",
+      "bytes": 20,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 11,
+      "sha256": "6d44695724a4165786d495a751683a34d6d699dd231da65931b3bd2619f9741e",
+      "bytes": 12,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 12,
+      "sha256": "9033c8890c0b0aae407cf92bc5f38b7710d2624bbd20afbee4b5fa85844470e9",
+      "bytes": 20,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 13,
+      "sha256": "73d1b3652c72f15bf80ac5a7b23059c37a5af9616adf7c2607defbba83a5d509",
+      "bytes": 20,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 14,
+      "sha256": "373745b7f6ff4834677e383ed8eeabbf3d87dc903452d1638522ab9c5ab70dac",
+      "bytes": 12,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 15,
+      "sha256": "08bd2fb5c13836802983ce2e904e1e8d047b3921d29d885021b229323b6caaa2",
+      "bytes": 20,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    },
+    {
+      "candidate": 16,
+      "sha256": "e39ceb5a043711a9032eac7bf8d104d7c4fbbc821193d70271b4ba26cc8d5ed1",
+      "bytes": 21,
+      "verdict": "SAME",
+      "detail": "ответы совпадают",
+      "reference_status": "ok",
+      "wrong_status": "ok"
+    }
+  ],
+  "saved_input": "solutions/common_cpp_set/countertests/2-3.in"
+}
