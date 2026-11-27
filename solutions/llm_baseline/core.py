@@ -247,10 +247,10 @@ class ProgramRunner:
 
         wrong = self.run(target.wrong, test_input)
         if wrong.status == "timeout":
-            return CandidateCheck("TLE", True, reference, wrong, "Wrong solution timed out")
+            return CandidateCheck("TLE", True, reference, wrong, "Checked program timed out")
         if wrong.status == "runtime_error":
             return CandidateCheck(
-                "RE", True, reference, wrong, "Wrong solution exited with an error"
+                "RE", True, reference, wrong, "Checked program exited with an error"
             )
         if normalized_output(reference.stdout) != normalized_output(wrong.stdout):
             return CandidateCheck("WA", True, reference, wrong, "Normalized outputs differ")
