@@ -75,6 +75,18 @@
       "primary_result": "solutions/common_cpp_set/results/a1a26ab6-d2f9-46a9-9254-541503c38ec6.json"
     },
     {
+      "pair": "7-3",
+      "input": "baseline/countertests/7-3.in",
+      "origin": "solutions/tournament_enumeration/countertests/7-3.in",
+      "primary_result": "solutions/tournament_enumeration/results/a4dedd44-0495-422a-9a9e-a5d87047a879.json"
+    },
+    {
+      "pair": "7-4",
+      "input": "baseline/countertests/7-4.in",
+      "origin": "solutions/tournament_enumeration/countertests/7-4.in",
+      "primary_result": "solutions/tournament_enumeration/results/a4dedd44-0495-422a-9a9e-a5d87047a879.json"
+    },
+    {
       "pair": "8-1",
       "input": "baseline/countertests/8-1.in",
       "origin": "solutions/common_cpp_set/countertests/8-1.in",

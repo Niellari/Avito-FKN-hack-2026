@@ -1,13 +1,14 @@
 # Проверяемый baseline
 
-Baseline объединяет 13 уже официально принятых пар. Их происхождение записано в
+Baseline объединяет 15 уже официально принятых пар. Их происхождение записано в
 [`results/accepted-pairs.json`](results/accepted-pairs.json), а актуальный общий ответ
 платформы — в [`results/progress.json`](results/progress.json). Первичный ответ для
 `1-1` сохранён отдельно в
 [`solutions/llm_baseline/results/1bd202c2-64bb-478b-90f4-b09a7a0b6aa0.json`](../solutions/llm_baseline/results/1bd202c2-64bb-478b-90f4-b09a7a0b6aa0.json).
 Пять ручных входов сохранены без изменений; `1-1` перенесён из LLM-варианта,
-а семь входов задач 2, 7 и 8 — из `solutions/common_cpp_set/` после официального
-ответа. Первичные ответы этого варианта остаются в его `results/`.
+семь входов задач 2, 7 и 8 — из `solutions/common_cpp_set/`, ещё два входа задачи 7 —
+из `solutions/tournament_enumeration/` после официальных ответов. Первичные ответы
+этих вариантов остаются в их `results/`.
 
 ## Проверка
 

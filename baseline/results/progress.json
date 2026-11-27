@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-11-27T23:18:22.328678+00:00",
+  "observed_at": "2026-11-27T23:30:10.839536+00:00",
   "summary": {
-    "total_hacks": 13
+    "total_hacks": 15
   },
   "response": {
     "pending_submissions": [],
@@ -44,8 +44,8 @@
       "6-5": [],
       "7-1": "HACKED",
       "7-2": "HACKED",
-      "7-3": [],
-      "7-4": [],
+      "7-3": "HACKED",
+      "7-4": "HACKED",
       "7-5": [],
       "8-1": "HACKED",
       "8-2": [],

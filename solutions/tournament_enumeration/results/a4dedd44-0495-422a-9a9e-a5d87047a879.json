@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-27T23:26:59.492111+00:00",
+  "archive": {
+    "workspace": "solutions/tournament_enumeration",
+    "archive": "solutions/tournament_enumeration/submission.zip",
+    "sha256": "c8510c9b1496b8c47103efeae394e329b44f227a4b0980ba0c42003dccc87457",
+    "countertests": [
+      "7-3.in",
+      "7-4.in"
+    ]
+  },
+  "submission_id": "a4dedd44-0495-422a-9a9e-a5d87047a879",
+  "summary": {
+    "total_hacks": 2
+  },
+  "response": {
+    "results": {
+      "7-3": "HACKED",
+      "7-4": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "a4dedd44-0495-422a-9a9e-a5d87047a879"
+  }
+}

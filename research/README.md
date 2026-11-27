@@ -13,6 +13,8 @@
 | 2026-11-28 | [Переносимый LLM-baseline](2026-11-28-llm-baseline.md) | [#2](https://github.com/streetsoulZIP/FKN-hack/issues/2) | подтверждено | Полный путь проверен; пара `1-1` официально принята | [`solutions/llm_baseline/`](../solutions/llm_baseline/README.md) |
 | 2026-11-28 | [Общий набор C++ входов](2026-11-28-common-cpp-set.md) | [#5](https://github.com/streetsoulZIP/FKN-hack/issues/5) | семь пар официально приняты | Общие наборы задач 2, 7 и 8 дали 7 новых пар без вызова модели; полное сравнение с прицельным поиском не завершено | [`solutions/common_cpp_set/`](../solutions/common_cpp_set/README.md) |
 
+| 2026-11-28 | [Перебор турнирных очков](2026-11-28-tournament-enumeration.md) | [#6](https://github.com/streetsoulZIP/FKN-hack/issues/6) | две пары официально приняты | 70 новых допустимых случаев выявили `7-3` и `7-4`; `7-5` осталась открытой | [`solutions/tournament_enumeration/`](../solutions/tournament_enumeration/README.md) |
+
 ## Как добавить
 
 1. Создайте или получите claim на карточку `[FKN-EXP]`.
