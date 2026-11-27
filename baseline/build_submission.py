@@ -11,7 +11,7 @@ ARCHIVE = ROOT / "submission.zip"
 def main() -> None:
     sources = sorted(COUNTERTESTS.glob("*.in"))
     if not sources:
-        raise SystemExit(f"Контртесты не найдены: {COUNTERTESTS}")
+        raise SystemExit(f"Тестовые входы не найдены: {COUNTERTESTS}")
 
     temporary = ARCHIVE.with_suffix(ARCHIVE.suffix + ".tmp")
     with ZipFile(temporary, "w") as archive:
@@ -21,7 +21,7 @@ def main() -> None:
             entry.external_attr = 0o100644 << 16
             archive.writestr(entry, source.read_bytes())
     temporary.replace(ARCHIVE)
-    print(f"Собран {ARCHIVE.name}: {len(sources)} контртестов")
+    print(f"Собран {ARCHIVE.name}: тестовых входов — {len(sources)}")
 
 
 if __name__ == "__main__":
