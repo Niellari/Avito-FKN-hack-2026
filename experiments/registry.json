@@ -1,10 +1,38 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "streetsoulZIP/FKN-hack",
   "backend": "github_issues",
   "title_prefix": "[FKN-EXP]",
   "issue_form": ".github/ISSUE_TEMPLATE/experiment.yml",
   "card_template": "experiments/CARD_TEMPLATE.md",
+  "card_schema": {
+    "required_before_run": [
+      "question_or_hypothesis",
+      "source_revision",
+      "check_plan",
+      "duplicate_check_completed"
+    ],
+    "required_before_done": [
+      "observed_outcome",
+      "evidence_or_artifacts",
+      "interpretation"
+    ],
+    "conditional": [
+      "comparison_or_baseline",
+      "metric_or_decision_threshold",
+      "data_scope_and_exclusions",
+      "runtime_or_resource_estimate",
+      "priority",
+      "dependencies",
+      "run_or_job_id"
+    ],
+    "must_not_infer_without_evidence": [
+      "comparison_or_baseline",
+      "runtime_or_resource_estimate",
+      "priority",
+      "expected_effect"
+    ]
+  },
   "statuses": {
     "QUEUE": {"terminal": false, "issue_state": "open"},
     "RUNNING": {"terminal": false, "issue_state": "open"},
