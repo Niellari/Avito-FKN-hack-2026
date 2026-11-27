@@ -63,6 +63,7 @@ solutions/<название>/
 | Контртесты baseline | `baseline/countertests/` |
 | Архив отправки | производный `baseline/submission.zip` |
 | Официальный прогресс | сохранённый JSON в `*/results/` |
+| Оперативный статус, владелец и очередь экспериментов | GitHub Issues `[FKN-EXP]` по протоколу `experiments/README.md` |
 | Вывод исследования | файл в `research/` со ссылками на первичные артефакты |
 | Сравнение решений | `solutions/README.md` |
 
