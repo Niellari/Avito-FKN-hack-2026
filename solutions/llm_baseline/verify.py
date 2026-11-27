@@ -16,7 +16,7 @@ COUNTERTESTS = HERE / "countertests"
 def main() -> int:
     tests = sorted(COUNTERTESTS.glob("*.in"))
     if not tests:
-        print(f"Контртесты не найдены: {COUNTERTESTS}", file=sys.stderr)
+        print(f"Тестовые входы не найдены: {COUNTERTESTS}", file=sys.stderr)
         return 1
     runner = ProgramRunner(HERE / ".runs" / "cache")
     for path in tests:
