@@ -1,0 +1,13 @@
+.secrets/
+.venv/
+__pycache__/
+*.py[cod]
+desktop.ini
+
+# Материалы организаторов используются локально и не перепубликуются.
+official/problems/
+official/problems.zip
+
+# Временный файл атомарной сборки архива.
+baseline/submission.zip.tmp
+
