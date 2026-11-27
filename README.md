@@ -54,6 +54,7 @@
 | Посмотреть или оформить исследование | [`research/`](research/README.md) |
 | Сравнить baseline и будущие решения | [`solutions/`](solutions/README.md) |
 | Запустить текущий baseline | [`baseline/`](baseline/README.md) |
+| Дать Codex провести эксперимент до результата | [`docs/agent-workflow.md`](docs/agent-workflow.md) |
 | Посмотреть первичный снимок результата | [`baseline/results/progress.json`](baseline/results/progress.json) |
 | Подготовить локальный официальный комплект | [`official/README.md`](official/README.md) |
 
