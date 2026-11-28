@@ -9,11 +9,11 @@
     "dynamic-programming"
   ],
   "tools_file": "card_tools.py",
-  "api_min_interval": 30,
+  "api_min_interval": 2,
   "rate_limit_retries": 4,
   "max_model_calls": 60,
   "turns_per_program": 12,
-  "max_tokens": 512,
+  "max_tokens": 1024,
   "program_timeout": 2.0,
   "max_input_bytes": 131072
 }

@@ -1,4 +1,4 @@
-"""Семейства входов карточек, выбранные Qwen; без готовых тестов и исполнения кода модели."""
+"""Выбранные Qwen сетки и общий случайный поиск, без готовых контртестов и кода модели."""
 import hashlib
 import json
 import math
@@ -99,6 +99,38 @@ def independent_cost(data):
     return lo
 
 
+def fuzz_cases(args):
+    """Общие случайные семейства по ограничениям, без таблицы известных входов."""
+    if (set(args)!={'limit','seed'} or type(args['limit']) is not int
+            or not 1 <= args['limit'] <= 128 or type(args['seed']) is not int):
+        raise ValueError('Нужны limit: 1..128 и целый seed')
+    rng=random.Random(args['seed']);cases=[]
+    bound=10**9
+    for sample in range(args['limit']):
+        scale=10**rng.randint(1,9)
+        active=rng.randint(3,31)
+        base=rng.randint(1,max(1,scale//(1<<min(active,30))))
+        durations=[]
+        for i in range(active):
+            if sample%3==0:
+                value=rng.randint(1,scale)
+            elif sample%3==1:
+                value=rng.randint(1,min(bound,base*(1<<i)))
+            else:
+                value=max(1,min(bound,base*(1<<i)+rng.randint(-base,base)))
+            durations.append(value)
+        durations += [1]*(31-active)
+        if sample%4==0:
+            need=rng.randint(1,scale)
+        else:
+            value=rng.choice(durations[:active])
+            multiple=rng.randint(1,min(16,bound//value))
+            offset=(0,-1,1)[sample%3]
+            need=max(1,min(bound,value*multiple+offset))
+        cases.append(f'{need}\n'+' '.join(map(str,durations))+'\n')
+    return cases
+
+
 class Tools(LocalTools):
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)
@@ -130,6 +162,9 @@ class Tools(LocalTools):
                 'limit':'Число проверок, 1..128.',
                 'seed':'Целый seed, выбранный моделью.'},
             'description':'Основная проверка семейства настоящими программами и целочисленным oracle; остановка на первом расхождении. Параметры и формат описаны в card-coverage.'}
+        specs['run_card_fuzz']={
+            'args':{'limit':'Число проверок, 1..128.','seed':'Целый seed, выбранный моделью.'},
+            'description':'Широкий воспроизводимый поиск: случайные масштабы по ограничениям задачи, независимые длительности, близкая выгодность номиналов и границы потребности. Готовых входов нет; реальные программы и oracle проверяют каждый результат.'}
         return specs
 
     def check(self,data):
@@ -165,17 +200,20 @@ class Tools(LocalTools):
             self.validate_tool_call(name,args)
             if not self.selected:
                 raise ValueError('Сначала select_skills')
-            return {'status':'card_family_required','detail':'Этот профиль начинает проверку через run_card_grid. Выберите параметры семейства самостоятельно; после первого семейства доступны и отдельные stdin.'}
-        if name!='run_card_grid':
+            return {'status':'card_family_required','detail':'Этот профиль начинает проверку через run_card_fuzz или run_card_grid. Выберите seed и бюджет либо параметры сетки самостоятельно; после первого семейства доступны и отдельные stdin.'}
+        if name not in ('run_card_grid','run_card_fuzz'):
             return super().call(name,args)
         self.validate_tool_call(name,args)
         if not self.selected:
             raise ValueError('Сначала select_skills')
-        total,cases=family_cases(args)
+        if name=='run_card_fuzz':
+            cases=fuzz_cases(args);total=len(cases)
+        else:
+            total,cases=family_cases(args)
         self._family_attempted=True
         directory=self.run_dir/'families';directory.mkdir(exist_ok=True)
         artifact=directory/f'{uuid.uuid4().hex}.json'
-        record={'scope':'local_only','parameters':args,'source_hashes':self.source_hashes,
+        record={'scope':'local_only','tool':name,'parameters':args,'source_hashes':self.source_hashes,
                 'total_combinations':total,'checks':[]}
 
         def flush():
@@ -196,8 +234,8 @@ class Tools(LocalTools):
                     check={'status':'invalid_input','error':str(error)}
                 record['checks'].append({'input':value,'result':check})
                 numbers=list(map(int,value.split()))
-                sample.append({'seconds':numbers[0],'durations_prefix':numbers[1:1+len(args['durations'])],
-                               'tail':args['tail'],'status':check['status'],
+                sample.append({'seconds':numbers[0],'durations_prefix':numbers[1:1+len(args.get('durations',numbers[1:]))],
+                               'tail':args.get('tail'),'status':check['status'],
                                'reference_stdout':check.get('reference',{}).get('stdout'),
                                'checked_stdout':check.get('checked',{}).get('stdout')})
                 flush()

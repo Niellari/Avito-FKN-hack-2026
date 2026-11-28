@@ -8,7 +8,7 @@ from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'solutions/llm_baseline'))
 from core import BaselineError, Execution
-from local_agent import LocalTools, ReplayClient, local_target, run_session, skill_catalog
+from local_agent import LocalTools, ReplayClient, local_target, run_session, skill_catalog, decode_tool_call
 from local_validation import InvalidInput, UnsupportedValidation, polygon, validate, valid_output
 
 
@@ -148,6 +148,16 @@ class LocalQwenTest(unittest.TestCase):
             run_session(ReplayClient(path),self.tools,max_turns=1)
         log=json.loads((self.root/'runs/session.json').read_text())
         self.assertEqual(log['turns'][0]['result']['status'],'tool_error')
+
+    def test_complete_tool_object_with_surplus_brace_preserves_arguments(self):
+        args={'input':'6\n4\n} literal'}
+        response=json.dumps({'tool':'run_pair','args':args})+'\n}'
+        parsed=decode_tool_call(response)
+        self.assertEqual(parsed['args'],args)
+        self.assertEqual(parsed['_recovery']['kind'],'surplus_closing_braces')
+        for suffix in [' {}',' trailing',' ]',' {"tool":"finish","args":{}}']:
+            with self.subTest(suffix=suffix),self.assertRaises(ValueError):
+                decode_tool_call(json.dumps({'tool':'run_pair','args':args})+suffix)
 
     def test_catalog_and_selection_return_only_requested_instructions(self):
         catalog=skill_catalog()

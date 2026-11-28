@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'experiment'),str(ROOT/'experiment/task_6'),str(ROOT/'solutions/llm_baseline')]
-from card_tools import Tools, family_cases, independent_cost
+from card_tools import Tools, family_cases, fuzz_cases, independent_cost
 from harness import profile_material, start_profile, read_frozen_profile
 from local_agent import ReplayClient, local_target, run_session
 
@@ -53,6 +53,19 @@ class CardProfileTest(unittest.TestCase):
         self.assertEqual(total,10**54);self.assertEqual(len(cases),4)
         self.assertEqual(cases,family_cases(args)[1])
         self.assertTrue(all(len(text.split())==32 for text in cases))
+
+    def test_fuzz_is_bounded_valid_diverse_and_reproducible(self):
+        from local_validation import validate
+        args={'limit':128,'seed':87}
+        cases=fuzz_cases(args)
+        self.assertEqual(cases,fuzz_cases(args))
+        self.assertEqual(len(cases),128)
+        self.assertNotEqual(cases,fuzz_cases(dict(args,seed=88)))
+        for case in cases:
+            validate(6,case.encode())
+        self.assertGreater(len(set(cases)),120)
+        for invalid in [{'limit':129,'seed':1},{'limit':3,'seed':True},{'limit':0,'seed':1}]:
+            with self.assertRaises(ValueError):fuzz_cases(invalid)
 
     def test_integer_oracle_matches_independent_small_unlimited_dp(self):
         for prefix in itertools.product(range(1,4),repeat=3):

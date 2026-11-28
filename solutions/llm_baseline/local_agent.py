@@ -237,6 +237,15 @@ def decode_tool_call(content):
     try:
         request=json.loads(payload)
     except json.JSONDecodeError as error:
+        # Полный объект уже завершён; допускаем только лишние закрывающие
+        # скобки вне него. Строки, stdin и аргументы не изменяются.
+        if error.msg == 'Extra data':
+            request,end=json.JSONDecoder().raw_decode(payload)
+            if (isinstance(request,dict) and set(request)=={'tool','args'}
+                    and isinstance(request['tool'],str)
+                    and re.fullmatch(r'[\s}]+',payload[end:])):
+                request['_recovery']={'kind':'surplus_closing_braces','input_or_code_recovered':False}
+                return request
         # Восстанавливаем только выбор скиллов, никогда stdin или код.
         # Полный исходный ответ остаётся в session.json.
         prefix=re.match(r'^\{\s*"tool"\s*:\s*"select_skills"\s*,\s*"args"\s*:\s*\{\s*"names"\s*:\s*',payload)
