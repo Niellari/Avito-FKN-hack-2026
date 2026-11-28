@@ -24,6 +24,8 @@
 | 2026-11-28 | [LLM, retrieval и выбор способов поиска входов](2026-11-28-llm-retrieval-search-architecture.md) | [#19](https://github.com/streetsoulZIP/FKN-hack/issues/19), [#20](https://github.com/streetsoulZIP/FKN-hack/issues/20), [#21](https://github.com/streetsoulZIP/FKN-hack/issues/21) | обзор; гипотезы в очереди | Сопоставлены RAG, выбор генератора, обратная связь от исполнения и открытые корпуса; новых запусков нет | [отчёт](2026-11-28-llm-retrieval-search-architecture.md) |
 | 2026-11-28 | [Сбои систем поиска тестовых входов](2026-11-28-test-search-failure-modes.md) | [#4](https://github.com/streetsoulZIP/FKN-hack/issues/4), [#19](https://github.com/streetsoulZIP/FKN-hack/issues/19), [#20](https://github.com/streetsoulZIP/FKN-hack/issues/20), [#21](https://github.com/streetsoulZIP/FKN-hack/issues/21) | обзор; новых запусков нет | Разобраны девять проблем из статей, репозиториев и Issues, решения авторов и фактические либо вероятные проявления в FKN | [отчёт](2026-11-28-test-search-failure-modes.md) |
 
+| 2026-11-28 | [Турниры большего размера](2026-11-28-tournament-scaling.md) | [#16](https://github.com/streetsoulZIP/FKN-hack/issues/16) | пара `7-5` официально принята | Для `7-5` найден допустимый вход с шестью командами; независимый общий результат 31/50 | [`solutions/tournament_scaling/`](../solutions/tournament_scaling/README.md) |
+
 ## Как добавить
 
 1. Создайте или получите claim на карточку `[FKN-EXP]`.

@@ -159,6 +159,12 @@
       "primary_result": "solutions/tournament_enumeration/results/a4dedd44-0495-422a-9a9e-a5d87047a879.json"
     },
     {
+      "pair": "7-5",
+      "input": "baseline/countertests/7-5.in",
+      "origin": "solutions/tournament_scaling/countertests/7-5.in",
+      "primary_result": "solutions/tournament_scaling/results/11802b67-73be-4ad4-b979-6e47d92470eb.json"
+    },
+    {
       "pair": "8-1",
       "input": "baseline/countertests/8-1.in",
       "origin": "solutions/common_cpp_set/countertests/8-1.in",

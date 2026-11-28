@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "pair": "7-5",
+  "source_hashes": {
+    "statement": "407c28e1120bdf51209fc2ed821aa1c3a0a5f3458999b40de63bb82b40133cfb",
+    "reference": "c717dad42d845dd1fb1db583a54d8838240cdb7ca722c13e207d77896c94f435",
+    "wrong": "11cb24c62ef77dd63f7fc645b129e06dd86ba371d0c96ede544f1849fd07630b"
+  },
+  "generator_sha256": "6c1b9960a8d90fe0ad84f8f1b1490438fe1d0fa4251137eeeea7d6f66a40e7f7",
+  "seed": 20261128,
+  "limits": {
+    "max_candidates": 5000,
+    "max_live_checks": 30
+  },
+  "unique_generated": 97,
+  "simulated_failures": 1,
+  "live_checks": [
+    {
+      "k": 6,
+      "pattern": "random:0.6",
+      "seed": 20261153,
+      "sha256": "716b3dc832af9efa44044f7906a13cbab7205f671fcc6154913975191f96aa29",
+      "predicted_failure": true,
+      "verdict": "WA",
+      "reference_status": "ok",
+      "wrong_status": "ok",
+      "confirmed": true
+    }
+  ],
+  "saved_input": "solutions/tournament_scaling/countertests/7-5.in",
+  "witness": {
+    "k": 6,
+    "pattern": "random:0.6",
+    "seed": 20261153,
+    "games": "111101011212221"
+  },
+  "elapsed_seconds": 6.843
+}
