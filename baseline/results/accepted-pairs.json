@@ -93,6 +93,12 @@
       "primary_result": "baseline/results/progress.json"
     },
     {
+      "pair": "5-4",
+      "input": "baseline/countertests/5-4.in",
+      "origin": "solutions/cashier_boundaries/countertests/5-4.in",
+      "primary_result": "solutions/cashier_boundaries/results/215912a0-4abc-4f43-a37f-c45a67da4268.json"
+    },
+    {
       "pair": "5-5",
       "input": "baseline/countertests/5-5.in",
       "origin": "solutions/candidate_replay/countertests/5-5.in",

@@ -17,6 +17,7 @@
 
 | 2026-11-28 | [Прямая LLM-генерация Python-входов](2026-11-28-python-llm-wave.md) | [#3](https://github.com/streetsoulZIP/FKN-hack/issues/3) | две пары официально приняты | Восемь вызовов дали `1-2` и `4-2`; затем нужен прицельный поиск | [`solutions/llm_baseline/`](../solutions/llm_baseline/README.md) |
 | 2026-11-28 | [Повторная проверка накопленных входов](2026-11-28-candidate-replay.md) | [#7](https://github.com/streetsoulZIP/FKN-hack/issues/7) | шесть пар официально приняты | 94 новые локальные проверки дали шесть новых принятых пар без вызова модели; общий результат 23/50 | [`solutions/candidate_replay/`](../solutions/candidate_replay/README.md) |
+| 2026-11-28 | [Границы пересечения кассовых смен](2026-11-28-cashier-boundaries.md) | [#14](https://github.com/streetsoulZIP/FKN-hack/issues/14) | пара `5-4` официально принята | Пять граничных расписаний дали четыре локальных расхождения и одну новую принятую пару; общий результат 24/50 | [`solutions/cashier_boundaries/`](../solutions/cashier_boundaries/README.md) |
 
 ## Как добавить
 

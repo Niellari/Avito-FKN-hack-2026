@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-28T00:37:32.228740+00:00",
+  "archive": {
+    "workspace": "solutions/cashier_boundaries",
+    "archive": "solutions/cashier_boundaries/submission.zip",
+    "sha256": "03ac36730f195f86d490780af1a278ef3020cbb837d0c27ae35a5b358f858216",
+    "countertests": [
+      "5-4.in"
+    ]
+  },
+  "submission_id": "215912a0-4abc-4f43-a37f-c45a67da4268",
+  "summary": {
+    "total_hacks": 1
+  },
+  "response": {
+    "results": {
+      "5-4": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "215912a0-4abc-4f43-a37f-c45a67da4268"
+  }
+}

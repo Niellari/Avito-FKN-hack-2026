@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "pair": "5-4",
+  "source_hashes": {
+    "statement": "1d4ea6ac4bd0dd10ae12e80413e56e6a79421ff725bb7316502305412915e81c",
+    "reference": "c197a9866c21b8dc8d5203f536a4bb8969ee218d1b0ed252a316d67d4ebd5269",
+    "wrong": "e12853a138f5c56fc1a4d59cef55112a5774376a30d9c1c78f233745c5f45c8a"
+  },
+  "generator_sha256": "1b9be9dda9c593f8ad0acee56479721de53aab93b207787606d569d206e7cf88",
+  "seed": null,
+  "candidates": [
+    {
+      "start": 0,
+      "end": 180,
+      "sha256": "616f5c0c0984a767c3ca109a0664748e41b4b11bb2556a49b513b9fab40d0e65",
+      "expected_minutes": 60,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "start": 0,
+      "end": 60,
+      "sha256": "d78eb7a0e81bebcba6adef867ee48576add7c008eba1e52e5ed29259c58c601d",
+      "expected_minutes": 60,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "start": 60,
+      "end": 120,
+      "sha256": "ee5a33759e1c90c5d9681306cad5a76314e4be77cb67e44cf1fefe0c923c2cd9",
+      "expected_minutes": 0,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "start": 120,
+      "end": 180,
+      "sha256": "1f3fc11f363c29f61af0cacdc090dae69a4bcb3a5c6db54feecf43686fc9ba97",
+      "expected_minutes": 0,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "start": 1380,
+      "end": 1439,
+      "sha256": "ece42a654050ed5c5005b8747f5576bb72f7e6a0a725f03247d1f3f6191098fe",
+      "expected_minutes": 59,
+      "verdict": "WA",
+      "confirmed": true
+    }
+  ],
+  "saved_input": "solutions/cashier_boundaries/countertests/5-4.in"
+}
