@@ -1,0 +1,6 @@
+{
+  "kind": "post_primary_diagnostic",
+  "question": "Did the three model responses with trace contain valid inputs despite using a bare JSON array instead of the required inputs object?",
+  "method": "Read stored raw responses only, accept a bare JSON string array after optional Markdown fence, validate and check candidates with the unchanged ordinary runner; no new model calls",
+  "interpretation": "Keep strict primary results intact; this is a format-only retrospective diagnostic, not a prospective comparison"
+}

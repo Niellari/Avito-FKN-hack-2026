@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 66,
+  "name": "1560_A. Dislike of Threes",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "10\n1\n2\n3\n4\n5\n6\n7\n8\n9\n1000\n",
+  "public_output": "1\n2\n4\n5\n7\n8\n10\n11\n14\n1666\n",
+  "description": "Polycarp doesn't like integers that are divisible by 3 or end with the digit 3 in their decimal representation. Integers that meet both conditions are disliked by Polycarp, too.\n\nPolycarp starts to write out the positive (greater than 0) integers which he likes: 1, 2, 4, 5, 7, 8, 10, 11, 14, 16, .... Output the k-th element of this sequence (the elements are numbered from 1).\n\nInput\n\nThe first line contains one integer t (1 ≤ t ≤ 100) — the number of test cases. Then t test cases follow.\n\nEach test case consists of one line containing one integer k (1 ≤ k ≤ 1000).\n\nOutput\n\nFor each test case, output in a separate line one integer x — the k-th element of the sequence that was written out by Polycarp.\n\nExample\n\nInput\n\n\n10\n1\n2\n3\n4\n5\n6\n7\n8\n9\n1000\n\n\nOutput\n\n\n1\n2\n4\n5\n7\n8\n10\n11\n14\n1666",
+  "selected": {
+    "reference": {
+      "upstream_index": 54,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "78db55d4a6c49b2434bd27b50ae1fd6cd6f2a84c21db49e7d2e5cfcf23a70f01",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 34,
+      "shorter_safe_candidates_tested": 19,
+      "sha256": "bf5f948f520501ebdb43f0842b1fdb666031e35b087035d54cb9096a273b5424",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

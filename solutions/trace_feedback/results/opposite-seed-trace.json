@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "task": "opposite",
+  "row_index": 67,
+  "public_input": "7\n6 2 4\n2 3 1\n2 4 10\n5 3 4\n1 3 2\n2 5 4\n4 3 2\n",
+  "public_output": "8\n-1\n-1\n-1\n4\n1\n-1\n",
+  "source_sha256": {
+    "trace_child": "55e4c11d0b056cdcd8bf024bfcb937aa6319a24dcc2814ff4d6c5b3ce6ff1f4c",
+    "prepare_trace": "90bc4a4c01f067d09bbf851ed5e6bc8ae5712df16b8449597f3cf001cf837a04",
+    "reference": "625121b7e460ea7972455fe77ab98502b3d07539edca8153bed7709055d7bf7f",
+    "checked": "922647d728db2a6837f9f6fdfb8ff2fb3bb2aa34530928ba16e993641bb47488",
+    "manifest": "ff24cdfb12244d7a361c85a27cdddfa81bc3871c9a6796ae73d0454b19bc6e5f"
+  },
+  "entries": {
+    "reference": {
+      "ordinary": {
+        "status": "ok",
+        "stdout": "8\n-1\n-1\n-1\n4\n1\n-1\n",
+        "stderr_tail": "",
+        "seconds": 0.0419
+      },
+      "trace": {
+        "status": "ok",
+        "error_type": null,
+        "stdout": "8\n-1\n-1\n-1\n4\n1\n-1\n",
+        "events": 35,
+        "truncated": false,
+        "line_hits": {
+          "1": 8,
+          "2": 7,
+          "3": 7,
+          "4": 7,
+          "5": 3,
+          "6": 3
+        },
+        "last_locals": {
+          "2": {
+            "s": "4 3 2\n",
+            "a": 2,
+            "b": 5,
+            "c": 4,
+            "n": 6
+          },
+          "3": {
+            "s": "4 3 2\n",
+            "a": 4,
+            "b": 3,
+            "c": 2,
+            "n": 6
+          },
+          "4": {
+            "s": "4 3 2\n",
+            "a": 3,
+            "b": 4,
+            "c": 2,
+            "n": 6
+          },
+          "5": {
+            "s": "2 5 4\n",
+            "a": 2,
+            "b": 5,
+            "c": 4,
+            "n": 4
+          },
+          "6": {
+            "s": "2 5 4\n",
+            "a": 2,
+            "b": 5,
+            "c": 4,
+            "n": 6
+          },
+          "1": {
+            "s": "4 3 2\n",
+            "a": 3,
+            "b": 4,
+            "c": 2,
+            "n": 6
+          }
+        },
+        "seconds": 0.1037
+      }
+    },
+    "checked": {
+      "ordinary": {
+        "status": "ok",
+        "stdout": "8\n-1\n-1\n-1\n4\n1\n-1\n",
+        "stderr_tail": "",
+        "seconds": 0.0452
+      },
+      "trace": {
+        "status": "ok",
+        "error_type": null,
+        "stdout": "8\n-1\n-1\n-1\n4\n1\n-1\n",
+        "events": 33,
+        "truncated": false,
+        "line_hits": {
+          "1": 1,
+          "2": 8,
+          "3": 7,
+          "4": 7,
+          "6": 3,
+          "9": 2,
+          "5": 4,
+          "7": 1
+        },
+        "last_locals": {
+          "2": {
+            "n": 7,
+            "i": 6,
+            "a": 4,
+            "b": 3,
+            "c": 2
+          },
+          "3": {
+            "n": 7,
+            "i": 6,
+            "a": 2,
+            "b": 5,
+            "c": 4
+          },
+          "4": {
+            "n": 7,
+            "i": 6,
+            "a": 4,
+            "b": 3,
+            "c": 2
+          },
+          "6": {
+            "n": 7,
+            "i": 5,
+            "a": 2,
+            "b": 5,
+            "c": 4
+          },
+          "9": {
+            "n": 7,
+            "i": 4,
+            "a": 1,
+            "b": 3,
+            "c": 2
+          },
+          "5": {
+            "n": 7,
+            "i": 6,
+            "a": 4,
+            "b": 3,
+            "c": 2
+          },
+          "7": {
+            "n": 7,
+            "i": 5,
+            "a": 2,
+            "b": 5,
+            "c": 4
+          }
+        },
+        "seconds": 0.1023
+      }
+    }
+  }
+}

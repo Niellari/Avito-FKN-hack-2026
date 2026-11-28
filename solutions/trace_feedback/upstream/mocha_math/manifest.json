@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 60,
+  "name": "1559_A. Mocha and Math",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "4\n2\n1 2\n3\n1 1 3\n4\n3 11 3 7\n5\n11 7 15 3 7\n",
+  "public_output": "0\n1\n3\n3\n",
+  "description": "Mocha is a young girl from high school. She has learned so much interesting knowledge from her teachers, especially her math teacher. Recently, Mocha is learning about binary system and very interested in bitwise operation.\n\nThis day, Mocha got a sequence a of length n. In each operation, she can select an arbitrary interval [l, r] and for all values i (0≤ i ≤ r-l), replace a_{l+i} with a_{l+i}  \\&  a_{r-i} at the same time, where \\& denotes the [bitwise AND operation](https://en.wikipedia.org/wiki/Bitwise_operation#AND). This operation can be performed any number of times.\n\nFor example, if n=5, the array is [a_1,a_2,a_3,a_4,a_5], and Mocha selects the interval [2,5], then the new array is [a_1,a_2 \\&  a_5, a_3 \\&  a_4, a_4 \\&  a_3, a_5 \\&  a_2].\n\nNow Mocha wants to minimize the maximum value in the sequence. As her best friend, can you help her to get the answer?\n\nInput\n\nEach test contains multiple test cases. \n\nThe first line contains a single integer t (1 ≤ t ≤ 100) — the number of test cases. Each test case consists of two lines.\n\nThe first line of each test case contains a single integer n (1 ≤ n ≤ 100) — the length of the sequence.\n\nThe second line of each test case contains n integers a_1, a_2, …, a_n (0 ≤ a_i ≤ 10^9).\n\nOutput\n\nFor each test case, print one integer — the minimal value of the maximum value in the sequence.\n\nExample\n\nInput\n\n\n4\n2\n1 2\n3\n1 1 3\n4\n3 11 3 7\n5\n11 7 15 3 7\n\n\nOutput\n\n\n0\n1\n3\n3\n\nNote\n\nIn the first test case, Mocha can choose the interval [1,2], then the sequence becomes [ 0, 0], where the first element is 1 \\& 2, and the second element is 2 \\& 1.\n\nIn the second test case, Mocha can choose the interval [1,3], then the sequence becomes [ 1,1,1], where the first element is 1 \\& 3, the second element is 1 \\& 1, and the third element is 3 \\& 1.",
+  "selected": {
+    "reference": {
+      "upstream_index": 55,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "21d20e911bae029237cb5f0d323b4c96d4a7a14824706db2b02823392f9df3d3",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 32,
+      "shorter_safe_candidates_tested": 2,
+      "sha256": "9a42fc6a970215d9b0fb600ed0f8f3823ed3a74de3786cae7444b7a54d376832",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

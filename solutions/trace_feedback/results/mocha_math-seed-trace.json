@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "task": "mocha_math",
+  "row_index": 60,
+  "public_input": "4\n2\n1 2\n3\n1 1 3\n4\n3 11 3 7\n5\n11 7 15 3 7\n",
+  "public_output": "0\n1\n3\n3\n",
+  "source_sha256": {
+    "trace_child": "55e4c11d0b056cdcd8bf024bfcb937aa6319a24dcc2814ff4d6c5b3ce6ff1f4c",
+    "prepare_trace": "90bc4a4c01f067d09bbf851ed5e6bc8ae5712df16b8449597f3cf001cf837a04",
+    "reference": "4806f49928faddabbacea34b60fe3ded7dfb10883d5106d5e59664283baceda1",
+    "checked": "1172acd8bc831543b239572a7eda968b61218568664f2715025ef8165d4bd527",
+    "manifest": "a10db60c55061df9367d5432ff51a323c71923eb47df3ffbd27d184c49381725"
+  },
+  "entries": {
+    "reference": {
+      "ordinary": {
+        "status": "ok",
+        "stdout": "0\n1\n3\n3\n",
+        "stderr_tail": "",
+        "seconds": 0.0421
+      },
+      "trace": {
+        "status": "ok",
+        "error_type": null,
+        "stdout": "0\n1\n3\n3\n",
+        "events": 49,
+        "truncated": false,
+        "line_hits": {
+          "1": 5,
+          "2": 4,
+          "3": 4,
+          "4": 18,
+          "5": 14,
+          "6": 4
+        },
+        "last_locals": {
+          "2": {
+            "s": "11 7 15 3 7\n",
+            "a": 3,
+            "x": 7
+          },
+          "3": {
+            "s": "11 7 15 3 7\n",
+            "a": 3,
+            "x": 7
+          },
+          "4": {
+            "s": "11 7 15 3 7\n",
+            "a": 3,
+            "x": 7
+          },
+          "5": {
+            "s": "11 7 15 3 7\n",
+            "a": 3,
+            "x": 7
+          },
+          "6": {
+            "s": "11 7 15 3 7\n",
+            "a": 3,
+            "x": 7
+          },
+          "1": {
+            "s": "11 7 15 3 7\n",
+            "a": 3,
+            "x": 7
+          }
+        },
+        "seconds": 0.1037
+      }
+    },
+    "checked": {
+      "ordinary": {
+        "status": "ok",
+        "stdout": "0\n1\n3\n3\n",
+        "stderr_tail": "",
+        "seconds": 0.0449
+      },
+      "trace": {
+        "status": "ok",
+        "error_type": null,
+        "stdout": "0\n1\n3\n3\n",
+        "events": 35,
+        "truncated": false,
+        "line_hits": {
+          "1": 5,
+          "2": 4,
+          "3": 4,
+          "4": 22
+        },
+        "last_locals": {
+          "2": {
+            "s": "11 7 15 3 7\n",
+            "a": 3
+          },
+          "3": {
+            "s": "11 7 15 3 7\n",
+            "a": 3
+          },
+          "4": {
+            "x": 7
+          },
+          "1": {
+            "s": "11 7 15 3 7\n",
+            "a": 3
+          }
+        },
+        "seconds": 0.1024
+      }
+    }
+  }
+}

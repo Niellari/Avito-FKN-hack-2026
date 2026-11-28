@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 67,
+  "name": "1560_B. Who's Opposite?",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "7\n6 2 4\n2 3 1\n2 4 10\n5 3 4\n1 3 2\n2 5 4\n4 3 2\n",
+  "public_output": "8\n-1\n-1\n-1\n4\n1\n-1\n",
+  "description": "Some number of people (this number is even) have stood in a circle. The people stand in the circle evenly. They are numbered clockwise starting from a person with the number 1. Each person is looking through the circle's center at the opposite person.\n\n<image> A sample of a circle of 6 persons. The orange arrows indicate who is looking at whom.\n\nYou don't know the exact number of people standing in the circle (but this number is even, no doubt). It is known that the person with the number a is looking at the person with the number b (and vice versa, of course). What is the number associated with a person being looked at by the person with the number c? If, for the specified a, b, and c, no such circle exists, output -1.\n\nInput\n\nThe first line contains one integer t (1 ≤ t ≤ 10^4) — the number of test cases. Then t test cases follow.\n\nEach test case consists of one line containing three distinct integers a, b, c (1 ≤ a,b,c ≤ 10^8).\n\nOutput\n\nFor each test case output in a separate line a single integer d — the number of the person being looked at by the person with the number c in a circle such that the person with the number a is looking at the person with the number b. If there are multiple solutions, print any of them. Output -1 if there's no circle meeting the given conditions.\n\nExample\n\nInput\n\n\n7\n6 2 4\n2 3 1\n2 4 10\n5 3 4\n1 3 2\n2 5 4\n4 3 2\n\n\nOutput\n\n\n8\n-1\n-1\n-1\n4\n1\n-1\n\nNote\n\nIn the first test case, there's a desired circle of 8 people. The person with the number 6 will look at the person with the number 2 and the person with the number 8 will look at the person with the number 4.\n\nIn the second test case, there's no circle meeting the conditions. If the person with the number 2 is looking at the person with the number 3, the circle consists of 2 people because these persons are neighbors. But, in this case, they must have the numbers 1 and 2, but it doesn't meet the problem's conditions.\n\nIn the third test case, the only circle with the persons with the numbers 2 and 4 looking at each other consists of 4 people. Therefore, the person with the number 10 doesn't occur in the circle.",
+  "selected": {
+    "reference": {
+      "upstream_index": 6,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "1eb9d3b4f6d1f70b043eab6a1f9b299a2809429ff73e1c475bcebb842fce6391",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 127,
+      "shorter_safe_candidates_tested": 6,
+      "sha256": "052bb10fd4c0d5d44e78b00a7cd71cef9ff5f3501cd25bd31375fe5d56bea485",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

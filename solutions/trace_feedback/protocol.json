@@ -1,0 +1,16 @@
+{
+  "question": "Does bounded execution-trace feedback produce more valid confirmed answer divergences than output-only feedback after the same public-example seed?",
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "frozen_rows": {"mocha_math": 60, "dislike_threes": 66, "opposite": 67},
+  "selection": "Three new Python tasks with distinct array, scalar-index and triple-integer formats; fixed from metadata before viewing selected programs",
+  "pair_selection": "Shortest safe Python 3 reference and incorrect program passing the public example, via solutions/stdin_transfer/prepare.py",
+  "seed": "The complete public example, with both programs and independent oracle agreeing; excluded from new-candidate credit",
+  "arms": ["verdict", "trace"],
+  "order": ["mocha_math:verdict", "mocha_math:trace", "dislike_threes:trace", "dislike_threes:verdict", "opposite:verdict", "opposite:trace"],
+  "trace": "Python line-hit counts and last bounded scalar locals on public-example execution only; maximum 5000 line events; verify traced stdout equals normal stdout",
+  "model": {"temperature": 0, "max_completion_tokens": 1400, "max_candidates": 12, "calls_per_arm_per_task": 1},
+  "positive": "Valid input, reference agrees with independent oracle, checked answer differs identically on two ordinary uninstrumented runs",
+  "private_or_generated_tests_used": false
+}
