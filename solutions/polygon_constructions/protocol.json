@@ -1,0 +1,13 @@
+{
+  "issue": 10,
+  "question": "Do constructed simple polygons, strict interior/exterior query points and answer-preserving transforms expose new official task-10 pairs?",
+  "base_commit": "aa38192",
+  "targets": [1, 2, 3, 4, 5],
+  "templates": ["rectangle", "triangle", "diamond", "l_shape", "u_shape"],
+  "transforms": "identity/quarter-turns and reflection, optional vertex-order reversal; only distinct serialized inputs",
+  "scales": [1, 7, 997],
+  "verification": "Task-local constraint validator, O(n^2) simplicity check for small constructions, exact rational even-odd oracle and independent integer winding oracle; boundary points excluded; reference must agree; checked answer must differ identically on two runs",
+  "runtime": "One wrong program and one template per invocation; cached compilation prepared separately; 3 second local timeout is not a positive result",
+  "positive": "Strict interior/exterior point, valid simple polygon, reference agrees with both independent oracles, checked answer differs on two ordinary runs",
+  "official": "Run contest.py discover, doctor and submit when a countertest is saved; local result alone is not official acceptance"
+}

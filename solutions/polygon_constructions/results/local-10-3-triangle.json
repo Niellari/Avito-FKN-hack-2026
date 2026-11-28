@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "target": "10-3",
+  "source_hashes": {
+    "statement": "92b77944172a90c6df1f66d722d87701148ce5be2aa2547ba0c1c0837d3eb317",
+    "reference": "c6373cace39ef0b54ec8ac51cd4482f1c256e18fc2a4b8ebfd947cc2d174c742",
+    "wrong": "229fe27be4f92f59557f370616b420d5189c9f9ef15e3a1f4a34abbb8f90a0b5"
+  },
+  "generator_sha256": "3aa5a977c4593d479211f619069136175202b4d9cfbc28e97693b5d3b386b87a",
+  "protocol_sha256": "fc81698c31e60de03c92147737fd839cd97a84a07b257999063a65b5b893fcb8",
+  "local_compiler_adaptation": null,
+  "template": "triangle",
+  "candidates": [
+    {
+      "sha256": "b63ca34cb158316fcc220a0cf9bedb8ad2b70ea0ee924e2c506be6c2d1e4b094",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.03422399998817127,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES",
+        "stderr": "",
+        "elapsed_seconds": 0.0963052000006428,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "triangle",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 0
+      }
+    },
+    {
+      "sha256": "78b7c34673e6d14b6c9433e0d7bb4c8e3c6bdfd631fdcf837322bae72bd181f0",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.022605999998631887,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO",
+        "stderr": "",
+        "elapsed_seconds": 0.025004099996294826,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "triangle",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 1
+      }
+    },
+    {
+      "sha256": "ffe3df91da45a7d191c39f572ede8d7e58500325007029119dcb1b8c5ebcf4ec",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.023603699999512173,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES",
+        "stderr": "",
+        "elapsed_seconds": 0.025280999994720332,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "repeat": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES",
+        "stderr": "",
+        "elapsed_seconds": 0.02454060000309255,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "confirmed_answer_divergence": true,
+      "recipe": {
+        "template": "triangle",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 2
+      },
+      "saved_input": "solutions/polygon_constructions/countertests/10-3.in"
+    }
+  ],
+  "saved_input": "solutions/polygon_constructions/countertests/10-3.in",
+  "seconds": 0.27
+}

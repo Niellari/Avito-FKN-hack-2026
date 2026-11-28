@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "target": "10-1",
+  "source_hashes": {
+    "statement": "92b77944172a90c6df1f66d722d87701148ce5be2aa2547ba0c1c0837d3eb317",
+    "reference": "c6373cace39ef0b54ec8ac51cd4482f1c256e18fc2a4b8ebfd947cc2d174c742",
+    "wrong": "41f1e2c7735648d16fd809f810ce2aefdf764f02a039ff1f2953f78f9cdbba04"
+  },
+  "generator_sha256": "3aa5a977c4593d479211f619069136175202b4d9cfbc28e97693b5d3b386b87a",
+  "protocol_sha256": "fc81698c31e60de03c92147737fd839cd97a84a07b257999063a65b5b893fcb8",
+  "local_compiler_adaptation": "unused Norm_Vector narrowing cast in 10-1 private MSVC copy only",
+  "template": "l_shape",
+  "candidates": [
+    {
+      "sha256": "b8ad556729dfeb38e9cec1a28e582405c53a2a4ae1cee5f956c746d25b0b73c9",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.029935899990960024,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.026565399995888583,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 0
+      }
+    },
+    {
+      "sha256": "75205e33df9170bafd4b7ab97432e017cc6b1048bb66eef64ff8171c2dbe1b74",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.021775700006401166,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.022028499995940365,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 1
+      }
+    },
+    {
+      "sha256": "8057ca1549ca4686c97e9042d46ab821eb70320813317056813e146ce620e0a0",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.023335700010647997,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.021141300007002428,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 2
+      }
+    },
+    {
+      "sha256": "3e11070c00afcf8cc9cbf682a950e837be9e7df55140947f076d79348fc2980e",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.04141469999740366,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.026910700005828403,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 3
+      }
+    },
+    {
+      "sha256": "fda25fb2ab170e45a04d2875e6d9bb6cc112ab7cc2fa4674092d559c2636286e",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.023218500005896203,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.02256850000412669,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 4
+      }
+    },
+    {
+      "sha256": "a2492afc72b7f84e63623457c0df1610eb0c3d1178f12ca44333b171507c2780",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.02181209999253042,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.023574599996209145,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": false,
+        "query": 5
+      }
+    },
+    {
+      "sha256": "6776432e9330d7e5a273c4a28247468d689a9578893df7fc38fc8c868873a106",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.023382700004731305,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.023993500013602898,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": true,
+        "query": 0
+      }
+    },
+    {
+      "sha256": "cd04dbdfa7e57d43e02d3a5ca0b9a7b4f7b3dd38ee5c5f182207a9604c04bb90",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.024150199998985045,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.029734499999904074,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": true,
+        "query": 1
+      }
+    },
+    {
+      "sha256": "101e98a41b773a72898fec9f026ef10aa6e928afc1bf631320c5d03b19d8972d",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.02278919999662321,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.022879700001794845,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": true,
+        "query": 2
+      }
+    },
+    {
+      "sha256": "2971526564d189dc5fbbab5e0abd593461bb87bfb97151ab0a4114e888a244ae",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.031502500001806766,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.027908800009754486,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": true,
+        "query": 3
+      }
+    },
+    {
+      "sha256": "d87c1fdaed04d5b13a48a49eed4459f7e0bfa79ec3edb776c78bd57d2c2473b4",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.0238002999976743,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.022246399996220134,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": true,
+        "query": 4
+      }
+    },
+    {
+      "sha256": "28c478a4613637cc9e87f692dc9c535bc409b756e01101a98ce93ab0237c8199",
+      "valid": true,
+      "oracle": "outside",
+      "secondary_oracle": "outside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.022929700004169717,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.024766700007603504,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 0,
+        "reverse": true,
+        "query": 5
+      }
+    },
+    {
+      "sha256": "b94fff58b82d06454d173dc8e5fdeaf5de01cf68826b8abd61cd0ba9d28ad904",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.021926699992036447,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.024602899997262284,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "YES",
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 1,
+        "reverse": false,
+        "query": 0
+      }
+    },
+    {
+      "sha256": "bea865cebef9dd4be380017a4bddb9347e8c7aaa01c9675118553e7a06a18649",
+      "valid": true,
+      "oracle": "inside",
+      "secondary_oracle": "inside",
+      "reference": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "YES\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.02380470000207424,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.024623199991765432,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "checked_answer": "NO",
+      "repeat": {
+        "status": "ok",
+        "returncode": 0,
+        "stdout": "NO\r\n",
+        "stderr": "",
+        "elapsed_seconds": 0.024592699992354028,
+        "truncated_stdout": false,
+        "truncated_stderr": false
+      },
+      "confirmed_answer_divergence": true,
+      "recipe": {
+        "template": "l_shape",
+        "scale": 1,
+        "offset": [
+          0,
+          0
+        ],
+        "reflect": false,
+        "rotate": 1,
+        "reverse": false,
+        "query": 1
+      },
+      "saved_input": "solutions/polygon_constructions/countertests/10-1.in"
+    }
+  ],
+  "saved_input": "solutions/polygon_constructions/countertests/10-1.in",
+  "seconds": 0.8016
+}
