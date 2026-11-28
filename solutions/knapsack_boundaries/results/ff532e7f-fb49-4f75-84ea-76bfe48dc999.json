@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-28T01:13:04.965782+00:00",
+  "archive": {
+    "workspace": "solutions/knapsack_boundaries",
+    "archive": "solutions/knapsack_boundaries/submission.zip",
+    "sha256": "07426e1a0920dcbfffacfe6939a0d5824ef13c1de67e602d3732ad4f3a5c4cb2",
+    "countertests": [
+      "4-4.in",
+      "4-5.in"
+    ]
+  },
+  "submission_id": "ff532e7f-fb49-4f75-84ea-76bfe48dc999",
+  "summary": {
+    "total_hacks": 2
+  },
+  "response": {
+    "results": {
+      "4-4": "HACKED",
+      "4-5": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "ff532e7f-fb49-4f75-84ea-76bfe48dc999"
+  }
+}

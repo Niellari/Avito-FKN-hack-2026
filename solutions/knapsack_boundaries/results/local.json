@@ -1,0 +1,892 @@
+{
+  "schema_version": 1,
+  "generator_sha256": "8530af96005eac8322ffa5f1e3d0ba83fcd257d06696bb7cfdbce12daec38b44",
+  "seed": null,
+  "source_hashes": {
+    "4-4": {
+      "statement": "4516173f6115730d9943110547894b76ed39b67169a07d46e36704842a328f11",
+      "reference": "fd7e70eeb433077ed6ed146dd2fe8680876587edd13da7db1a8f28a9be30273e",
+      "wrong": "2e31be4535de6b4c5dcb4807e13c8ebf1ef220ee3d90d4398413214d8f1ca0f5"
+    },
+    "4-5": {
+      "statement": "4516173f6115730d9943110547894b76ed39b67169a07d46e36704842a328f11",
+      "reference": "fd7e70eeb433077ed6ed146dd2fe8680876587edd13da7db1a8f28a9be30273e",
+      "wrong": "a1eb68d81321fd16721b67397286bb42bc9aeece028fe165a99bd96826a2fff9"
+    }
+  },
+  "excluded_previous": 21,
+  "checks": [
+    {
+      "pair": "4-4",
+      "family": "empty_boundary",
+      "sha256": "b3298da140cc4853d0b8a5df7b290ff7bd07a12b7a3ead7f6c0afd2eb5a30540",
+      "capacity": 1,
+      "masses": [
+        2
+      ],
+      "values": [
+        1
+      ],
+      "expected_value": 0,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "empty_boundary",
+      "sha256": "b3298da140cc4853d0b8a5df7b290ff7bd07a12b7a3ead7f6c0afd2eb5a30540",
+      "capacity": 1,
+      "masses": [
+        2
+      ],
+      "values": [
+        1
+      ],
+      "expected_value": 0,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-4",
+      "family": "empty_boundary",
+      "sha256": "4be9ea1fbbfdea45c4cd3d8a9f1e07dd2d53435f5b3fcf1686ab14a7fd9e4d5e",
+      "capacity": 2,
+      "masses": [
+        2
+      ],
+      "values": [
+        1
+      ],
+      "expected_value": 1,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "empty_boundary",
+      "sha256": "4be9ea1fbbfdea45c4cd3d8a9f1e07dd2d53435f5b3fcf1686ab14a7fd9e4d5e",
+      "capacity": 2,
+      "masses": [
+        2
+      ],
+      "values": [
+        1
+      ],
+      "expected_value": 1,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "empty_boundary",
+      "sha256": "8891cda6550c159d80c45ce93983d5767fe53d878fb7b5fe9a774854833db947",
+      "capacity": 3,
+      "masses": [
+        4,
+        5
+      ],
+      "values": [
+        7,
+        8
+      ],
+      "expected_value": 0,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "empty_boundary",
+      "sha256": "8891cda6550c159d80c45ce93983d5767fe53d878fb7b5fe9a774854833db947",
+      "capacity": 3,
+      "masses": [
+        4,
+        5
+      ],
+      "values": [
+        7,
+        8
+      ],
+      "expected_value": 0,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-4",
+      "family": "empty_boundary",
+      "sha256": "d1f980bbf4a2ddc25ee1909ea98bec6bbf9a96782b9ea6bb8ea87f9d755e82a7",
+      "capacity": 4,
+      "masses": [
+        4,
+        5
+      ],
+      "values": [
+        7,
+        8
+      ],
+      "expected_value": 7,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "empty_boundary",
+      "sha256": "d1f980bbf4a2ddc25ee1909ea98bec6bbf9a96782b9ea6bb8ea87f9d755e82a7",
+      "capacity": 4,
+      "masses": [
+        4,
+        5
+      ],
+      "values": [
+        7,
+        8
+      ],
+      "expected_value": 7,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "empty_boundary",
+      "sha256": "452f3177f6ffc8f1e07d0aae69bd1a29ff4c5694db35edd7b5601e3b370da222",
+      "capacity": 5,
+      "masses": [
+        4,
+        5
+      ],
+      "values": [
+        7,
+        8
+      ],
+      "expected_value": 8,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "empty_boundary",
+      "sha256": "452f3177f6ffc8f1e07d0aae69bd1a29ff4c5694db35edd7b5601e3b370da222",
+      "capacity": 5,
+      "masses": [
+        4,
+        5
+      ],
+      "values": [
+        7,
+        8
+      ],
+      "expected_value": 8,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "d246b2bfa345c1992d7b3d814c1acf0d53a0834dc32d7934644195b28e1e2da3",
+      "capacity": 2,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 4,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "d246b2bfa345c1992d7b3d814c1acf0d53a0834dc32d7934644195b28e1e2da3",
+      "capacity": 2,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 4,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "3a7ef19abc70a4f5262c6eac759cd6349d60eda3890e45129c71007386b005f4",
+      "capacity": 3,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 5,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "3a7ef19abc70a4f5262c6eac759cd6349d60eda3890e45129c71007386b005f4",
+      "capacity": 3,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 5,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "934466752376ad6b3de1347197f75ada5ebcf11aa2bd7646b2a600c21e4b68b8",
+      "capacity": 4,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 5,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "934466752376ad6b3de1347197f75ada5ebcf11aa2bd7646b2a600c21e4b68b8",
+      "capacity": 4,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 5,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "93ffc3f60d85205cdcf8ad69057ff3b49a61a7a8e653230af59b87f3881397fc",
+      "capacity": 5,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "93ffc3f60d85205cdcf8ad69057ff3b49a61a7a8e653230af59b87f3881397fc",
+      "capacity": 5,
+      "masses": [
+        2,
+        3
+      ],
+      "values": [
+        4,
+        5
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "7c2dc48d573117c46c0c0202809fcf94070e14ceea7f0dcbe5e160e3d8aae251",
+      "capacity": 3,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 5,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "7c2dc48d573117c46c0c0202809fcf94070e14ceea7f0dcbe5e160e3d8aae251",
+      "capacity": 3,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 5,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "71de433987dd213f2b5a1e9d9fc7ff81c80ea3a1f2452c26c3d7286037db4bef",
+      "capacity": 4,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 7,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "71de433987dd213f2b5a1e9d9fc7ff81c80ea3a1f2452c26c3d7286037db4bef",
+      "capacity": 4,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 7,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "eb55bb08301bb33d7bca673c0099ca3aecc1070c72a8dc6e83e747e5e57cb582",
+      "capacity": 5,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "eb55bb08301bb33d7bca673c0099ca3aecc1070c72a8dc6e83e747e5e57cb582",
+      "capacity": 5,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "656df4f5b081fb2df70fb9810ccbb088a2023b4685907cc88cfb12d621698264",
+      "capacity": 6,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 11,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "656df4f5b081fb2df70fb9810ccbb088a2023b4685907cc88cfb12d621698264",
+      "capacity": 6,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 11,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "914753b20db01edfc5a0bfe843b915523e3675f565040dfa92fc131c5d8f4ca4",
+      "capacity": 7,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 12,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "914753b20db01edfc5a0bfe843b915523e3675f565040dfa92fc131c5d8f4ca4",
+      "capacity": 7,
+      "masses": [
+        2,
+        3,
+        4
+      ],
+      "values": [
+        4,
+        5,
+        7
+      ],
+      "expected_value": 12,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "7e18d144cf7db4f94cf5fd65f6008693816ead683d0663447ddef991df71b12b",
+      "capacity": 4,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 5,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "7e18d144cf7db4f94cf5fd65f6008693816ead683d0663447ddef991df71b12b",
+      "capacity": 4,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 5,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "e9be8ac986ec3fd4a0e242081289659ec148a8c9ebf166285c672402e3d87542",
+      "capacity": 5,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "e9be8ac986ec3fd4a0e242081289659ec148a8c9ebf166285c672402e3d87542",
+      "capacity": 5,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "87d55d53164530798bf9fd87234ae7f0a27a80e12c44af3f5aa94ea24b91c79e",
+      "capacity": 6,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "87d55d53164530798bf9fd87234ae7f0a27a80e12c44af3f5aa94ea24b91c79e",
+      "capacity": 6,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 9,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "0c7978eadec6213be6bd849924fb73204d1f51030517fcf7e6ed2c28ef4572bc",
+      "capacity": 7,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 13,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "0c7978eadec6213be6bd849924fb73204d1f51030517fcf7e6ed2c28ef4572bc",
+      "capacity": 7,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 13,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "b942592a984d27e2c9a7e7a7c085df7198c352da1deeed3a5e846b4a6a0056bf",
+      "capacity": 8,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 14,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "b942592a984d27e2c9a7e7a7c085df7198c352da1deeed3a5e846b4a6a0056bf",
+      "capacity": 8,
+      "masses": [
+        2,
+        3,
+        5
+      ],
+      "values": [
+        4,
+        5,
+        9
+      ],
+      "expected_value": 14,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "1937201b60e69be897d6308f59fb2f6e5a44817ecb7d6bd0beb20dcfbca19720",
+      "capacity": 4,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 7,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "1937201b60e69be897d6308f59fb2f6e5a44817ecb7d6bd0beb20dcfbca19720",
+      "capacity": 4,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 7,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "f9012168ac57506e0189ed6aebd88e187a574ea5ea4177aa8ca3be8e3d5b6270",
+      "capacity": 5,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 8,
+      "verdict": "WA",
+      "confirmed": true
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "f9012168ac57506e0189ed6aebd88e187a574ea5ea4177aa8ca3be8e3d5b6270",
+      "capacity": 5,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 8,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "40285e22ad9dc617fc2ed79c7028429da0bede25fbdbe006d6dc916237c3d7a2",
+      "capacity": 8,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 15,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "40285e22ad9dc617fc2ed79c7028429da0bede25fbdbe006d6dc916237c3d7a2",
+      "capacity": 8,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 15,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "537a5b2897a50a0ad7a53b051e2eb06a0b9171a8b22de9de225002cb329783bf",
+      "capacity": 9,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 15,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "537a5b2897a50a0ad7a53b051e2eb06a0b9171a8b22de9de225002cb329783bf",
+      "capacity": 9,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 15,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-4",
+      "family": "close_optima",
+      "sha256": "95b847d6645535f1c5ec3f4c9ab3fe0fe847d30cf00dcc23063f3d69e0288231",
+      "capacity": 12,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 22,
+      "verdict": "SAME",
+      "confirmed": false
+    },
+    {
+      "pair": "4-5",
+      "family": "close_optima",
+      "sha256": "95b847d6645535f1c5ec3f4c9ab3fe0fe847d30cf00dcc23063f3d69e0288231",
+      "capacity": 12,
+      "masses": [
+        4,
+        5,
+        8
+      ],
+      "values": [
+        7,
+        8,
+        15
+      ],
+      "expected_value": 22,
+      "verdict": "SAME",
+      "confirmed": false
+    }
+  ],
+  "saved_inputs": [
+    "4-4",
+    "4-5"
+  ]
+}

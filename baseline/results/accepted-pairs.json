@@ -75,6 +75,18 @@
       "primary_result": "baseline/results/progress.json"
     },
     {
+      "pair": "4-4",
+      "input": "baseline/countertests/4-4.in",
+      "origin": "solutions/knapsack_boundaries/countertests/4-4.in",
+      "primary_result": "solutions/knapsack_boundaries/results/ff532e7f-fb49-4f75-84ea-76bfe48dc999.json"
+    },
+    {
+      "pair": "4-5",
+      "input": "baseline/countertests/4-5.in",
+      "origin": "solutions/knapsack_boundaries/countertests/4-5.in",
+      "primary_result": "solutions/knapsack_boundaries/results/ff532e7f-fb49-4f75-84ea-76bfe48dc999.json"
+    },
+    {
       "pair": "5-1",
       "input": "baseline/countertests/5-1.in",
       "origin": "manual baseline",
