@@ -105,6 +105,12 @@
       "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
     },
     {
+      "pair": "6-1",
+      "input": "baseline/countertests/6-1.in",
+      "origin": "solutions/card_boundaries/countertests/6-1.in",
+      "primary_result": "solutions/card_boundaries/results/cfec0059-3f74-4feb-b65f-5b06b14791df.json"
+    },
+    {
       "pair": "6-2",
       "input": "baseline/countertests/6-2.in",
       "origin": "solutions/candidate_replay/countertests/6-2.in",
