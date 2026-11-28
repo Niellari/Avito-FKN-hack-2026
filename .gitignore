@@ -8,6 +8,9 @@ desktop.ini
 official/problems/
 official/problems.zip
 
+# Локальные условия и исходники из официального комплекта.
+/tasks/task_[0-9]*/
+
 # Временный файл атомарной сборки архива.
 baseline/submission.zip.tmp
 

@@ -269,6 +269,39 @@ def parse_args() -> argparse.Namespace:
     probe_parser = subparsers.add_parser("probe")
     probe_parser.set_defaults(handler=probe)
 
+    local_parser = subparsers.add_parser(
+        "local-agent", help="Скиллы и JSON-инструменты; результаты сохраняются только локально"
+    )
+    local_parser.add_argument("--problem", type=int, required=True)
+    local_parser.add_argument("--wrong", type=int, required=True)
+    local_parser.add_argument("--task-dir", help="По умолчанию tasks/task_<номер>")
+    local_parser.add_argument("--instructions-file", help="Дополнительный локальный промпт UTF-8")
+    mode = local_parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--replay", help="JSON-массив ответов; полностью без сети")
+    mode.add_argument("--model-api", action="store_true", help="Обращаться только к API модели")
+    local_parser.add_argument("--max-turns", type=int, default=12)
+    local_parser.add_argument("--max-tokens", type=int, default=3072)
+    local_parser.add_argument("--program-timeout", type=float, default=2.0)
+    local_parser.add_argument("--max-input-bytes", type=int, default=128 * 1024)
+    from local_agent import command as local_command
+    local_parser.set_defaults(handler=local_command)
+
+    task_parser = subparsers.add_parser(
+        "task-agent", help="Самостоятельно обработать все проверяемые программы локальной задачи"
+    )
+    task_parser.add_argument("--task-dir", required=True)
+    task_mode = task_parser.add_mutually_exclusive_group(required=True)
+    task_mode.add_argument("--model-api", action="store_true")
+    task_mode.add_argument("--replay-dir", help="Каталог JSON-ответов <задача>-<программа>.json")
+    task_mode.add_argument("--inspect", action="store_true", help="Показать комплект без API и запусков")
+    task_parser.add_argument("--resume", help="Каталог предыдущего запуска .runs/tasks/<id>")
+    task_parser.add_argument("--max-model-calls", type=int, default=30)
+    task_parser.add_argument("--turns-per-program", type=int, default=12)
+    task_parser.add_argument("--max-tokens", type=int, default=3072)
+    task_parser.add_argument("--program-timeout", type=float, default=2.0)
+    from task_agent import command as task_command
+    task_parser.set_defaults(handler=task_command)
+
     search_parser = subparsers.add_parser("search")
     search_parser.add_argument("--problem", type=int, required=True)
     search_parser.add_argument("--wrong", type=int, required=True)

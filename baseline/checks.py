@@ -247,7 +247,7 @@ class ValidatingRunner(ProgramRunner):
             code = source_bytes.decode("utf-8")
             pattern = r"bool check\(vector<vector<int>>&table, vector<int>&res\)\s*\{\s*\}"
             if code.count("check(") != 1:
-                raise BaselineError("Нельзя безопасно адаптировать 7-5.cpp для MSVC")
+                raise BaselineError("Нельзя адаптировать 7-5.cpp для MSVC с сохранением семантики")
             code, replacements = re.subn(pattern, "bool check(vector<vector<int>>&table, vector<int>&res) { return false; }", code)
             if replacements != 1:
                 raise BaselineError("Неожиданная версия 7-5.cpp")
