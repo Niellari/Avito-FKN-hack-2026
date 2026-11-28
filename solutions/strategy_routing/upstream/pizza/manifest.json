@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 38,
+  "name": "1555_A. PizzaForces",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "6\n12\n15\n300\n1\n9999999999999999\n3\n",
+  "public_output": "30\n40\n750\n15\n25000000000000000\n15\n",
+  "description": "PizzaForces is Petya's favorite pizzeria. PizzaForces makes and sells pizzas of three sizes: small pizzas consist of 6 slices, medium ones consist of 8 slices, and large pizzas consist of 10 slices each. Baking them takes 15, 20 and 25 minutes, respectively.\n\nPetya's birthday is today, and n of his friends will come, so he decided to make an order from his favorite pizzeria. Petya wants to order so much pizza that each of his friends gets at least one slice of pizza. The cooking time of the order is the total baking time of all the pizzas in the order.\n\nYour task is to determine the minimum number of minutes that is needed to make pizzas containing at least n slices in total. For example: \n\n  * if 12 friends come to Petya's birthday, he has to order pizzas containing at least 12 slices in total. He can order two small pizzas, containing exactly 12 slices, and the time to bake them is 30 minutes; \n  * if 15 friends come to Petya's birthday, he has to order pizzas containing at least 15 slices in total. He can order a small pizza and a large pizza, containing 16 slices, and the time to bake them is 40 minutes; \n  * if 300 friends come to Petya's birthday, he has to order pizzas containing at least 300 slices in total. He can order 15 small pizzas, 10 medium pizzas and 13 large pizzas, in total they contain 15 ⋅ 6 + 10 ⋅ 8 + 13 ⋅ 10 = 300 slices, and the total time to bake them is 15 ⋅ 15 + 10 ⋅ 20 + 13 ⋅ 25 = 750 minutes; \n  * if only one friend comes to Petya's birthday, he can order a small pizza, and the time to bake it is 15 minutes. \n\nInput\n\nThe first line contains a single integer t (1 ≤ t ≤ 10^4) — the number of testcases.\n\nEach testcase consists of a single line that contains a single integer n (1 ≤ n ≤ 10^{16}) — the number of Petya's friends.\n\nOutput\n\nFor each testcase, print one integer — the minimum number of minutes that is needed to bake pizzas containing at least n slices in total.\n\nExample\n\nInput\n\n\n6\n12\n15\n300\n1\n9999999999999999\n3\n\n\nOutput\n\n\n30\n40\n750\n15\n25000000000000000\n15",
+  "selected": {
+    "reference": {
+      "upstream_index": 249,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "bec4e944e924c024072fa817aa036444507cfa6be1d8aaa5689815ca525a4513",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 266,
+      "shorter_safe_candidates_tested": 5,
+      "sha256": "34d5ed0814f4de53906f9e355dc7b9a0bb60f6fc01b4fb52fa3c5756be964b12",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

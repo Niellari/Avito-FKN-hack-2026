@@ -1,0 +1,2111 @@
+{
+  "schema_version": 1,
+  "task": "coins_rows",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 40,
+  "source_sha256": {
+    "protocol": "13a37e37526d7f9e76069246a89d44f902f5355072439f50709e2b7581967896",
+    "runner": "52f6e6c0ac7bc657544381d134cfb91c72610ece3d119f41a229ac9edac7a073",
+    "manifest": "6a967be3d15da138299b92134b15c9ec889dc3b79688abde0ddc988cc6d78ae3",
+    "reference": "1ee13b823af4116bdaa8edf513120447bb03dd8104803abd2a92a6df1be30ba7",
+    "checked": "b0eff7a71f4878b5829be46c00af12a7a2d81dfc80d829b6c246f717f19591b2"
+  },
+  "candidate_pools": {
+    "boundary": [
+      {
+        "label": "boundary_0",
+        "stdin": "1\n1\n1\n10000\n"
+      },
+      {
+        "label": "boundary_1",
+        "stdin": "1\n2\n10000 1\n1 10000\n"
+      },
+      {
+        "label": "boundary_2",
+        "stdin": "1\n3\n1 10000 1\n10000 1 10000\n"
+      },
+      {
+        "label": "boundary_3",
+        "stdin": "1\n4\n10000 1 10000 1\n1 10000 1 10000\n"
+      },
+      {
+        "label": "boundary_4",
+        "stdin": "1\n5\n1 10000 1 10000 1\n10000 1 10000 1 10000\n"
+      },
+      {
+        "label": "boundary_5",
+        "stdin": "1\n6\n10000 1 10000 1 10000 1\n1 10000 1 10000 1 10000\n"
+      },
+      {
+        "label": "boundary_6",
+        "stdin": "1\n7\n1 10000 1 10000 1 10000 1\n10000 1 10000 1 10000 1 10000\n"
+      },
+      {
+        "label": "boundary_7",
+        "stdin": "1\n8\n10000 1 10000 1 10000 1 10000 1\n1 10000 1 10000 1 10000 1 10000\n"
+      },
+      {
+        "label": "boundary_8",
+        "stdin": "1\n1\n10000\n1\n"
+      },
+      {
+        "label": "boundary_9",
+        "stdin": "1\n2\n1 10000\n10000 1\n"
+      },
+      {
+        "label": "boundary_10",
+        "stdin": "1\n3\n10000 1 10000\n1 10000 1\n"
+      },
+      {
+        "label": "boundary_11",
+        "stdin": "1\n4\n1 10000 1 10000\n10000 1 10000 1\n"
+      },
+      {
+        "label": "boundary_12",
+        "stdin": "1\n5\n10000 1 10000 1 10000\n1 10000 1 10000 1\n"
+      },
+      {
+        "label": "boundary_13",
+        "stdin": "1\n6\n1 10000 1 10000 1 10000\n10000 1 10000 1 10000 1\n"
+      },
+      {
+        "label": "boundary_14",
+        "stdin": "1\n7\n10000 1 10000 1 10000 1 10000\n1 10000 1 10000 1 10000 1\n"
+      },
+      {
+        "label": "boundary_15",
+        "stdin": "1\n8\n1 10000 1 10000 1 10000 1 10000\n10000 1 10000 1 10000 1 10000 1\n"
+      },
+      {
+        "label": "boundary_16",
+        "stdin": "1\n1\n2\n9999\n"
+      },
+      {
+        "label": "boundary_17",
+        "stdin": "1\n2\n9999 2\n2 9999\n"
+      },
+      {
+        "label": "boundary_18",
+        "stdin": "1\n3\n2 9999 2\n9999 2 9999\n"
+      },
+      {
+        "label": "boundary_19",
+        "stdin": "1\n4\n9999 2 9999 2\n2 9999 2 9999\n"
+      },
+      {
+        "label": "boundary_20",
+        "stdin": "1\n5\n2 9999 2 9999 2\n9999 2 9999 2 9999\n"
+      },
+      {
+        "label": "boundary_21",
+        "stdin": "1\n6\n9999 2 9999 2 9999 2\n2 9999 2 9999 2 9999\n"
+      },
+      {
+        "label": "boundary_22",
+        "stdin": "1\n7\n2 9999 2 9999 2 9999 2\n9999 2 9999 2 9999 2 9999\n"
+      },
+      {
+        "label": "boundary_23",
+        "stdin": "1\n8\n9999 2 9999 2 9999 2 9999 2\n2 9999 2 9999 2 9999 2 9999\n"
+      },
+      {
+        "label": "boundary_24",
+        "stdin": "1\n1\n9999\n2\n"
+      },
+      {
+        "label": "boundary_25",
+        "stdin": "1\n2\n2 9999\n9999 2\n"
+      },
+      {
+        "label": "boundary_26",
+        "stdin": "1\n3\n9999 2 9999\n2 9999 2\n"
+      },
+      {
+        "label": "boundary_27",
+        "stdin": "1\n4\n2 9999 2 9999\n9999 2 9999 2\n"
+      },
+      {
+        "label": "boundary_28",
+        "stdin": "1\n5\n9999 2 9999 2 9999\n2 9999 2 9999 2\n"
+      },
+      {
+        "label": "boundary_29",
+        "stdin": "1\n6\n2 9999 2 9999 2 9999\n9999 2 9999 2 9999 2\n"
+      },
+      {
+        "label": "boundary_30",
+        "stdin": "1\n7\n9999 2 9999 2 9999 2 9999\n2 9999 2 9999 2 9999 2\n"
+      },
+      {
+        "label": "boundary_31",
+        "stdin": "1\n8\n2 9999 2 9999 2 9999 2 9999\n9999 2 9999 2 9999 2 9999 2\n"
+      }
+    ],
+    "mutation": [
+      {
+        "label": "mutation_0",
+        "stdin": "1\n3\n2 3 7\n3 5 1\n"
+      },
+      {
+        "label": "mutation_2",
+        "stdin": "1\n1\n5\n7\n"
+      },
+      {
+        "label": "mutation_3",
+        "stdin": "1\n3\n1 3 7\n2 5 1\n"
+      },
+      {
+        "label": "mutation_4",
+        "stdin": "1\n3\n1 3 9\n4 5 1\n"
+      },
+      {
+        "label": "mutation_5",
+        "stdin": "1\n1\n4\n6\n"
+      },
+      {
+        "label": "mutation_6",
+        "stdin": "1\n3\n1 4 7\n3 5 1\n"
+      },
+      {
+        "label": "mutation_7",
+        "stdin": "1\n3\n1 2 9\n3 5 1\n"
+      },
+      {
+        "label": "mutation_8",
+        "stdin": "1\n1\n6\n7\n"
+      },
+      {
+        "label": "mutation_9",
+        "stdin": "1\n3\n1 3 7\n3 4 1\n"
+      },
+      {
+        "label": "mutation_10",
+        "stdin": "1\n3\n1 3 9\n3 6 1\n"
+      },
+      {
+        "label": "mutation_11",
+        "stdin": "1\n1\n4\n5\n"
+      },
+      {
+        "label": "mutation_12",
+        "stdin": "1\n3\n1 3 8\n3 5 1\n"
+      },
+      {
+        "label": "mutation_14",
+        "stdin": "1\n1\n7\n7\n"
+      },
+      {
+        "label": "mutation_16",
+        "stdin": "1\n3\n1 3 9\n3 5 2\n"
+      },
+      {
+        "label": "mutation_17",
+        "stdin": "1\n1\n4\n4\n"
+      },
+      {
+        "label": "mutation_18",
+        "stdin": "1\n3\n3 3 7\n3 5 1\n"
+      },
+      {
+        "label": "mutation_20",
+        "stdin": "1\n1\n8\n7\n"
+      },
+      {
+        "label": "mutation_21",
+        "stdin": "1\n3\n1 3 7\n1 5 1\n"
+      },
+      {
+        "label": "mutation_22",
+        "stdin": "1\n3\n1 3 9\n5 5 1\n"
+      },
+      {
+        "label": "mutation_23",
+        "stdin": "1\n1\n4\n3\n"
+      },
+      {
+        "label": "mutation_24",
+        "stdin": "1\n3\n1 5 7\n3 5 1\n"
+      },
+      {
+        "label": "mutation_25",
+        "stdin": "1\n3\n1 1 9\n3 5 1\n"
+      },
+      {
+        "label": "mutation_26",
+        "stdin": "1\n1\n9\n7\n"
+      },
+      {
+        "label": "mutation_27",
+        "stdin": "1\n3\n1 3 7\n3 3 1\n"
+      },
+      {
+        "label": "mutation_28",
+        "stdin": "1\n3\n1 3 9\n3 7 1\n"
+      },
+      {
+        "label": "mutation_29",
+        "stdin": "1\n1\n4\n2\n"
+      },
+      {
+        "label": "mutation_32",
+        "stdin": "1\n1\n10\n7\n"
+      },
+      {
+        "label": "mutation_34",
+        "stdin": "1\n3\n1 3 9\n3 5 3\n"
+      },
+      {
+        "label": "mutation_35",
+        "stdin": "1\n1\n4\n1\n"
+      },
+      {
+        "label": "mutation_36",
+        "stdin": "1\n3\n4 3 7\n3 5 1\n"
+      },
+      {
+        "label": "mutation_38",
+        "stdin": "1\n1\n11\n7\n"
+      },
+      {
+        "label": "mutation_40",
+        "stdin": "1\n3\n1 3 9\n6 5 1\n"
+      }
+    ],
+    "random": [
+      {
+        "label": "random_0",
+        "stdin": "1\n7\n8388 1098 6573 7885 6103 83 10000\n3395 9909 5937 3297 1 6752 4069\n"
+      },
+      {
+        "label": "random_1",
+        "stdin": "1\n2\n4696 2557\n8901 3775\n"
+      },
+      {
+        "label": "random_2",
+        "stdin": "1\n5\n5661 3364 9886 10000 1717\n6448 2105 1 9857 10000\n"
+      },
+      {
+        "label": "random_3",
+        "stdin": "1\n8\n7577 7186 10000 4277 1 9166 4163 4898\n5910 6959 845 2734 7031 2189 5260 6358\n"
+      },
+      {
+        "label": "random_4",
+        "stdin": "1\n2\n10000 10000\n5622 3962\n"
+      },
+      {
+        "label": "random_5",
+        "stdin": "1\n6\n9056 6153 4941 9316 468 9805\n8806 4187 10000 10000 7655 938\n"
+      },
+      {
+        "label": "random_6",
+        "stdin": "1\n8\n3066 9157 9389 1 93 2687 9332 10000\n1 8826 5540 1144 6475 2061 10000 961\n"
+      },
+      {
+        "label": "random_7",
+        "stdin": "1\n5\n10000 10000 2278 4189 8948\n7712 7137 9357 3299 3133\n"
+      },
+      {
+        "label": "random_8",
+        "stdin": "1\n8\n3701 7500 8652 3941 3101 7362 6807 147\n2705 5290 4132 1707 10000 7023 6390 3137\n"
+      },
+      {
+        "label": "random_9",
+        "stdin": "1\n1\n1\n4233\n"
+      },
+      {
+        "label": "random_10",
+        "stdin": "1\n7\n8428 6379 3960 2592 7703 7019 9055\n3603 1 580 1 4758 380 1\n"
+      },
+      {
+        "label": "random_11",
+        "stdin": "1\n8\n1081 3214 4585 10000 3748 4176 1196 7500\n1160 271 6304 9100 7614 4154 3313 2414\n"
+      },
+      {
+        "label": "random_12",
+        "stdin": "1\n4\n1630 2050 1977 7967\n10000 6747 5872 681\n"
+      },
+      {
+        "label": "random_13",
+        "stdin": "1\n1\n9777\n9305\n"
+      },
+      {
+        "label": "random_14",
+        "stdin": "1\n6\n1702 8607 10000 8814 1 2781\n1 5028 6938 2958 1464 2521\n"
+      },
+      {
+        "label": "random_15",
+        "stdin": "1\n8\n1107 9266 2282 4159 8795 8603 4860 5576\n9240 1 4627 5401 1 1 5441 7451\n"
+      },
+      {
+        "label": "random_16",
+        "stdin": "1\n8\n1 8557 8349 6418 790 1001 7403 742\n1 8796 2294 2570 7129 3109 1411 10000\n"
+      },
+      {
+        "label": "random_17",
+        "stdin": "1\n6\n2842 861 62 6148 3542 3820\n7323 6551 9281 5744 2448 9272\n"
+      },
+      {
+        "label": "random_18",
+        "stdin": "1\n1\n7243\n6794\n"
+      },
+      {
+        "label": "random_19",
+        "stdin": "1\n5\n10000 1 6329 359 7098\n9761 2660 6209 5542 10000\n"
+      },
+      {
+        "label": "random_20",
+        "stdin": "1\n4\n1 6722 2284 1\n1 644 1285 9086\n"
+      },
+      {
+        "label": "random_21",
+        "stdin": "1\n6\n10000 7325 10000 2385 8939 9402\n3900 9614 2720 10000 456 4527\n"
+      },
+      {
+        "label": "random_22",
+        "stdin": "1\n3\n3955 3332 6749\n4936 2303 4809\n"
+      },
+      {
+        "label": "random_23",
+        "stdin": "1\n4\n1 8015 625 8743\n4977 1 3607 9007\n"
+      },
+      {
+        "label": "random_24",
+        "stdin": "1\n6\n10000 2994 5678 5298 2046 37\n4469 7851 6332 4307 3945 3143\n"
+      },
+      {
+        "label": "random_25",
+        "stdin": "1\n3\n314 2159 3600\n3093 9289 3823\n"
+      },
+      {
+        "label": "random_26",
+        "stdin": "1\n6\n10000 1254 50 10000 1446 9644\n7373 7563 7248 6122 5560 7422\n"
+      },
+      {
+        "label": "random_27",
+        "stdin": "1\n2\n4530 327\n4063 1\n"
+      },
+      {
+        "label": "random_28",
+        "stdin": "1\n5\n2754 1 8428 7887 6785\n275 7248 9577 1 9519\n"
+      },
+      {
+        "label": "random_29",
+        "stdin": "1\n8\n789 9156 5207 7357 3014 5346 4788 7231\n2797 5917 1093 5904 5942 5131 839 8788\n"
+      },
+      {
+        "label": "random_30",
+        "stdin": "1\n1\n1823\n8651\n"
+      },
+      {
+        "label": "random_31",
+        "stdin": "1\n6\n5477 5244 8988 7722 10000 1482\n7077 8040 259 4444 2518 1871\n"
+      }
+    ],
+    "scale": [
+      {
+        "label": "scale_0",
+        "stdin": "1\n10\n1 2 3 4 5 6 7 8 9 10\n998 999 1000 1001 1002 1003 1004 1005 1006 1007\n"
+      },
+      {
+        "label": "scale_1",
+        "stdin": "1\n11\n1 3 5 7 9 11 13 15 17 19 21\n998 1000 1002 1004 1006 1008 1010 1012 1014 1016 1018\n"
+      },
+      {
+        "label": "scale_2",
+        "stdin": "1\n12\n1 4 7 10 13 16 19 22 25 28 31 34\n998 1001 1004 1007 1010 1013 1016 1019 1022 1025 1028 1031\n"
+      },
+      {
+        "label": "scale_3",
+        "stdin": "1\n13\n1 5 9 13 17 21 25 29 33 37 41 45 49\n998 1002 1006 1010 1014 1018 1022 1026 1030 1034 1038 1042 1046\n"
+      },
+      {
+        "label": "scale_4",
+        "stdin": "1\n14\n1 6 11 16 21 26 31 36 41 46 51 56 61 66\n998 1003 1008 1013 1018 1023 1028 1033 1038 1043 1048 1053 1058 1063\n"
+      },
+      {
+        "label": "scale_5",
+        "stdin": "1\n15\n1 7 13 19 25 31 37 43 49 55 61 67 73 79 85\n998 1004 1010 1016 1022 1028 1034 1040 1046 1052 1058 1064 1070 1076 1082\n"
+      },
+      {
+        "label": "scale_6",
+        "stdin": "1\n16\n1 8 15 22 29 36 43 50 57 64 71 78 85 92 99 106\n998 1005 1012 1019 1026 1033 1040 1047 1054 1061 1068 1075 1082 1089 1096 1103\n"
+      },
+      {
+        "label": "scale_7",
+        "stdin": "1\n17\n1 9 17 25 33 41 49 57 65 73 81 89 97 105 113 121 129\n998 1006 1014 1022 1030 1038 1046 1054 1062 1070 1078 1086 1094 1102 1110 1118 1126\n"
+      },
+      {
+        "label": "scale_8",
+        "stdin": "1\n18\n1 10 19 28 37 46 55 64 73 82 91 100 109 118 127 136 145 154\n998 1007 1016 1025 1034 1043 1052 1061 1070 1079 1088 1097 1106 1115 1124 1133 1142 1151\n"
+      },
+      {
+        "label": "scale_9",
+        "stdin": "1\n19\n1 11 21 31 41 51 61 71 81 91 101 111 121 131 141 151 161 171 181\n998 1008 1018 1028 1038 1048 1058 1068 1078 1088 1098 1108 1118 1128 1138 1148 1158 1168 1178\n"
+      },
+      {
+        "label": "scale_10",
+        "stdin": "1\n20\n1 12 23 34 45 56 67 78 89 100 111 122 133 144 155 166 177 188 199 210\n998 1009 1020 1031 1042 1053 1064 1075 1086 1097 1108 1119 1130 1141 1152 1163 1174 1185 1196 1207\n"
+      },
+      {
+        "label": "scale_11",
+        "stdin": "1\n10\n1 13 25 37 49 61 73 85 97 109\n998 1010 1022 1034 1046 1058 1070 1082 1094 1106\n"
+      },
+      {
+        "label": "scale_12",
+        "stdin": "1\n11\n1 14 27 40 53 66 79 92 105 118 131\n998 1011 1024 1037 1050 1063 1076 1089 1102 1115 1128\n"
+      },
+      {
+        "label": "scale_13",
+        "stdin": "1\n12\n1 15 29 43 57 71 85 99 113 127 141 155\n998 1012 1026 1040 1054 1068 1082 1096 1110 1124 1138 1152\n"
+      },
+      {
+        "label": "scale_14",
+        "stdin": "1\n13\n1 16 31 46 61 76 91 106 121 136 151 166 181\n998 1013 1028 1043 1058 1073 1088 1103 1118 1133 1148 1163 1178\n"
+      },
+      {
+        "label": "scale_15",
+        "stdin": "1\n14\n1 17 33 49 65 81 97 113 129 145 161 177 193 209\n998 1014 1030 1046 1062 1078 1094 1110 1126 1142 1158 1174 1190 1206\n"
+      },
+      {
+        "label": "scale_16",
+        "stdin": "1\n15\n1 18 35 52 69 86 103 120 137 154 171 188 205 222 239\n998 1015 1032 1049 1066 1083 1100 1117 1134 1151 1168 1185 1202 1219 1236\n"
+      },
+      {
+        "label": "scale_17",
+        "stdin": "1\n16\n1 19 37 55 73 91 109 127 145 163 181 199 217 235 253 271\n998 1016 1034 1052 1070 1088 1106 1124 1142 1160 1178 1196 1214 1232 1250 1268\n"
+      },
+      {
+        "label": "scale_18",
+        "stdin": "1\n17\n1 20 39 58 77 96 115 134 153 172 191 210 229 248 267 286 305\n998 1017 1036 1055 1074 1093 1112 1131 1150 1169 1188 1207 1226 1245 1264 1283 1302\n"
+      },
+      {
+        "label": "scale_19",
+        "stdin": "1\n18\n1 21 41 61 81 101 121 141 161 181 201 221 241 261 281 301 321 341\n998 1018 1038 1058 1078 1098 1118 1138 1158 1178 1198 1218 1238 1258 1278 1298 1318 1338\n"
+      },
+      {
+        "label": "scale_20",
+        "stdin": "1\n19\n1 22 43 64 85 106 127 148 169 190 211 232 253 274 295 316 337 358 379\n998 1019 1040 1061 1082 1103 1124 1145 1166 1187 1208 1229 1250 1271 1292 1313 1334 1355 1376\n"
+      },
+      {
+        "label": "scale_21",
+        "stdin": "1\n20\n1 23 45 67 89 111 133 155 177 199 221 243 265 287 309 331 353 375 397 419\n998 1020 1042 1064 1086 1108 1130 1152 1174 1196 1218 1240 1262 1284 1306 1328 1350 1372 1394 1416\n"
+      },
+      {
+        "label": "scale_22",
+        "stdin": "1\n10\n1 24 47 70 93 116 139 162 185 208\n998 1021 1044 1067 1090 1113 1136 1159 1182 1205\n"
+      },
+      {
+        "label": "scale_23",
+        "stdin": "1\n11\n1 25 49 73 97 121 145 169 193 217 241\n998 1022 1046 1070 1094 1118 1142 1166 1190 1214 1238\n"
+      },
+      {
+        "label": "scale_24",
+        "stdin": "1\n12\n1 26 51 76 101 126 151 176 201 226 251 276\n998 1023 1048 1073 1098 1123 1148 1173 1198 1223 1248 1273\n"
+      },
+      {
+        "label": "scale_25",
+        "stdin": "1\n13\n1 27 53 79 105 131 157 183 209 235 261 287 313\n998 1024 1050 1076 1102 1128 1154 1180 1206 1232 1258 1284 1310\n"
+      },
+      {
+        "label": "scale_26",
+        "stdin": "1\n14\n1 28 55 82 109 136 163 190 217 244 271 298 325 352\n998 1025 1052 1079 1106 1133 1160 1187 1214 1241 1268 1295 1322 1349\n"
+      },
+      {
+        "label": "scale_27",
+        "stdin": "1\n15\n1 29 57 85 113 141 169 197 225 253 281 309 337 365 393\n998 1026 1054 1082 1110 1138 1166 1194 1222 1250 1278 1306 1334 1362 1390\n"
+      },
+      {
+        "label": "scale_28",
+        "stdin": "1\n16\n1 30 59 88 117 146 175 204 233 262 291 320 349 378 407 436\n998 1027 1056 1085 1114 1143 1172 1201 1230 1259 1288 1317 1346 1375 1404 1433\n"
+      },
+      {
+        "label": "scale_29",
+        "stdin": "1\n17\n1 31 61 91 121 151 181 211 241 271 301 331 361 391 421 451 481\n998 1028 1058 1088 1118 1148 1178 1208 1238 1268 1298 1328 1358 1388 1418 1448 1478\n"
+      },
+      {
+        "label": "scale_30",
+        "stdin": "1\n18\n1 32 63 94 125 156 187 218 249 280 311 342 373 404 435 466 497 528\n998 1029 1060 1091 1122 1153 1184 1215 1246 1277 1308 1339 1370 1401 1432 1463 1494 1525\n"
+      },
+      {
+        "label": "scale_31",
+        "stdin": "1\n19\n1 33 65 97 129 161 193 225 257 289 321 353 385 417 449 481 513 545 577\n998 1030 1062 1094 1126 1158 1190 1222 1254 1286 1318 1350 1382 1414 1446 1478 1510 1542 1574\n"
+      }
+    ]
+  },
+  "probes": {
+    "boundary": {
+      "stdin": "1\n1\n1\n10000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "0\n",
+        "stderr_tail": "",
+        "seconds": 0.0402,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "0\n",
+        "stderr_tail": "",
+        "seconds": 0.0267,
+        "correct": true
+      }
+    },
+    "mutation": {
+      "stdin": "1\n3\n2 3 7\n3 5 1\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n",
+        "stderr_tail": "",
+        "seconds": 0.0238,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n",
+        "stderr_tail": "",
+        "seconds": 0.0215,
+        "correct": true
+      }
+    },
+    "random": {
+      "stdin": "1\n7\n8388 1098 6573 7885 6103 83 10000\n3395 9909 5937 3297 1 6752 4069\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "19241\n",
+        "stderr_tail": "",
+        "seconds": 0.0219,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "19241\n",
+        "stderr_tail": "",
+        "seconds": 0.0232,
+        "correct": true
+      }
+    },
+    "scale": {
+      "stdin": "1\n10\n1 2 3 4 5 6 7 8 9 10\n998 999 1000 1001 1002 1003 1004 1005 1006 1007\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "54\n",
+        "stderr_tail": "",
+        "seconds": 0.0218,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "54\n",
+        "stderr_tail": "",
+        "seconds": 0.0229,
+        "correct": true
+      }
+    }
+  },
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-21638c65-d24e-409b-ad78-bcde5fa9fa38",
+  "usage": {
+    "prompt_tokens": 944,
+    "total_tokens": 1004,
+    "completion_tokens": 60,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 1.1867976999928942,
+  "model_response": "```json\n{\"strategy\":\"mutation\",\"reason\":\"The mutation strategy has consistently produced correct outputs across all tested cases (including the provided examples), and it directly modifies known valid examples to explore edge-case behavior while maintaining correctness. This makes it the most reliable for identifying potential divergences.\"\n}\n```",
+  "choice": "mutation",
+  "reason": "The mutation strategy has consistently produced correct outputs across all tested cases (including the provided examples), and it directly modifies known valid examples to explore edge-case behavior while maintaining correctness. This makes it the most reliable for identifying potential divergences.",
+  "parse_error": null,
+  "fallback_to_fixed": false,
+  "fixed": [
+    {
+      "strategy": "boundary",
+      "index": 0,
+      "label": "boundary_0",
+      "result": {
+        "stdin": "1\n1\n1\n10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0402,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0267,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 0,
+      "label": "mutation_0",
+      "result": {
+        "stdin": "1\n3\n2 3 7\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0238,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0215,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 0,
+      "label": "random_0",
+      "result": {
+        "stdin": "1\n7\n8388 1098 6573 7885 6103 83 10000\n3395 9909 5937 3297 1 6752 4069\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "19241\n",
+          "stderr_tail": "",
+          "seconds": 0.0219,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "19241\n",
+          "stderr_tail": "",
+          "seconds": 0.0232,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 0,
+      "label": "scale_0",
+      "result": {
+        "stdin": "1\n10\n1 2 3 4 5 6 7 8 9 10\n998 999 1000 1001 1002 1003 1004 1005 1006 1007\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "54\n",
+          "stderr_tail": "",
+          "seconds": 0.0218,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "54\n",
+          "stderr_tail": "",
+          "seconds": 0.0229,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 1,
+      "label": "boundary_1",
+      "result": {
+        "stdin": "1\n2\n10000 1\n1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0252,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0223,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 1,
+      "label": "mutation_2",
+      "result": {
+        "stdin": "1\n1\n5\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0248,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 1,
+      "label": "random_1",
+      "result": {
+        "stdin": "1\n2\n4696 2557\n8901 3775\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "2557\n",
+          "stderr_tail": "",
+          "seconds": 0.0224,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "2557\n",
+          "stderr_tail": "",
+          "seconds": 0.0232,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 1,
+      "label": "scale_1",
+      "result": {
+        "stdin": "1\n11\n1 3 5 7 9 11 13 15 17 19 21\n998 1000 1002 1004 1006 1008 1010 1012 1014 1016 1018\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "120\n",
+          "stderr_tail": "",
+          "seconds": 0.023,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "120\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 2,
+      "label": "boundary_2",
+      "result": {
+        "stdin": "1\n3\n1 10000 1\n10000 1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "10000\n",
+          "stderr_tail": "",
+          "seconds": 0.0221,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "10000\n",
+          "stderr_tail": "",
+          "seconds": 0.023,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 2,
+      "label": "mutation_3",
+      "result": {
+        "stdin": "1\n3\n1 3 7\n2 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0241,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0243,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 2,
+      "label": "random_2",
+      "result": {
+        "stdin": "1\n5\n5661 3364 9886 10000 1717\n6448 2105 1 9857 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8554\n",
+          "stderr_tail": "",
+          "seconds": 0.0247,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8554\n",
+          "stderr_tail": "",
+          "seconds": 0.0252,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 2,
+      "label": "scale_2",
+      "result": {
+        "stdin": "1\n12\n1 4 7 10 13 16 19 22 25 28 31 34\n998 1001 1004 1007 1010 1013 1016 1019 1022 1025 1028 1031\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "209\n",
+          "stderr_tail": "",
+          "seconds": 0.0257,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "209\n",
+          "stderr_tail": "",
+          "seconds": 0.025,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 3,
+      "label": "boundary_3",
+      "result": {
+        "stdin": "1\n4\n10000 1 10000 1\n1 10000 1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "10001\n",
+          "stderr_tail": "",
+          "seconds": 0.0223,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "10001\n",
+          "stderr_tail": "",
+          "seconds": 0.0232,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 3,
+      "label": "mutation_4",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n4 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0224,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0223,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 3,
+      "label": "random_3",
+      "result": {
+        "stdin": "1\n8\n7577 7186 10000 4277 1 9166 4163 4898\n5910 6959 845 2734 7031 2189 5260 6358\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "18227\n",
+          "stderr_tail": "",
+          "seconds": 0.0276,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "18227\n",
+          "stderr_tail": "",
+          "seconds": 0.0219,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 3,
+      "label": "scale_3",
+      "result": {
+        "stdin": "1\n13\n1 5 9 13 17 21 25 29 33 37 41 45 49\n998 1002 1006 1010 1014 1018 1022 1026 1030 1034 1038 1042 1046\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "324\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "324\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 4,
+      "label": "boundary_4",
+      "result": {
+        "stdin": "1\n5\n1 10000 1 10000 1\n10000 1 10000 1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "10001\n",
+          "stderr_tail": "",
+          "seconds": 0.0233,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "10001\n",
+          "stderr_tail": "",
+          "seconds": 0.0275,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 4,
+      "label": "mutation_5",
+      "result": {
+        "stdin": "1\n1\n4\n6\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0228,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0229,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 4,
+      "label": "random_4",
+      "result": {
+        "stdin": "1\n2\n10000 10000\n5622 3962\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "5622\n",
+          "stderr_tail": "",
+          "seconds": 0.0238,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "5622\n",
+          "stderr_tail": "",
+          "seconds": 0.0225,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 4,
+      "label": "scale_4",
+      "result": {
+        "stdin": "1\n14\n1 6 11 16 21 26 31 36 41 46 51 56 61 66\n998 1003 1008 1013 1018 1023 1028 1033 1038 1043 1048 1053 1058 1063\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "468\n",
+          "stderr_tail": "",
+          "seconds": 0.0224,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "468\n",
+          "stderr_tail": "",
+          "seconds": 0.0215,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 5,
+      "label": "boundary_5",
+      "result": {
+        "stdin": "1\n6\n10000 1 10000 1 10000 1\n1 10000 1 10000 1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "10002\n",
+          "stderr_tail": "",
+          "seconds": 0.0254,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "10002\n",
+          "stderr_tail": "",
+          "seconds": 0.0262,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 5,
+      "label": "mutation_6",
+      "result": {
+        "stdin": "1\n3\n1 4 7\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0225,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.025,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 5,
+      "label": "random_5",
+      "result": {
+        "stdin": "1\n6\n9056 6153 4941 9316 468 9805\n8806 4187 10000 10000 7655 938\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "19589\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "19589\n",
+          "stderr_tail": "",
+          "seconds": 0.0237,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 5,
+      "label": "scale_5",
+      "result": {
+        "stdin": "1\n15\n1 7 13 19 25 31 37 43 49 55 61 67 73 79 85\n998 1004 1010 1016 1022 1028 1034 1040 1046 1052 1058 1064 1070 1076 1082\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "644\n",
+          "stderr_tail": "",
+          "seconds": 0.0231,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "644\n",
+          "stderr_tail": "",
+          "seconds": 0.0312,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 6,
+      "label": "boundary_6",
+      "result": {
+        "stdin": "1\n7\n1 10000 1 10000 1 10000 1\n10000 1 10000 1 10000 1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "20001\n",
+          "stderr_tail": "",
+          "seconds": 0.0281,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "20001\n",
+          "stderr_tail": "",
+          "seconds": 0.0296,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 6,
+      "label": "mutation_7",
+      "result": {
+        "stdin": "1\n3\n1 2 9\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0284,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0407,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 6,
+      "label": "random_6",
+      "result": {
+        "stdin": "1\n8\n3066 9157 9389 1 93 2687 9332 10000\n1 8826 5540 1144 6475 2061 10000 961\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "21986\n",
+          "stderr_tail": "",
+          "seconds": 0.0366,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "21986\n",
+          "stderr_tail": "",
+          "seconds": 0.0343,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 6,
+      "label": "scale_6",
+      "result": {
+        "stdin": "1\n16\n1 8 15 22 29 36 43 50 57 64 71 78 85 92 99 106\n998 1005 1012 1019 1026 1033 1040 1047 1054 1061 1068 1075 1082 1089 1096 1103\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "855\n",
+          "stderr_tail": "",
+          "seconds": 0.0332,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "855\n",
+          "stderr_tail": "",
+          "seconds": 0.0357,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "boundary",
+      "index": 7,
+      "label": "boundary_7",
+      "result": {
+        "stdin": "1\n8\n10000 1 10000 1 10000 1 10000 1\n1 10000 1 10000 1 10000 1 10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "20002\n",
+          "stderr_tail": "",
+          "seconds": 0.0333,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "20002\n",
+          "stderr_tail": "",
+          "seconds": 0.0298,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 7,
+      "label": "mutation_8",
+      "result": {
+        "stdin": "1\n1\n6\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0347,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0426,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 7,
+      "label": "random_7",
+      "result": {
+        "stdin": "1\n5\n10000 10000 2278 4189 8948\n7712 7137 9357 3299 3133\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "14849\n",
+          "stderr_tail": "",
+          "seconds": 0.0222,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "14849\n",
+          "stderr_tail": "",
+          "seconds": 0.0227,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 7,
+      "label": "scale_7",
+      "result": {
+        "stdin": "1\n17\n1 9 17 25 33 41 49 57 65 73 81 89 97 105 113 121 129\n998 1006 1014 1022 1030 1038 1046 1054 1062 1070 1078 1086 1094 1102 1110 1118 1126\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "1095\n",
+          "stderr_tail": "",
+          "seconds": 0.0231,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1095\n",
+          "stderr_tail": "",
+          "seconds": 0.0229,
+          "correct": true
+        }
+      }
+    }
+  ],
+  "routed": [
+    {
+      "strategy": "boundary",
+      "index": 0,
+      "label": "boundary_0",
+      "result": {
+        "stdin": "1\n1\n1\n10000\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0402,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0267,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 0,
+      "label": "mutation_0",
+      "result": {
+        "stdin": "1\n3\n2 3 7\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0238,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0215,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "random",
+      "index": 0,
+      "label": "random_0",
+      "result": {
+        "stdin": "1\n7\n8388 1098 6573 7885 6103 83 10000\n3395 9909 5937 3297 1 6752 4069\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "19241\n",
+          "stderr_tail": "",
+          "seconds": 0.0219,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "19241\n",
+          "stderr_tail": "",
+          "seconds": 0.0232,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "scale",
+      "index": 0,
+      "label": "scale_0",
+      "result": {
+        "stdin": "1\n10\n1 2 3 4 5 6 7 8 9 10\n998 999 1000 1001 1002 1003 1004 1005 1006 1007\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "54\n",
+          "stderr_tail": "",
+          "seconds": 0.0218,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "54\n",
+          "stderr_tail": "",
+          "seconds": 0.0229,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 1,
+      "label": "mutation_2",
+      "result": {
+        "stdin": "1\n1\n5\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0248,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 2,
+      "label": "mutation_3",
+      "result": {
+        "stdin": "1\n3\n1 3 7\n2 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0241,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0243,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 3,
+      "label": "mutation_4",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n4 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0224,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0223,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 4,
+      "label": "mutation_5",
+      "result": {
+        "stdin": "1\n1\n4\n6\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0228,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0229,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 5,
+      "label": "mutation_6",
+      "result": {
+        "stdin": "1\n3\n1 4 7\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0225,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.025,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 6,
+      "label": "mutation_7",
+      "result": {
+        "stdin": "1\n3\n1 2 9\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0284,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0407,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 7,
+      "label": "mutation_8",
+      "result": {
+        "stdin": "1\n1\n6\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0347,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0426,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 8,
+      "label": "mutation_9",
+      "result": {
+        "stdin": "1\n3\n1 3 7\n3 4 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0236,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0219,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 9,
+      "label": "mutation_10",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n3 6 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0233,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0233,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 10,
+      "label": "mutation_11",
+      "result": {
+        "stdin": "1\n1\n4\n5\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0234,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.027,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 11,
+      "label": "mutation_12",
+      "result": {
+        "stdin": "1\n3\n1 3 8\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0272,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.03,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 12,
+      "label": "mutation_14",
+      "result": {
+        "stdin": "1\n1\n7\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0296,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0247,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 13,
+      "label": "mutation_16",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n3 5 2\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0244,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0245,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 14,
+      "label": "mutation_17",
+      "result": {
+        "stdin": "1\n1\n4\n4\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0255,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0246,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 15,
+      "label": "mutation_18",
+      "result": {
+        "stdin": "1\n3\n3 3 7\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0254,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0248,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 16,
+      "label": "mutation_20",
+      "result": {
+        "stdin": "1\n1\n8\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0254,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0252,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 17,
+      "label": "mutation_21",
+      "result": {
+        "stdin": "1\n3\n1 3 7\n1 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "6\n",
+          "stderr_tail": "",
+          "seconds": 0.0233,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "6\n",
+          "stderr_tail": "",
+          "seconds": 0.0236,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 18,
+      "label": "mutation_22",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n5 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0245,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0283,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 19,
+      "label": "mutation_23",
+      "result": {
+        "stdin": "1\n1\n4\n3\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0224,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0233,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 20,
+      "label": "mutation_24",
+      "result": {
+        "stdin": "1\n3\n1 5 7\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.023,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "7\n",
+          "stderr_tail": "",
+          "seconds": 0.0222,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 21,
+      "label": "mutation_25",
+      "result": {
+        "stdin": "1\n3\n1 1 9\n3 5 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0223,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0247,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 22,
+      "label": "mutation_26",
+      "result": {
+        "stdin": "1\n1\n9\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0222,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.024,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 23,
+      "label": "mutation_27",
+      "result": {
+        "stdin": "1\n3\n1 3 7\n3 3 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "6\n",
+          "stderr_tail": "",
+          "seconds": 0.029,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "6\n",
+          "stderr_tail": "",
+          "seconds": 0.0247,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 24,
+      "label": "mutation_28",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n3 7 1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0242,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "9\n",
+          "stderr_tail": "",
+          "seconds": 0.0231,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 25,
+      "label": "mutation_29",
+      "result": {
+        "stdin": "1\n1\n4\n2\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0223,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0235,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 26,
+      "label": "mutation_32",
+      "result": {
+        "stdin": "1\n1\n10\n7\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.022,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0219,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 27,
+      "label": "mutation_34",
+      "result": {
+        "stdin": "1\n3\n1 3 9\n3 5 3\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0232,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "8\n",
+          "stderr_tail": "",
+          "seconds": 0.0219,
+          "correct": true
+        }
+      }
+    },
+    {
+      "strategy": "mutation",
+      "index": 28,
+      "label": "mutation_35",
+      "result": {
+        "stdin": "1\n1\n4\n1\n",
+        "valid": true,
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0225,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0226,
+          "correct": true
+        }
+      }
+    }
+  ],
+  "unique_program_checks": 53,
+  "wall_seconds": 3.894
+}

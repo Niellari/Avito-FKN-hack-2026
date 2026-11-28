@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 53,
+  "name": "1557_B. Moamen and k-subarrays",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "3\n5 4\n6 3 4 2 1\n4 2\n1 -4 0 -2\n5 1\n1 2 3 4 5\n",
+  "public_output": "Yes\nNo\nYes\n",
+  "description": "Moamen has an array of n distinct integers. He wants to sort that array in non-decreasing order by doing the following operations in order exactly once:\n\n  1. Split the array into exactly k non-empty subarrays such that each element belongs to exactly one subarray. \n  2. Reorder these subarrays arbitrary. \n  3. Merge the subarrays in their new order. \n\n\n\nA sequence a is a subarray of a sequence b if a can be obtained from b by deletion of several (possibly, zero or all) elements from the beginning and several (possibly, zero or all) elements from the end.\n\nCan you tell Moamen if there is a way to sort the array in non-decreasing order using the operations written above?\n\nInput\n\nThe first line contains a single integer t (1 ≤ t ≤ 10^3) — the number of test cases. The description of the test cases follows.\n\nThe first line of each test case contains two integers n and k (1 ≤ k ≤ n ≤ 10^5).\n\nThe second line contains n integers a_1, a_2, …, a_n (0 ≤ |a_i| ≤ 10^9). It is guaranteed that all numbers are distinct.\n\nIt is guaranteed that the sum of n over all test cases does not exceed 3⋅10^5.\n\nOutput\n\nFor each test case, you should output a single string.\n\nIf Moamen can sort the array in non-decreasing order, output \"YES\" (without quotes). Otherwise, output \"NO\" (without quotes).\n\nYou can print each letter of \"YES\" and \"NO\" in any case (upper or lower).\n\nExample\n\nInput\n\n\n3\n5 4\n6 3 4 2 1\n4 2\n1 -4 0 -2\n5 1\n1 2 3 4 5\n\n\nOutput\n\n\nYes\nNo\nYes\n\nNote\n\nIn the first test case, a = [6, 3, 4, 2, 1], and k = 4, so we can do the operations as follows: \n\n  1. Split a into \\{ [6], [3, 4], [2], [1] \\}. \n  2. Reorder them: \\{ [1], [2], [3,4], [6] \\}. \n  3. Merge them: [1, 2, 3, 4, 6], so now the array is sorted. \n\n\n\nIn the second test case, there is no way to sort the array by splitting it into only 2 subarrays.\n\nAs an example, if we split it into \\{ [1, -4], [0, -2] \\}, we can reorder them into \\{ [1, -4], [0, -2] \\} or \\{ [0, -2], [1, -4] \\}. However, after merging the subarrays, it is impossible to get a sorted array.",
+  "selected": {
+    "reference": {
+      "upstream_index": 195,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "591b111b88d29c65a86ce82f6923802acee90ead17fe2f8e1e68520b260dcbee",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 294,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "c69566dd1480f49ac535e4a475a7af211215c76e99ad44f08cd3439f23f44ca3",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

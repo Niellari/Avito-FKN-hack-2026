@@ -1,0 +1,6 @@
+{
+  "kind": "post_primary_diagnostic",
+  "question": "Which frozen strategies contain confirmed answer divergences beyond the 32-check paired comparison?",
+  "method": "Evaluate all remaining candidates in the four pre-generated 32-input pools, reuse primary outcomes, keep original paired comparison unchanged",
+  "interpretation": "Descriptive ceiling and error analysis only; outcomes must not be used to reinterpret the model's earlier choice as prospective"
+}

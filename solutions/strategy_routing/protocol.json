@@ -1,0 +1,18 @@
+{
+  "question": "Does one LLM-selected input strategy after four common probes find more new valid answer divergences than fixed equal allocation of the same 28 additional checks?",
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "frozen_rows": {"pizza": 38, "coins_rows": 40, "subarrays": 53},
+  "pair_selection": "Shortest safe Python 3 reference and incorrect program passing only the public example, via solutions/stdin_transfer/prepare.py",
+  "strategies": ["boundary", "mutation", "random", "scale"],
+  "common_probes": "First unique candidate of each strategy, one per strategy and task; same four outcomes supplied to both comparison arms",
+  "fixed_arm": "After the four common probes, check seven more candidates per strategy (28 total)",
+  "routed_arm": "After the same four common probes, check 28 more candidates of the one LLM-selected strategy",
+  "budget": {"checks_per_arm_per_task": 32, "model_calls_shared_per_task": 1, "max_completion_tokens": 350, "temperature": 0},
+  "candidate_pool": "32 unique inputs per strategy and task, each a single valid stdin case; exclude the public example and every individual public case",
+  "random_seed": 201128,
+  "positive": "Reference agrees with independent oracle; checked answer differs and repeats identically. Runtime failures tracked separately.",
+  "scale_caps": "coins_rows m<=20; subarrays n<=9 to keep independent exhaustive oracles cheap; pizza within full numeric limit",
+  "private_or_generated_tests_used": false
+}
