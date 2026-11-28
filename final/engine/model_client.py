@@ -18,6 +18,15 @@ DEFAULT_ENDPOINT = f"{DEFAULT_SERVER}/v1/chat/completions"
 DEFAULT_MODEL = "Qwen/Qwen3-Coder-Next"
 
 
+def validate_model_endpoint(endpoint):
+    parsed=urllib.parse.urlsplit(endpoint)
+    if (parsed.scheme not in ('https','http') or not parsed.hostname
+            or parsed.path.rstrip('/') not in ('/v1/chat/completions','/api/v1/chat/completions')
+            or parsed.username or parsed.password or parsed.query or parsed.fragment):
+        raise BaselineError('Нужен полный endpoint Chat Completions без ключа в URL')
+    return endpoint
+
+
 @dataclass(frozen=True)
 class ApiSettings:
     endpoint: str
@@ -27,9 +36,10 @@ class ApiSettings:
     max_attempts: int = 2
 
     @classmethod
-    def from_environment(cls, *, key_file: Path | None = None) -> "ApiSettings":
-        endpoint = os.environ.get("LLM_API_URL", DEFAULT_ENDPOINT).strip()
-        model = os.environ.get("LLM_MODEL", DEFAULT_MODEL).strip()
+    def from_environment(cls, *, key_file: Path | None = None,endpoint=None,model=None) -> "ApiSettings":
+        endpoint = (endpoint or os.environ.get("LLM_API_URL", DEFAULT_ENDPOINT)).strip()
+        model = (model or os.environ.get("LLM_MODEL", DEFAULT_MODEL)).strip()
+        validate_model_endpoint(endpoint)
         explicit_key = os.environ.get("LLM_API_KEY", "").strip()
         is_official = _same_origin(endpoint, DEFAULT_SERVER)
 

@@ -56,6 +56,22 @@ python3 final/run.py solve --all \
 можно подключить через LLM_API_URL и явный LLM_API_KEY, согласовав его имя модели
 с config.json. В профилях задана Qwen/Qwen3-Coder-Next.
 
+## Другой провайдер той же модели
+
+Endpoint и имя модели у провайдера можно указать без изменения профилей:
+
+```bash
+python3 final/run.py solve --all --materials /path/to/tasks \
+  --key-file /path/to/nanogpt.token \
+  --api-url https://api.nano-gpt.com/api/v1/chat/completions \
+  --model qwen/qwen3-coder-next:parasail
+```
+
+Выбранные API и модель фиксируются в batch.json и не меняются при resume из-за
+других переменных окружения. Для смены провайдера нужен новый запуск. Разрешены
+только пути /v1/chat/completions и /api/v1/chat/completions, без ключей в URL.
+Для длительных ответов timeout настраивается LLM_API_TIMEOUT (секунды).
+
 ## Состояние и продолжение
 
 При старте печатается batch_id — идентификатор общего запуска. После восстановления

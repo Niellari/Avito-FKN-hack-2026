@@ -205,7 +205,7 @@ def start_profile(profile_dir, config, catalog, instructions, client_factory,
     return run_dir, state
 
 
-def main(profile_dir=None, argv=None, *, on_run=None, on_result=None, materials_dir=None,key_file=None):
+def main(profile_dir=None, argv=None, *, on_run=None, on_result=None, materials_dir=None,key_file=None,api_url=None,model=None):
     parser = argparse.ArgumentParser(description='Автономный Qwen с отдельным профилем задачи')
     if profile_dir is None:
         parser.add_argument('--task', type=int, choices=range(1, 11), required=True)
@@ -244,9 +244,8 @@ def main(profile_dir=None, argv=None, *, on_run=None, on_result=None, materials_
                 return ReplayClient(replay_dir/f'{target.pair}.json')
         else:
             from .model_client import ApiSettings, OpenAIChatClient
-            settings = replace(ApiSettings.from_environment(key_file=key_file), model=config['model'], max_attempts=1)
-            if urlsplit(settings.endpoint).path.rstrip('/') != '/v1/chat/completions':
-                raise BaselineError('Разрешён только API модели /v1/chat/completions')
+            settings = replace(ApiSettings.from_environment(key_file=key_file,endpoint=api_url,
+                               model=model or config['model']),max_attempts=1)
             api_record = dict(settings.public_record(), temperature=config['temperature'])
             next_request_at=0.0
 

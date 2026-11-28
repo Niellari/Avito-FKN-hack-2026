@@ -11,6 +11,7 @@ HERE=Path(__file__).resolve().parent.parent
 from . import harness
 from .runner import BaselineError, file_sha256
 from .storage import task_lock, write_json
+from .model_client import DEFAULT_ENDPOINT, DEFAULT_MODEL, validate_model_endpoint
 
 
 def summarize(run_dir,state):
@@ -52,6 +53,8 @@ def main(argv=None,*,base_dir=HERE):
     parser.add_argument('--resume','--run-id',help='ID общего запуска из final/.runs/')
     parser.add_argument('--materials',help='Внешний каталог с task_1, ..., task_10; либо FKN_MATERIALS_DIR')
     parser.add_argument('--key-file',help='Внешний текстовый файл ключа; значение ключа в журналы не записывается')
+    parser.add_argument('--api-url',help='Полный endpoint API модели, включая /chat/completions')
+    parser.add_argument('--model',help='Идентификатор модели у выбранного провайдера')
     parser.add_argument('--max-model-calls',type=int,help='Бюджет на одну задачу, 1..300; сохраняется при resume')
     args=parser.parse_args(argv)
     if args.resume and (args.task or args.all):parser.error('--resume уже задаёт сохранённый список задач')
@@ -90,6 +93,16 @@ def main(argv=None,*,base_dir=HERE):
         if materials is None:materials=base/'materials'
         if not materials.is_dir():
             raise BaselineError('Укажите внешний каталог через --materials или FKN_MATERIALS_DIR')
+        if batch is None:
+            backend={'endpoint':args.api_url or os.environ.get('LLM_API_URL',DEFAULT_ENDPOINT),
+                     'model':args.model or os.environ.get('LLM_MODEL',manifest.get('model',DEFAULT_MODEL))}
+        else:
+            backend=batch.get('backend',{'endpoint':DEFAULT_ENDPOINT,'model':manifest.get('model',DEFAULT_MODEL)})
+            if ((args.api_url and args.api_url!=backend['endpoint']) or
+                    (args.model and args.model!=backend['model'])):
+                raise BaselineError('Смена API или модели требует нового запуска; checkpoint сохраняет прежнего провайдера')
+        validate_model_endpoint(backend['endpoint'])
+        if not isinstance(backend['model'],str) or not backend['model'].strip():raise BaselineError('Пустое имя модели')
         run_mode='model-api' if args.model_api else 'replay'
         replay_dir=str(Path(args.replay_dir).resolve()) if args.replay_dir else None
         if batch is not None:
@@ -100,6 +113,7 @@ def main(argv=None,*,base_dir=HERE):
             batch={'schema_version':1,'runtime_version':1,'scope':'local_only','submission_enabled':False,
                    'started_at':datetime.now(timezone.utc).isoformat(),'mode':run_mode,
                    'replay_dir':replay_dir,'materials_dir':str(materials),'tasks':tasks,'status':'pending',
+                   'backend':backend,
                    'max_model_calls':args.max_model_calls,
                    'profiles':{str(n):{'status':'pending'} for n in tasks}}
         if args.max_model_calls is not None:batch['max_model_calls']=args.max_model_calls
@@ -124,7 +138,8 @@ def main(argv=None,*,base_dir=HERE):
                 def on_result(run_dir,state):
                     entry.update(summarize(run_dir,state));checkpoint()
                 code=harness.main(profile,profile_args,on_run=on_run,on_result=on_result,
-                                  materials_dir=materials/f'task_{task}',key_file=args.key_file)
+                                  materials_dir=materials/f'task_{task}',key_file=args.key_file,
+                                  api_url=backend['endpoint'],model=backend['model'])
                 if code==1 or entry['status'] in ('running','execution_error'):
                     batch['status']='execution_error'
                     if code==1:entry['status']='execution_error'

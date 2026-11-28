@@ -11,6 +11,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.error
 from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -96,6 +97,36 @@ class StandaloneTest(unittest.TestCase):
                     for alias in node.names:self.assertNotIn(alias.name.split('.')[0],forbidden,str(path))
                 elif isinstance(node,ast.ImportFrom) and not node.level:
                     self.assertNotIn((node.module or '').split('.')[0],forbidden,str(path))
+
+    def test_named_provider_and_model_are_pinned_across_quota_resume(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);package,materials,_,turns=self.fixture(root)
+            key=root/'key';key.write_text('fixture-key')
+            endpoint='https://api.nano-gpt.com/api/v1/chat/completions'
+            model='qwen/qwen3-coder-next:parasail';requests=[]
+            def response(request,timeout):
+                self.assertEqual(request.full_url,endpoint)
+                self.assertEqual(json.loads(request.data)['model'],model)
+                requests.append(request)
+                if len(requests)==1:
+                    raise urllib.error.HTTPError(endpoint,429,'quota',{'Retry-After':'60'},
+                        io.BytesIO(b'{"error":{"code":"insufficient_quota"}}'))
+                return io.BytesIO(json.dumps({'choices':[{'message':{'content':json.dumps(turns[len(requests)-2])}}],'usage':{}}).encode())
+            with patch.dict(os.environ,{},clear=True),patch('engine.task_agent.contract_for',return_value=2),patch(
+                    'urllib.request.urlopen',side_effect=response),contextlib.redirect_stdout(io.StringIO()):
+                args=['solve','--tasks','2','--materials',str(materials),'--key-file',str(key),'--api-url',endpoint,'--model',model]
+                self.assertEqual(main(args,base_dir=package),2)
+                path=next((package/'.runs').glob('*/batch.json'));before=json.loads(path.read_text())
+                with patch.dict(os.environ,{'LLM_API_URL':'https://other.example/v1/chat/completions','LLM_MODEL':'other-model'}):
+                    self.assertEqual(main(['resume','--run-id',path.parent.name,'--key-file',str(key)],base_dir=package),0)
+            after=json.loads(path.read_text())
+            self.assertEqual(before['profiles']['2']['run_id'],after['profiles']['2']['run_id'])
+            self.assertEqual(after['backend'],{'endpoint':endpoint,'model':model});self.assertEqual(len(requests),3)
+
+    def test_non_model_endpoint_is_rejected_before_reading_or_sending_key(self):
+        with patch.dict(os.environ,{},clear=True),patch('urllib.request.urlopen',side_effect=AssertionError('Нет запроса')):
+            with self.assertRaises(BaselineError):
+                ApiSettings.from_environment(endpoint='https://example.test/api/submit',key_file=Path('/nonexistent/key'))
 
 
 if __name__=='__main__':unittest.main()
