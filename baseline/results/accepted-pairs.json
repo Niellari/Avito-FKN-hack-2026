@@ -163,6 +163,24 @@
       "input": "baseline/countertests/8-1.in",
       "origin": "solutions/common_cpp_set/countertests/8-1.in",
       "primary_result": "solutions/common_cpp_set/results/c311eb7e-a417-48af-93a9-2468543b6a1d.json"
+    },
+    {
+      "pair": "9-1",
+      "input": "baseline/countertests/9-1.in",
+      "origin": "solutions/fibonacci_sequences/countertests/9-1.in",
+      "primary_result": "solutions/fibonacci_sequences/results/2f6e169d-19e3-4238-af77-74c9923dbac7.json"
+    },
+    {
+      "pair": "9-2",
+      "input": "baseline/countertests/9-2.in",
+      "origin": "solutions/fibonacci_sequences/countertests/9-2.in",
+      "primary_result": "solutions/fibonacci_sequences/results/2f6e169d-19e3-4238-af77-74c9923dbac7.json"
+    },
+    {
+      "pair": "9-4",
+      "input": "baseline/countertests/9-4.in",
+      "origin": "solutions/fibonacci_sequences/countertests/9-4.in",
+      "primary_result": "solutions/fibonacci_sequences/results/2f6e169d-19e3-4238-af77-74c9923dbac7.json"
     }
   ]
 }

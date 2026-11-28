@@ -20,6 +20,7 @@
 | 2026-11-28 | [Границы пересечения кассовых смен](2026-11-28-cashier-boundaries.md) | [#14](https://github.com/streetsoulZIP/FKN-hack/issues/14) | пара `5-4` официально принята | Пять граничных расписаний дали четыре локальных расхождения и одну новую принятую пару; общий результат 24/50 | [`solutions/cashier_boundaries/`](../solutions/cashier_boundaries/README.md) |
 | 2026-11-28 | [Границы выгодной покупки карточек](2026-11-28-card-boundaries.md) | [#15](https://github.com/streetsoulZIP/FKN-hack/issues/15) | пара `6-1` официально принята | 793 новые проверки дали одну принятую пару; для `6-4` и `6-5` малая сетка результата не дала; общий итог 25/50 | [`solutions/card_boundaries/`](../solutions/card_boundaries/README.md) |
 | 2026-11-28 | [Границы вместимости рюкзака](2026-11-28-knapsack-boundaries.md) | [#13](https://github.com/streetsoulZIP/FKN-hack/issues/13) | пары `4-4` и `4-5` официально приняты | 48 локальных проверок дали две новые принятые пары; общий итог 27/50 | [`solutions/knapsack_boundaries/`](../solutions/knapsack_boundaries/README.md) |
+| 2026-11-28 | [Порядок и длина запросов Фибоначчи](2026-11-28-fibonacci-sequences.md) | [#17](https://github.com/streetsoulZIP/FKN-hack/issues/17) | три пары приняты, `9-3` локально разошлась, но не принята | 104 проверки 22 входов дали `9-1`, `9-2`, `9-4`; общий итог 30/50 | [`solutions/fibonacci_sequences/`](../solutions/fibonacci_sequences/README.md) |
 
 ## Как добавить
 

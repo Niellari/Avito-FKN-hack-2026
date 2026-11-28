@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-28T01:26:17.941374+00:00",
+  "archive": {
+    "workspace": "solutions/fibonacci_sequences",
+    "archive": "solutions/fibonacci_sequences/submission.zip",
+    "sha256": "bc3788ac8fe4beebfd0409eec1648bced2ad292349442e1d22283d02a34afcf5",
+    "countertests": [
+      "9-1.in",
+      "9-2.in",
+      "9-3.in",
+      "9-4.in"
+    ]
+  },
+  "submission_id": "2f6e169d-19e3-4238-af77-74c9923dbac7",
+  "summary": {
+    "total_hacks": 3
+  },
+  "response": {
+    "results": {
+      "9-1": "HACKED",
+      "9-2": "HACKED",
+      "9-3": [
+        "NOT_HACKED"
+      ],
+      "9-4": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "2f6e169d-19e3-4238-af77-74c9923dbac7"
+  }
+}

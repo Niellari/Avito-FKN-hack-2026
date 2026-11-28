@@ -1,6 +1,6 @@
 # Проверяемый baseline
 
-Baseline объединяет 27 уже официально принятых пар. Их происхождение записано в
+Baseline объединяет 30 уже официально принятых пар. Их происхождение записано в
 [`results/accepted-pairs.json`](results/accepted-pairs.json), а актуальный общий ответ
 платформы — в [`results/progress.json`](results/progress.json). Первичный ответ для
 `1-1` сохранён отдельно в
@@ -10,7 +10,8 @@ Baseline объединяет 27 уже официально принятых п
 из `solutions/tournament_enumeration/`, ещё шесть входов (`1-3`, `1-4`, `1-5`,
 `5-5`, `6-2`, `6-3`) — из `solutions/candidate_replay/`, а `5-4` — из
 `solutions/cashier_boundaries/`, `6-1` — из `solutions/card_boundaries/`, а `4-4`
-и `4-5` — из `solutions/knapsack_boundaries/` после
+и `4-5` — из `solutions/knapsack_boundaries/`, а `9-1`, `9-2` и `9-4` — из
+`solutions/fibonacci_sequences/` после
 официальных ответов.
 Первичные ответы этих вариантов остаются в их `results/`.
 
