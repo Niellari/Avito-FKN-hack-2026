@@ -9,7 +9,8 @@ import re
 import uuid
 
 from core import BaselineError, SUPPORTED_SUFFIXES
-from local_agent import HERE, ROOT, MAX_TEXT, LocalTools, ReplayClient, local_target, run_session
+from local_agent import (HERE, ROOT, MAX_TEXT, LocalTools, ReplayClient, local_target,
+                         run_session, resolve_skill_catalog)
 
 
 AUTONOMOUS_INSTRUCTIONS = """Самостоятельно найди один допустимый тестовый вход для этой программы.
@@ -137,11 +138,20 @@ def export_candidate(run_dir, pair_dir, target, source_hashes):
 
 
 def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=12,
-             max_tokens=3072, timeout=2.0, resume=False, progress=None, model_record=None):
+             max_tokens=3072, timeout=2.0, resume=False, progress=None, model_record=None,
+             skills_dir=None, shared_skills=None, instructions=None, max_input_bytes=MAX_TEXT):
     if not 1 <= max_calls <= 300 or not 1 <= turns_per_program <= 30:
         raise BaselineError('Бюджет: 1..300 вызовов, 1..30 ходов на программу')
     if not 128 <= max_tokens <= 8192 or not 0 < timeout <= 10:
         raise BaselineError('Лимиты: 128..8192 токенов и 0..10 секунд на запуск')
+    if not 1 <= max_input_bytes <= MAX_TEXT:
+        raise BaselineError('Лимит входа: 1..131072 байт')
+    profile_hash=None
+    if (skills_dir is not None or shared_skills is not None
+            or instructions is not None or max_input_bytes != MAX_TEXT):
+        profile={'skills':resolve_skill_catalog(skills_dir,shared_skills),
+                 'instructions':instructions,'max_input_bytes':max_input_bytes}
+        profile_hash=hashlib.sha256(json.dumps(profile,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
     targets = discover_task(task_dir)
     run_dir = Path(run_dir).resolve()
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -155,6 +165,8 @@ def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=
             state = json.loads(state_path.read_text())
             if state['source_hashes'] != source_hashes or state['adapter'] != adapter:
                 raise BaselineError('Условие, исходники или адаптер изменились; нужен новый запуск')
+            if state.get('profile_sha256') != profile_hash:
+                raise BaselineError('Скиллы или инструкции поиска изменились; нужен новый запуск')
             if max_calls < state['model_calls']:
                 raise BaselineError('Общий бюджет меньше числа уже сделанных вызовов')
         else:
@@ -162,12 +174,14 @@ def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=
                 raise BaselineError('Запуск уже существует; используйте --resume')
             state = {'schema_version': 1, 'scope': 'local_only',
                      'task_dir': str(Path(task_dir).resolve()), 'source_hashes': source_hashes,
-                     'adapter': adapter, 'model_calls': 0, 'status': 'running',
+                     'adapter': adapter, 'profile_sha256':profile_hash,
+                     'model_calls': 0, 'status': 'running',
                      'programs': {t.pair: {'status': 'pending'} for t in targets}}
         def checkpoint():
             write_json(state_path, state)
         state['limits'] = {'max_model_calls': max_calls, 'turns_per_program': turns_per_program,
-                           'max_tokens': max_tokens, 'program_timeout': timeout}
+                           'max_tokens': max_tokens, 'program_timeout': timeout,
+                           'max_input_bytes':max_input_bytes}
         if model_record is not None:
             state['model'] = model_record
         state['status'] = 'running'
@@ -219,9 +233,12 @@ def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=
             pair_dir = run_dir/'programs'/target.pair
             try:
                 client = BudgetClient(client_factory(target), state, checkpoint, max_calls)
-                tools = LocalTools(target, pair_dir, timeout=timeout, validation_problem=adapter)
+                tools = LocalTools(target, pair_dir, timeout=timeout, validation_problem=adapter,
+                                   max_input_bytes=max_input_bytes,skills_dir=skills_dir,
+                                   shared_skills=shared_skills)
                 result = run_session(client, tools, max_turns=turns, max_tokens=max_tokens,
-                                     instructions=AUTONOMOUS_INSTRUCTIONS, auto_save=True,resume=continue_session)
+                                     instructions=AUTONOMOUS_INSTRUCTIONS if instructions is None else instructions,
+                                     auto_save=True,resume=continue_session)
                 entry.update(result)
                 if tools.saved:
                     entry['candidate'] = export_candidate(run_dir, pair_dir, target, source_hashes[target.pair])

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "task_id": 7,
+  "materials_dir": "../../tasks/task_7",
+  "model": "Qwen/Qwen3-Coder-Next",
+  "temperature": 0.4,
+  "shared_skills": [
+    "graphs"
+  ],
+  "max_model_calls": 30,
+  "turns_per_program": 12,
+  "max_tokens": 3072,
+  "program_timeout": 2.0,
+  "max_input_bytes": 131072
+}

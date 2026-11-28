@@ -88,6 +88,10 @@ python solutions/llm_baseline/run.py sweep `
 
 ### Автономный режим для всего комплекта
 
+Для отдельного подбора промптов, скиллов и бюджетов каждой задачи доступны
+[профили `experiment/task_1`–`task_10`](../../experiment/README.md). Они используют
+этот же движок, но сохраняют независимые снимки настроек и каталоги запусков.
+
 ```bash
 python3 solutions/llm_baseline/run.py task-agent --task-dir tasks/task_3 --model-api
 ```

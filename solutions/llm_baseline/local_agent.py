@@ -33,7 +33,7 @@ def read_text(path):
     return data.decode('utf-8-sig')
 
 
-def skill_catalog(directory=SKILLS):
+def skill_catalog(directory=SKILLS, *, require_core=True):
     result={}
     for path in sorted(directory.glob('*/SKILL.md')):
         text=read_text(path)
@@ -41,9 +41,26 @@ def skill_catalog(directory=SKILLS):
         if not match or match[1] != path.parent.name:
             raise BaselineError(f'Некорректный скилл: {path}')
         result[match[1]]={'description':match[2], 'body':text[match.end():]}
-    if 'core' not in result:
+    if require_core and 'core' not in result:
         raise BaselineError('Отсутствует обязательный скилл core')
     return result
+
+
+def resolve_skill_catalog(skills_dir=None, shared_skills=None):
+    """Общие скиллы и независимые переопределения конкретной задачи."""
+    catalog=skill_catalog()
+    if shared_skills is not None:
+        if (not isinstance(shared_skills,list)
+                or any(not isinstance(name,str) or name not in catalog for name in shared_skills)
+                or len(shared_skills) != len(set(shared_skills))):
+            raise BaselineError('Некорректный список общих скиллов')
+        catalog={name:catalog[name] for name in dict.fromkeys(['core',*shared_skills])}
+    if skills_dir is not None:
+        directory=Path(skills_dir)
+        if not directory.is_dir():
+            raise BaselineError('Каталог локальных скиллов не найден')
+        catalog.update(skill_catalog(directory,require_core=False))
+    return catalog
 
 
 def local_target(task_dir,problem,wrong):
@@ -77,7 +94,8 @@ class ReplayClient:
 
 
 class LocalTools:
-    def __init__(self,target,run_dir,timeout=2.0,max_input_bytes=MAX_TEXT,validation_problem=None):
+    def __init__(self,target,run_dir,timeout=2.0,max_input_bytes=MAX_TEXT,validation_problem=None,
+                 skills_dir=None,shared_skills=None):
         if not 0 < timeout <= 10 or not 1 <= max_input_bytes <= MAX_TEXT:
             raise BaselineError('Лимиты: timeout 0..10 секунд, вход 1..131072 байт')
         self.target=target
@@ -86,7 +104,7 @@ class LocalTools:
         self.run_dir.mkdir(parents=True,exist_ok=True)
         self.runner=ProgramRunner(run_dir/'cache',timeout_seconds=timeout,max_output_bytes=65536)
         self.max_input_bytes=max_input_bytes
-        self.catalog=skill_catalog()
+        self.catalog=resolve_skill_catalog(skills_dir,shared_skills)
         self.loaded={'core'}
         self.selected=False
         self.source_hashes=target.source_hashes()
