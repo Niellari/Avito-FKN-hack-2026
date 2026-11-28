@@ -16,6 +16,7 @@
 | 2026-11-28 | [Перебор турнирных очков](2026-11-28-tournament-enumeration.md) | [#6](https://github.com/streetsoulZIP/FKN-hack/issues/6) | две пары официально приняты | 70 новых допустимых случаев выявили `7-3` и `7-4`; `7-5` осталась открытой | [`solutions/tournament_enumeration/`](../solutions/tournament_enumeration/README.md) |
 
 | 2026-11-28 | [Прямая LLM-генерация Python-входов](2026-11-28-python-llm-wave.md) | [#3](https://github.com/streetsoulZIP/FKN-hack/issues/3) | две пары официально приняты | Восемь вызовов дали `1-2` и `4-2`; затем нужен прицельный поиск | [`solutions/llm_baseline/`](../solutions/llm_baseline/README.md) |
+| 2026-11-28 | [Повторная проверка накопленных входов](2026-11-28-candidate-replay.md) | [#7](https://github.com/streetsoulZIP/FKN-hack/issues/7) | шесть пар официально приняты | 94 новые локальные проверки дали шесть новых принятых пар без вызова модели; общий результат 23/50 | [`solutions/candidate_replay/`](../solutions/candidate_replay/README.md) |
 
 ## Как добавить
 

@@ -4,10 +4,13 @@
 
 | Вариант | Подход | Покрытие | Официальный результат | Статус |
 |---|---|---|---:|---|
-| [`baseline`](../baseline/README.md) | ручной анализ + малые направленные входы | задачи 4 и 5, Python | 5 / 50 | работает, ограниченный |
-| [`llm_baseline`](llm_baseline/README.md) | Qwen3-Coder-Next + структурированные кандидаты + differential runner | Python; C++ при наличии компилятора | 1 / 50 | работает; подтверждено на паре `1-1` |
+| [`baseline`](../baseline/README.md) | объединение официально принятых входов | задачи 1, 2, 4–8 | 23 / 50 | действующий общий вариант |
+| [`llm_baseline`](llm_baseline/README.md) | Qwen3-Coder-Next + структурированные кандидаты + differential runner | задачи 1 и 4 | 3 / 50 | проверено |
+| [`common_cpp_set`](common_cpp_set/README.md) | общий набор входов для программ одной задачи | задачи 2, 7, 8 | 7 / 50 | проверено |
+| [`tournament_enumeration`](tournament_enumeration/README.md) | перебор допустимых малых турнирных очков | задача 7 | 2 / 50 | проверено |
+| [`candidate_replay`](candidate_replay/README.md) | повторная проверка накопленных входов | задачи 1, 5, 6 | 6 / 50 | проверено |
 
-Официальный результат baseline подтверждён снимком [`baseline/results/progress.json`](../baseline/results/progress.json) от 27 ноября 2026 года.
+Официальный результат baseline подтверждён [снимком](../baseline/results/progress.json) от 28 ноября 2026 года, 00:23 UTC. Результаты отдельных вариантов входят в общий baseline и не суммируются с ним.
 
 ## Добавление варианта
 

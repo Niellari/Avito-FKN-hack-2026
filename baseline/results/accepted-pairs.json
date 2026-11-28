@@ -15,6 +15,24 @@
       "primary_result": "solutions/llm_baseline/results/febf6f5d-7b6c-4b6f-865e-322b2de1f2c5.json"
     },
     {
+      "pair": "1-3",
+      "input": "baseline/countertests/1-3.in",
+      "origin": "solutions/candidate_replay/countertests/1-3.in",
+      "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
+    },
+    {
+      "pair": "1-4",
+      "input": "baseline/countertests/1-4.in",
+      "origin": "solutions/candidate_replay/countertests/1-4.in",
+      "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
+    },
+    {
+      "pair": "1-5",
+      "input": "baseline/countertests/1-5.in",
+      "origin": "solutions/candidate_replay/countertests/1-5.in",
+      "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
+    },
+    {
       "pair": "2-1",
       "input": "baseline/countertests/2-1.in",
       "origin": "solutions/common_cpp_set/countertests/2-1.in",
@@ -73,6 +91,24 @@
       "input": "baseline/countertests/5-3.in",
       "origin": "manual baseline",
       "primary_result": "baseline/results/progress.json"
+    },
+    {
+      "pair": "5-5",
+      "input": "baseline/countertests/5-5.in",
+      "origin": "solutions/candidate_replay/countertests/5-5.in",
+      "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
+    },
+    {
+      "pair": "6-2",
+      "input": "baseline/countertests/6-2.in",
+      "origin": "solutions/candidate_replay/countertests/6-2.in",
+      "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
+    },
+    {
+      "pair": "6-3",
+      "input": "baseline/countertests/6-3.in",
+      "origin": "solutions/candidate_replay/countertests/6-3.in",
+      "primary_result": "solutions/candidate_replay/results/f48e8dd2-706d-4454-91dd-42c1c158e53a.json"
     },
     {
       "pair": "7-1",

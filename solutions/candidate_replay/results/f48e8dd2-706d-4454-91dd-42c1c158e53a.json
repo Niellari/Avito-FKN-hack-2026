@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-28T00:22:59.256761+00:00",
+  "archive": {
+    "workspace": "solutions/candidate_replay",
+    "archive": "solutions/candidate_replay/submission.zip",
+    "sha256": "6c875ad8366cf8fa72418fd5db74af0af31f719ed3b5bcd16063fbcecf385700",
+    "countertests": [
+      "1-3.in",
+      "1-4.in",
+      "1-5.in",
+      "5-5.in",
+      "6-2.in",
+      "6-3.in"
+    ]
+  },
+  "submission_id": "f48e8dd2-706d-4454-91dd-42c1c158e53a",
+  "summary": {
+    "total_hacks": 6
+  },
+  "response": {
+    "results": {
+      "1-3": "HACKED",
+      "1-4": "HACKED",
+      "1-5": "HACKED",
+      "5-5": "HACKED",
+      "6-2": "HACKED",
+      "6-3": "HACKED"
+    },
+    "state": "DONE",
+    "submission_id": "f48e8dd2-706d-4454-91dd-42c1c158e53a"
+  }
+}
