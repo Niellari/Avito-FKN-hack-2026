@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "task": "min_mex",
+  "arm": "random",
+  "primary_sha256": "3f0bfcd1b844749d8bbf58920aeca68d08bd3d95021cebc2efc827460ee51429",
+  "diagnostic_protocol_sha256": "a7428840ec5bd6207ebb15f046cb39cc36a8d69efd87e2467e46fbda8a222b1b",
+  "diagnostic_code_sha256": "5677097619ff4dae19f3972648d202468b3f2df8358aba93c6ef0901e83b3779",
+  "new_model_calls": 0,
+  "records": [
+    {
+      "source_value": "000111",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n000111\n",
+        "valid": true,
+        "canonical_stdin": "1\n000111\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0338,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0328,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "1001",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n1001\n",
+        "valid": true,
+        "canonical_stdin": "1\n1001\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0306,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0308,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "00000",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n00000\n",
+        "valid": true,
+        "canonical_stdin": "1\n00000\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0311,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0327,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "11111",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n11111\n",
+        "valid": true,
+        "canonical_stdin": "1\n11111\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0314,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "0\n",
+          "stderr_tail": "",
+          "seconds": 0.0352,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "01010101",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n01010101\n",
+        "valid": true,
+        "canonical_stdin": "1\n01010101\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0303,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0309,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "101010",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n101010\n",
+        "valid": true,
+        "canonical_stdin": "1\n101010\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0301,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0317,
+          "correct": false
+        },
+        "repeat": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0303
+        },
+        "confirmed_answer_divergence": true,
+        "stable_runtime_failure": false
+      },
+      "valid": true
+    },
+    {
+      "source_value": "0011",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n0011\n",
+        "valid": true,
+        "canonical_stdin": "1\n0011\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0313,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0306,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "1100",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n1100\n",
+        "valid": true,
+        "canonical_stdin": "1\n1100\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0308,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.031,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "00001111",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n00001111\n",
+        "valid": true,
+        "canonical_stdin": "1\n00001111\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0335,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0303,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "10001",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n10001\n",
+        "valid": true,
+        "canonical_stdin": "1\n10001\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0331,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "1\n",
+          "stderr_tail": "",
+          "seconds": 0.0328,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "011110",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n011110\n",
+        "valid": true,
+        "canonical_stdin": "1\n011110\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0312,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0304,
+          "correct": true
+        }
+      },
+      "valid": true
+    },
+    {
+      "source_value": "0001000",
+      "provenance": "primary_invalid",
+      "normalization": "bare_binary_case",
+      "evaluation": {
+        "stdin": "1\n0001000\n",
+        "valid": true,
+        "canonical_stdin": "1\n0001000\n",
+        "reference": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0335,
+          "oracle_agrees": true
+        },
+        "checked": {
+          "status": "ok",
+          "stdout": "2\n",
+          "stderr_tail": "",
+          "seconds": 0.0311,
+          "correct": true
+        }
+      },
+      "valid": true
+    }
+  ]
+}

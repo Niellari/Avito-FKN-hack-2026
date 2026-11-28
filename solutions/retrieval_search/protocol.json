@@ -1,0 +1,18 @@
+{
+  "question": "Do retrieved problem analogies or verified failure-mechanism cards improve valid confirmed answer divergences on unseen tasks?",
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "frozen_rows": {"miracle": 78, "memory": 79, "min_mex": 85},
+  "selection": "Chosen from public metadata and statements before inspecting solutions; different tasks from #20/#21; adjacent easy/hard duplicates excluded",
+  "pair_selection": "Shortest safe Python 3 reference and incorrect program passing the public example under an independent semantic checker",
+  "training_rows": {"pizza": 38, "subarrays": 53, "dislike_threes": 66, "opposite": 67},
+  "training_only": true,
+  "near_duplicate_exclusion": "No heldout row or easy/hard variant in training; four training topics are pizza purchase, array ordering, disliked integers and circle positions, none are the heldout remainder, digit subsequence or binary MEX partition tasks",
+  "arms": ["none", "random", "similar", "mechanism"],
+  "order": ["miracle:none", "miracle:random", "miracle:similar", "miracle:mechanism", "memory:mechanism", "memory:similar", "memory:random", "memory:none", "min_mex:random", "min_mex:none", "min_mex:mechanism", "min_mex:similar"],
+  "retrieval": {"method": "word tf-idf cosine over training title and public description", "context_words": 90, "random_seed": 1919, "top_k": 1},
+  "model": {"temperature": 0, "max_completion_tokens": 1400, "max_candidates": 12, "calls_per_arm_per_task": 1},
+  "positive": "Valid nonpublic input; reference agrees with independent oracle/checker; checked program gives the same semantically wrong answer on two ordinary runs",
+  "private_or_generated_tests_used": false
+}

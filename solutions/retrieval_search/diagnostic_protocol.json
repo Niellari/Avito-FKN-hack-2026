@@ -1,0 +1,8 @@
+{
+  "purpose": "Postprimary diagnosis of omitted single-case stdin wrapper and truncated JSON; not a replacement for the frozen strict primary outcome",
+  "inputs": "Only saved primary responses and rows; no new model calls",
+  "memory": "For a primary-invalid two-line k,digits pair with k equal to digit count, prepend t=1; for a primary-invalid three-line k,k,digits triple with both k equal to digit count, replace the first k with t=1. The independent validator still enforces the problem guarantee.",
+  "min_mex": "For a primary-invalid bare binary string, prepend t=1. For a truncated JSON response, extract only complete JSON strings in the inputs array before the first malformed item; never repair an incomplete string.",
+  "verification": "Run normal reference and checked programs on every normalized valid nonpublic input; confirm reference with independent oracle and repeat semantically wrong checked output; preserve source, normalization reason and all failures",
+  "primary_unchanged": true
+}

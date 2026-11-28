@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 78,
+  "name": "1562_A. The Miracle and the Sleeper",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "description": "You are given two integers l and r, l≤ r. Find the largest possible value of a mod b over all pairs (a, b) of integers for which r≥ a ≥ b ≥ l.\n\nAs a reminder, a mod b is a remainder we get when dividing a by b. For example, 26 mod 8 = 2.\n\nInput\n\nEach test contains multiple test cases.\n\nThe first line contains one positive integer t (1≤ t≤ 10^4), denoting the number of test cases. Description of the test cases follows.\n\nThe only line of each test case contains two integers l, r (1≤ l ≤ r ≤ 10^9).\n\nOutput\n\nFor every test case, output the largest possible value of a mod b over all pairs (a, b) of integers for which r≥ a ≥ b ≥ l.\n\nExample\n\nInput\n\n\n4\n1 1\n999999999 1000000000\n8 26\n1 999999999\n\n\nOutput\n\n\n0\n1\n12\n499999999\n\nNote\n\nIn the first test case, the only allowed pair is (a, b) = (1, 1), for which a mod b = 1 mod 1 = 0.\n\nIn the second test case, the optimal choice is pair (a, b) = (1000000000, 999999999), for which a mod b = 1.",
+  "public_input": "4\n1 1\n999999999 1000000000\n8 26\n1 999999999\n",
+  "public_output": "0\n1\n12\n499999999\n",
+  "selected": {
+    "reference": {
+      "upstream_index": 235,
+      "safe_candidates_tested": 1,
+      "sha256": "46a1fbe051bda6e464414c10ee8ba19aced64e2e95dbbd3284d4269622b8e01a",
+      "public_semantic_pass": true
+    },
+    "checked": {
+      "upstream_index": 271,
+      "safe_candidates_tested": 7,
+      "sha256": "c0a6e703cbfa9115141386753350e85b97f8aa6ac092ad7f15c23c55876626f3",
+      "public_semantic_pass": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

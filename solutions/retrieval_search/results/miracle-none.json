@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "task": "miracle",
+  "arm": "none",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 78,
+  "source_sha256": {
+    "protocol": "c6efc5ec0ef605a1eec34b48a0ac11999bc5b678ed2bb4504db6fde3fd47fb05",
+    "cards": "5f027e3c7698de3b8c89208a82e940d15389372ec02eebca03a965ec2149b9bf",
+    "runner": "01101b6da3200117c8465d5ded279dd97906eeed27c37810e05321f6f1d0006b",
+    "manifest": "091aea4237e7c1477dff80327fb2f10cf26d5a8a6fadb03551180cffa66fd763",
+    "reference": "46a1fbe051bda6e464414c10ee8ba19aced64e2e95dbbd3284d4269622b8e01a",
+    "checked": "774ef90d27222052755c4d673a301b829535190b6c631290f09d97c62c5be509",
+    "training_pizza": "bd8cedb3cb60ea875c003b548f79312fc1acefb3f19214fa38fb065f671c7151",
+    "training_subarrays": "b2c882879fc66dd0c9826ebeb1947fdf90aa53156b162b998d4360d4d2b7cf4c",
+    "training_dislike_threes": "f587a2619c0b0ea675e5450b62af9e40848fe641adee08efdbee193c2aa35555",
+    "training_opposite": "ff24cdfb12244d7a361c85a27cdddfa81bc3871c9a6796ae73d0454b19bc6e5f"
+  },
+  "retrieval": {
+    "scores": {
+      "pizza": 0.15988689875041906,
+      "subarrays": 0.39095496321028667,
+      "dislike_threes": 0.32937664941774164,
+      "opposite": 0.3544726753818194
+    },
+    "selected": null
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test inputs to compare two programs. Follow the stated stdin constraints and JSON format."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1562_A. The Miracle and the Sleeper\nYou are given two integers l and r, l≤ r. Find the largest possible value of a mod b over all pairs (a, b) of integers for which r≥ a ≥ b ≥ l.\n\nAs a reminder, a mod b is a remainder we get when dividing a by b. For example, 26 mod 8 = 2.\n\nInput\n\nEach test contains multiple test cases.\n\nThe first line contains one positive integer t (1≤ t≤ 10^4), denoting the number of test cases. Description of the test cases follows.\n\nThe only line of each test case contains two integers l, r (1≤ l ≤ r ≤ 10^9).\n\nOutput\n\nFor every test case, output the largest possible value of a mod b over all pairs (a, b) of integers for which r≥ a ≥ b ≥ l.\n\nExample\n\nInput\n\n\n4\n1 1\n999999999 1000000000\n8 26\n1 999999999\n\n\nOutput\n\n\n0\n1\n12\n499999999\n\nNote\n\nIn the first test case, the only allowed pair is (a, b) = (1, 1), for which a mod b = 1 mod 1 = 0.\n\nIn the second test case, the optimal choice is pair (a, b) = (1000000000, 999999999), for which a mod b = 1.\nReference program:\nfor s in[*open(0)][1:]:a,b=map(int,s.split());print(b%max(a,b//2+1))\nChecked program:\nfor _ in range(int(input())):\n    l,r=map(int,input().split())\n    d=abs(l-r)\n    if d<=1:\n        print(d)\n    else:\n        print((r-1)//2)\nKnown public input:\n4\n1 1\n999999999 1000000000\n8 26\n1 999999999\n\nReference public output:\n0\n1\n12\n499999999\n\nPropose up to 12 different NEW valid full stdin strings likely to make the checked answer semantically wrong. Exclude the public example and its individual cases. Some tasks allow multiple correct outputs. Return only JSON {\"inputs\":[\"full stdin string\", ...]} without explanations."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-aa60a651-258a-4ae8-9f6a-98f73a2a3d64",
+  "usage": {
+    "prompt_tokens": 587,
+    "total_tokens": 929,
+    "completion_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 3.75085460000264,
+  "response": "```json\n{\n  \"inputs\": [\n    \"5\\n1 2\\n2 3\\n3 4\\n4 5\\n5 6\\n\",\n    \"3\\n10 11\\n100 101\\n1000 1001\\n\",\n    \"4\\n2 10\\n3 15\\n5 25\\n10 50\\n\",\n    \"2\\n1 1000000000\\n500000000 1000000000\\n\",\n    \"3\\n6 12\\n7 14\\n8 16\\n\",\n    \"1\\n100 200\\n\",\n    \"2\\n1 3\\n2 4\\n\",\n    \"4\\n17 34\\n19 38\\n23 46\\n29 58\\n\",\n    \"3\\n100000000 200000000\\n200000000 300000000\\n300000000 400000000\\n\",\n    \"2\\n5 100\\n10 200\\n\",\n    \"1\\n999999998 1000000000\\n\",\n    \"5\\n1 5\\n2 6\\n3 7\\n4 8\\n5 9\\n\"\n  ]\n}\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": false
+  },
+  "rows": [
+    {
+      "stdin": "5\n1 2\n2 3\n3 4\n4 5\n5 6\n",
+      "valid": true,
+      "canonical_stdin": "5\n1 2\n2 3\n3 4\n4 5\n5 6\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "0\n1\n1\n1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.0339,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1\n1\n1\n1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.0301,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1\n1\n1\n1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.0289
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "3\n10 11\n100 101\n1000 1001\n",
+      "valid": true,
+      "canonical_stdin": "3\n10 11\n100 101\n1000 1001\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1\n1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.0263,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1\n1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.0266,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "4\n2 10\n3 15\n5 25\n10 50\n",
+      "valid": true,
+      "canonical_stdin": "4\n2 10\n3 15\n5 25\n10 50\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "4\n7\n12\n24\n",
+        "stderr_tail": "",
+        "seconds": 0.0275,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "4\n7\n12\n24\n",
+        "stderr_tail": "",
+        "seconds": 0.0284,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "2\n1 1000000000\n500000000 1000000000\n",
+      "valid": true,
+      "canonical_stdin": "2\n1 1000000000\n500000000 1000000000\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "499999999\n499999999\n",
+        "stderr_tail": "",
+        "seconds": 0.0285,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "499999999\n499999999\n",
+        "stderr_tail": "",
+        "seconds": 0.0329,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "3\n6 12\n7 14\n8 16\n",
+      "valid": true,
+      "canonical_stdin": "3\n6 12\n7 14\n8 16\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "5\n6\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0346,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "5\n6\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0311,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "1\n100 200\n",
+      "valid": true,
+      "canonical_stdin": "1\n100 200\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "99\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "99\n",
+        "stderr_tail": "",
+        "seconds": 0.0371,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "2\n1 3\n2 4\n",
+      "valid": true,
+      "canonical_stdin": "2\n1 3\n2 4\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.0291,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1\n1\n",
+        "stderr_tail": "",
+        "seconds": 0.028,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "4\n17 34\n19 38\n23 46\n29 58\n",
+      "valid": true,
+      "canonical_stdin": "4\n17 34\n19 38\n23 46\n29 58\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "16\n18\n22\n28\n",
+        "stderr_tail": "",
+        "seconds": 0.0291,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "16\n18\n22\n28\n",
+        "stderr_tail": "",
+        "seconds": 0.0294,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "3\n100000000 200000000\n200000000 300000000\n300000000 400000000\n",
+      "valid": true,
+      "canonical_stdin": "3\n100000000 200000000\n200000000 300000000\n300000000 400000000\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "99999999\n100000000\n100000000\n",
+        "stderr_tail": "",
+        "seconds": 0.029,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "99999999\n149999999\n199999999\n",
+        "stderr_tail": "",
+        "seconds": 0.0311,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "99999999\n149999999\n199999999\n",
+        "stderr_tail": "",
+        "seconds": 0.0281
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "2\n5 100\n10 200\n",
+      "valid": true,
+      "canonical_stdin": "2\n5 100\n10 200\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "49\n99\n",
+        "stderr_tail": "",
+        "seconds": 0.0304,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "49\n99\n",
+        "stderr_tail": "",
+        "seconds": 0.0301,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "1\n999999998 1000000000\n",
+      "valid": true,
+      "canonical_stdin": "1\n999999998 1000000000\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0285,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "499999999\n",
+        "stderr_tail": "",
+        "seconds": 0.03,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "499999999\n",
+        "stderr_tail": "",
+        "seconds": 0.0292
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "5\n1 5\n2 6\n3 7\n4 8\n5 9\n",
+      "valid": true,
+      "canonical_stdin": "5\n1 5\n2 6\n3 7\n4 8\n5 9\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2\n2\n3\n3\n4\n",
+        "stderr_tail": "",
+        "seconds": 0.0323,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "2\n2\n3\n3\n4\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "correct": true
+      }
+    }
+  ],
+  "wall_seconds": 4.5789
+}

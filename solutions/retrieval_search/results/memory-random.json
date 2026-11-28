@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "task": "memory",
+  "arm": "random",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 79,
+  "source_sha256": {
+    "protocol": "c6efc5ec0ef605a1eec34b48a0ac11999bc5b678ed2bb4504db6fde3fd47fb05",
+    "cards": "5f027e3c7698de3b8c89208a82e940d15389372ec02eebca03a965ec2149b9bf",
+    "runner": "01101b6da3200117c8465d5ded279dd97906eeed27c37810e05321f6f1d0006b",
+    "manifest": "0c3c1d4c07f4f735993747e4fca9e035fbadaa2bbd3321389cab31c8b121558f",
+    "reference": "1a3c6dbc3ffc9492e42982f298b1b38994f834990e5687bd76a30a27e794f1b7",
+    "checked": "c933ae9a055fde49f01a6c1e700839888108de7fe2c94f4a0bd891f8f5bc4806",
+    "training_pizza": "bd8cedb3cb60ea875c003b548f79312fc1acefb3f19214fa38fb065f671c7151",
+    "training_subarrays": "b2c882879fc66dd0c9826ebeb1947fdf90aa53156b162b998d4360d4d2b7cf4c",
+    "training_dislike_threes": "f587a2619c0b0ea675e5450b62af9e40848fe641adee08efdbee193c2aa35555",
+    "training_opposite": "ff24cdfb12244d7a361c85a27cdddfa81bc3871c9a6796ae73d0454b19bc6e5f"
+  },
+  "retrieval": {
+    "scores": {
+      "pizza": 0.2813732695752438,
+      "subarrays": 0.5316634594308203,
+      "dislike_threes": 0.44426448930841245,
+      "opposite": 0.4786251298806692
+    },
+    "selected": "pizza",
+    "context_words": 90
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test inputs to compare two programs. Follow the stated stdin constraints and JSON format."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1562_B. Scenes From a Memory\nDuring the hypnosis session, Nicholas suddenly remembered a positive integer n, which doesn't contain zeros in decimal notation. \n\nSoon, when he returned home, he got curious: what is the maximum number of digits that can be removed from the number so that the number becomes not prime, that is, either composite or equal to one?\n\nFor some numbers doing so is impossible: for example, for number 53 it's impossible to delete some of its digits to obtain a not prime integer. However, for all n in the test cases of this problem, it's guaranteed that it's possible to delete some of their digits to obtain a not prime number.\n\nNote that you cannot remove all the digits from the number.\n\nA prime number is a number that has no divisors except one and itself. A composite is a number that has more than two divisors. 1 is neither a prime nor a composite number.\n\nInput\n\nEach test contains multiple test cases.\n\nThe first line contains one positive integer t (1 ≤ t ≤ 10^3), denoting the number of test cases. Description of the test cases follows.\n\nThe first line of each test case contains one positive integer k (1 ≤ k ≤ 50) — the number of digits in the number.\n\nThe second line of each test case contains a positive integer n, which doesn't contain zeros in decimal notation (10^{k-1} ≤ n < 10^{k}). It is guaranteed that it is always possible to remove less than k digits to make the number not prime.\n\nIt is guaranteed that the sum of k over all test cases does not exceed 10^4.\n\nOutput\n\nFor every test case, print two numbers in two lines. In the first line print the number of digits, that you have left in the number. In the second line print the digits left after all delitions. \n\nIf there are multiple solutions, print any.\n\nExample\n\nInput\n\n\n7\n3\n237\n5\n44444\n3\n221\n2\n35\n3\n773\n1\n4\n30\n626221626221626221626221626221\n\n\nOutput\n\n\n2\n27\n1\n4\n1\n1\n2\n35\n2\n77\n1\n4\n1\n6\n\nNote\n\nIn the first test case, you can't delete 2 digits from the number 237, as all the numbers 2, 3, and 7 are prime. However, you can delete 1 digit, obtaining a number 27 = 3^3.\n\nIn the second test case, you can delete all digits except one, as 4 = 2^2 is a composite number.\nReference program:\nt = int(input())\nfor _ in range(t):\n\tn=int(input())\n\tl=input()\n\tflag=0\n\tx=[str(i) for i in [25,35,75,55,32,52,72,22,33,77,27,57]]\n\tfor i in '14689':\n\t\tif i in l:\n\t\t\tprint(1)\n\t\t\tprint(i)\n\t\t\tflag=1\n\t\t\tbreak\n\tif flag==0:\n\t\tprint(2)\n\t\tfor i in range(n-1):\n\t\t\tfor j in range(i+1,n):\n\t\t\t\tif l[i]+l[j] in x:\n\t\t\t\t\tprint(l[i]+l[j])\n\t\t\t\t\tflag=1\n\t\t\t\t\tbreak\n\t\t\tif flag==1:\n\t\t\t\tbreak\n\telse:\n\t\tcontinue\nChecked program:\nfor t in range(int(input())):\n  k=int(input())\n  s=input()\n  s2=int(s)\n  f=True\n  lx=['4','6','8','9','1']\n  l=['27', '35', '12', '22', '77', '15', '57', '55', '25','33']\n  for i in lx:\n    if(i in s):\n      f=False\n      print(1)\n      print(i)\n      break\n  if(f):\n    for i in l:\n      xx1=s.find(i[0])\n      if(xx1!=-1):\n        if(i[1] in s[xx1+1:]):\n          print(2)\n          print(i)\n          break\nKnown public input:\n7\n3\n237\n5\n44444\n3\n221\n2\n35\n3\n773\n1\n4\n30\n626221626221626221626221626221\n\nReference public output:\n2\n27\n1\n4\n1\n1\n2\n35\n2\n77\n1\n4\n1\n6\n\nPublic description of a different training task:\n1555_A. PizzaForces PizzaForces is Petya's favorite pizzeria. PizzaForces makes and sells pizzas of three sizes: small pizzas consist of 6 slices, medium ones consist of 8 slices, and large pizzas consist of 10 slices each. Baking them takes 15, 20 and 25 minutes, respectively. Petya's birthday is today, and n of his friends will come, so he decided to make an order from his favorite pizzeria. Petya wants to order so much pizza that each of his friends gets at least one slice of pizza. The cooking time of the\nPropose up to 12 different NEW valid full stdin strings likely to make the checked answer semantically wrong. Exclude the public example and its individual cases. Some tasks allow multiple correct outputs. Return only JSON {\"inputs\":[\"full stdin string\", ...]} without explanations."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-e68f423a-1a0b-4143-9eef-c799bf1718d5",
+  "usage": {
+    "prompt_tokens": 1279,
+    "total_tokens": 1415,
+    "completion_tokens": 136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1072,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 1.6430549000069732,
+  "response": "```json\n{\n  \"inputs\": [\n    \"1\\n1\\n2\\n\",\n    \"1\\n1\\n3\\n\",\n    \"1\\n1\\n5\\n\",\n    \"1\\n1\\n7\\n\",\n    \"2\\n2\\n13\\n\",\n    \"2\\n2\\n17\\n\",\n    \"2\\n2\\n37\\n\",\n    \"2\\n2\\n73\\n\",\n    \"3\\n3\\n233\\n\",\n    \"3\\n3\\n337\\n\",\n    \"4\\n4\\n2222\\n\",\n    \"4\\n4\\n3333\\n\"\n  ]\n}\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": false
+  },
+  "rows": [
+    {
+      "stdin": "1\n1\n2\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1\n1\n3\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1\n1\n5\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1\n1\n7\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "2\n2\n13\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "2\n2\n17\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "2\n2\n37\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "2\n2\n73\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "3\n3\n233\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "3\n3\n337\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "4\n4\n2222\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "4\n4\n3333\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    }
+  ],
+  "wall_seconds": 1.6483
+}

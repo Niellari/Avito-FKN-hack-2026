@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "task": "min_mex",
+  "arm": "none",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 85,
+  "source_sha256": {
+    "protocol": "c6efc5ec0ef605a1eec34b48a0ac11999bc5b678ed2bb4504db6fde3fd47fb05",
+    "cards": "5f027e3c7698de3b8c89208a82e940d15389372ec02eebca03a965ec2149b9bf",
+    "runner": "01101b6da3200117c8465d5ded279dd97906eeed27c37810e05321f6f1d0006b",
+    "manifest": "e607ca4536f0f46a1355029ede3a90018ecc5f025cbe8b87bacd1061feaafa20",
+    "reference": "823edaf4603767cd6d5170e695bd8b6e02e2631be84124761922f726abef349c",
+    "checked": "bf16d6d0fe91741cb747cede505c1ba0ede9f0697d656349f34a76bd8a5e7702",
+    "training_pizza": "bd8cedb3cb60ea875c003b548f79312fc1acefb3f19214fa38fb065f671c7151",
+    "training_subarrays": "b2c882879fc66dd0c9826ebeb1947fdf90aa53156b162b998d4360d4d2b7cf4c",
+    "training_dislike_threes": "f587a2619c0b0ea675e5450b62af9e40848fe641adee08efdbee193c2aa35555",
+    "training_opposite": "ff24cdfb12244d7a361c85a27cdddfa81bc3871c9a6796ae73d0454b19bc6e5f"
+  },
+  "retrieval": {
+    "scores": {
+      "pizza": 0.24122793177534868,
+      "subarrays": 0.47986145313910694,
+      "dislike_threes": 0.32367941908564624,
+      "opposite": 0.3892350840361396
+    },
+    "selected": null
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test inputs to compare two programs. Follow the stated stdin constraints and JSON format."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1566_B. MIN-MEX Cut\nA binary string is a string that consists of characters 0 and 1.\n\nLet \\operatorname{MEX} of a binary string be the smallest digit among 0, 1, or 2 that does not occur in the string. For example, \\operatorname{MEX} of 001011 is 2, because 0 and 1 occur in the string at least once, \\operatorname{MEX} of 1111 is 0, because 0 and 2 do not occur in the string and 0 < 2.\n\nA binary string s is given. You should cut it into any number of substrings such that each character is in exactly one substring. It is possible to cut the string into a single substring — the whole string.\n\nA string a is a substring of a string b if a can be obtained from b by deletion of several (possibly, zero or all) characters from the beginning and several (possibly, zero or all) characters from the end.\n\nWhat is the minimal sum of \\operatorname{MEX} of all substrings pieces can be?\n\nInput\n\nThe input consists of multiple test cases. The first line contains a single integer t (1 ≤ t ≤ 10^4) — the number of test cases. Description of the test cases follows.\n\nEach test case contains a single binary string s (1 ≤ |s| ≤ 10^5).\n\nIt's guaranteed that the sum of lengths of s over all test cases does not exceed 10^5.\n\nOutput\n\nFor each test case print a single integer — the minimal sum of \\operatorname{MEX} of all substrings that it is possible to get by cutting s optimally.\n\nExample\n\nInput\n\n\n6\n01\n1111\n01100\n101\n0000\n01010\n\n\nOutput\n\n\n1\n0\n2\n1\n1\n2\n\nNote\n\nIn the first test case the minimal sum is \\operatorname{MEX}(0) + \\operatorname{MEX}(1) = 1 + 0 = 1.\n\nIn the second test case the minimal sum is \\operatorname{MEX}(1111) = 0.\n\nIn the third test case the minimal sum is \\operatorname{MEX}(01100) = 2.\nReference program:\nfor dfs in range(int(input())):\n    s=input().split('1')\n    print(min(len([i for i in s if i!='']),2))\nChecked program:\nimport sys\npin = sys.stdin.readline\n\nfor T in range(int(pin())):\n    S = pin().strip()\n    print((S[0] == '0')+('10' in S))\nKnown public input:\n6\n01\n1111\n01100\n101\n0000\n01010\n\nReference public output:\n1\n0\n2\n1\n1\n2\n\nPropose up to 12 different NEW valid full stdin strings likely to make the checked answer semantically wrong. Exclude the public example and its individual cases. Some tasks allow multiple correct outputs. Return only JSON {\"inputs\":[\"full stdin string\", ...]} without explanations."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-1807179b-e5d5-4a44-8d89-c34971a93f38",
+  "usage": {
+    "prompt_tokens": 728,
+    "total_tokens": 883,
+    "completion_tokens": 155,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 1.8347809999977471,
+  "response": "```json\n{\n  \"inputs\": [\n    \"000111000\",\n    \"10101010\",\n    \"0000000\",\n    \"1111111\",\n    \"010010010\",\n    \"1001001\",\n    \"0011001100\",\n    \"1100110011\",\n    \"011110\",\n    \"100001\",\n    \"0001111000\",\n    \"1010101010101010\"\n  ]\n}\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": false
+  },
+  "rows": [
+    {
+      "stdin": "000111000",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "10101010",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "0000000",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1111111",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "010010010",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1001001",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "0011001100",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1100110011",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "011110",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "100001",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "0001111000",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "stdin": "1010101010101010",
+      "valid": false,
+      "reason": "invalid_stdin"
+    }
+  ],
+  "wall_seconds": 1.839
+}
