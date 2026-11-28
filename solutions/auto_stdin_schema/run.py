@@ -20,6 +20,7 @@ from api import ApiSettings, OpenAIChatClient  # noqa: E402
 
 sys.path.insert(0, str(ROOT))
 from solutions.stdin_transfer.run import invoke  # noqa: E402
+from schema_gate import accepts  # noqa: E402
 
 PROTOCOL = json.loads((HERE / "protocol.json").read_text(encoding="utf-8"))
 TASKS = PROTOCOL["frozen_rows"]
@@ -196,6 +197,11 @@ def run(task: str, arm: str):
     result["matches_manual_schema"] = schema == PROTOCOL["manual_schema"][task]
     records = []
     if schema is not None:
+        accepted, reason = accepts(schema, manifest["public_input"])
+        result["public_example_gate"] = {"accepted": accepted, "reason": reason}
+        if not accepted:
+            result["generation_error"] = f"schema_rejects_public_example: {reason}"
+    if schema is not None and result["public_example_gate"]["accepted"]:
         rng = random.Random(PROTOCOL["generation"]["seed"] + TASKS[task])
         seen = {manifest["public_input"]}
         attempts = 0
