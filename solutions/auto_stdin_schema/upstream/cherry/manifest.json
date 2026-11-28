@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 33,
+  "name": "1554_A. Cherry",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "4\n3\n2 4 3\n4\n3 2 3 1\n2\n69 69\n6\n719313 273225 402638 473783 804745 323328\n",
+  "public_output": "12\n6\n4761\n381274500335\n",
+  "description": "You are given n integers a_1, a_2, …, a_n. Find the maximum value of max(a_l, a_{l + 1}, …, a_r) ⋅ min(a_l, a_{l + 1}, …, a_r) over all pairs (l, r) of integers for which 1 ≤ l < r ≤ n.\n\nInput\n\nThe first line contains a single integer t (1 ≤ t ≤ 10 000) — the number of test cases.\n\nThe first line of each test case contains a single integer n (2 ≤ n ≤ 10^5).\n\nThe second line of each test case contains n integers a_1, a_2, …, a_n (1 ≤ a_i ≤ 10^6).\n\nIt is guaranteed that the sum of n over all test cases doesn't exceed 3 ⋅ 10^5.\n\nOutput\n\nFor each test case, print a single integer — the maximum possible value of the product from the statement.\n\nExample\n\nInput\n\n\n4\n3\n2 4 3\n4\n3 2 3 1\n2\n69 69\n6\n719313 273225 402638 473783 804745 323328\n\n\nOutput\n\n\n12\n6\n4761\n381274500335\n\nNote\n\nLet f(l, r) = max(a_l, a_{l + 1}, …, a_r) ⋅ min(a_l, a_{l + 1}, …, a_r).\n\nIn the first test case, \n\n  * f(1, 2) = max(a_1, a_2) ⋅ min(a_1, a_2) = max(2, 4) ⋅ min(2, 4) = 4 ⋅ 2 = 8. \n  * f(1, 3) = max(a_1, a_2, a_3) ⋅ min(a_1, a_2, a_3) = max(2, 4, 3) ⋅ min(2, 4, 3) = 4 ⋅ 2 = 8. \n  * f(2, 3) = max(a_2, a_3) ⋅ min(a_2, a_3) = max(4, 3) ⋅ min(4, 3) = 4 ⋅ 3 = 12. \n\n\n\nSo the maximum is f(2, 3) = 12.\n\nIn the second test case, the maximum is f(1, 2) = f(1, 3) = f(2, 3) = 6.",
+  "selected": {
+    "reference": {
+      "upstream_index": 11,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "8878e8eef11fb39fd314e2fceaae0d5ca49175c612b9b3c3810eca9e2ff1c837",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 45,
+      "shorter_safe_candidates_tested": 6,
+      "sha256": "7fe400b3b36ed4045c888c36729077fbccdbe3ec0b23c3438cdcc4775fca2538",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

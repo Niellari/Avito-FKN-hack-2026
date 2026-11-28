@@ -1,0 +1,47 @@
+{
+  "kind": "post_primary_diagnostic",
+  "rows": [
+    {
+      "task": "digits",
+      "arm": "manual",
+      "public_example_accepted": true,
+      "reason": "ok",
+      "recorded_valid_inputs": 32
+    },
+    {
+      "task": "digits",
+      "arm": "model",
+      "public_example_accepted": false,
+      "reason": "list_length",
+      "recorded_valid_inputs": 0
+    },
+    {
+      "task": "penalty",
+      "arm": "manual",
+      "public_example_accepted": true,
+      "reason": "ok",
+      "recorded_valid_inputs": 32
+    },
+    {
+      "task": "penalty",
+      "arm": "model",
+      "public_example_accepted": true,
+      "reason": "ok",
+      "recorded_valid_inputs": 32
+    },
+    {
+      "task": "cherry",
+      "arm": "manual",
+      "public_example_accepted": true,
+      "reason": "ok",
+      "recorded_valid_inputs": 32
+    },
+    {
+      "task": "cherry",
+      "arm": "model",
+      "public_example_accepted": true,
+      "reason": "ok",
+      "recorded_valid_inputs": 32
+    }
+  ]
+}

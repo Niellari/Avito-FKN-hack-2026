@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 24,
+  "name": "1553_A. Digits Sum",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "5\n1\n9\n10\n34\n880055535\n",
+  "public_output": "0\n1\n1\n3\n88005553\n",
+  "description": "Let's define S(x) to be the sum of digits of number x written in decimal system. For example, S(5) = 5, S(10) = 1, S(322) = 7.\n\nWe will call an integer x interesting if S(x + 1) < S(x). In each test you will be given one integer n. Your task is to calculate the number of integers x such that 1 ≤ x ≤ n and x is interesting.\n\nInput\n\nThe first line contains one integer t (1 ≤ t ≤ 1000) — number of test cases.\n\nThen t lines follow, the i-th line contains one integer n (1 ≤ n ≤ 10^9) for the i-th test case.\n\nOutput\n\nPrint t integers, the i-th should be the answer for the i-th test case.\n\nExample\n\nInput\n\n\n5\n1\n9\n10\n34\n880055535\n\n\nOutput\n\n\n0\n1\n1\n3\n88005553\n\nNote\n\nThe first interesting number is equal to 9.",
+  "selected": {
+    "reference": {
+      "upstream_index": 119,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "f13ebae3bf2570e78eb82818a0285bbc124d2f885f04cb51d3382539b4842fc0",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 180,
+      "shorter_safe_candidates_tested": 8,
+      "sha256": "365113f1403bbae2f57c8bc8156c3cc01bd3b3ecab399e753238da2fd35dc282",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

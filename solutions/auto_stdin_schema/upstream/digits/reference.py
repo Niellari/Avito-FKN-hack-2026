@@ -1,0 +1,1 @@
+print(*[(int(s)+1)//10for s in[*open(0)][1:]])

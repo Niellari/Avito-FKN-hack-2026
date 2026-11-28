@@ -1,0 +1,848 @@
+{
+  "schema_version": 1,
+  "task": "penalty",
+  "arm": "model",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 26,
+  "example_oracle_agrees": true,
+  "source_sha256": {
+    "protocol": "c49073ec4e7c49ae85556c05a7cb723f78cd8dc6e40ff44def246d7a5686e9aa",
+    "runner": "9722d9965363d4f54879e17fd5da891c1759da0c231c241f224c6b7dec3f8602",
+    "manifest": "65adb08e2acdfa77529894482b7cc48343b569a38e9fb5bb3d11e10102fdee4b",
+    "reference": "a6fe3745887ffb70a03349d8dc727058a46baa26a1d951a1b19e2f8c21be11df",
+    "checked": "cede66c9da0abaf4ed19b45e3bac1dac1169afac4d4ace7e1fe79f898e66b68a"
+  },
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-c39873f7-7ed0-4d09-85a2-042dd4b47caa",
+  "usage": {
+    "prompt_tokens": 960,
+    "total_tokens": 1009,
+    "completion_tokens": 49,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 0.9583644999947865,
+  "response": "```json\n{\n  \"max_cases\": 1000,\n  \"case\": {\n    \"type\": \"fixed_string\",\n    \"length\": 10,\n    \"alphabet\": \"01?\"\n  }\n}\n```",
+  "parse_error": null,
+  "inferred_schema": {
+    "max_cases": 1000,
+    "case": {
+      "type": "fixed_string",
+      "length": 10,
+      "alphabet": "01?"
+    }
+  },
+  "matches_manual_schema": true,
+  "records": [
+    {
+      "stdin": "4\n?0?0111111\n0011101000\n??0??010??\n?11?000?10\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n8\n7\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0434,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n8\n7\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0284,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "7\n8\n7\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0221
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?0????1?01\n0?0???0?0?\n0?01?0?10?\n0?0?0?1?1?\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "6\n6\n7\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0243,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "6\n10\n8\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0222,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "6\n10\n8\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0248
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n01??0011??\n1101???10?\n11?1110?10\n1?1?1?10?1\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n7\n8\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0249,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "8\n7\n10\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.023,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "8\n7\n10\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0222
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1???10??01\n?100?1000?\n???0??0?11\n011???1?01\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "6\n7\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0219,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "6\n10\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0237,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "6\n10\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.024
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n0010?0?11?\n00??1011??\n10?0100?1?\n11?11?1?10\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n7\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0221,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n7\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0242,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "4\n?0?0?000?0\n0??0111011\n0???0111??\n0??0?10110\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "6\n8\n6\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0233,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "6\n8\n10\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.025,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "6\n8\n10\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0252
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?11?0?1?11\n??00?10?11\n11?111010?\n1?011?1?00\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n7\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0232,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "8\n9\n9\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0228,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "8\n9\n9\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0225
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?1?1001101\n?01?011100\n?110?1?1?1\n0?10?0??10\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n9\n8\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0235,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n10\n9\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0235,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n10\n9\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0238
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1?111?01?0\n?1000110?0\n110?010?01\n01?010?110\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "9\n9\n7\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0223,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n10\n8\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0225,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "9\n10\n8\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0218
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n11?1?0001?\n0?0?10??10\n11?0?1?001\n10?0011000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "9\n8\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0238,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n8\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0236,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "4\n0?01111010\n00??110000\n?0??01?0??\n???11??1??\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "10\n9\n7\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0214,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n10\n8\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0236,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n10\n8\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0224
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1?001?0010\n???1??0001\n?110010?01\n1???0010?0\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n6\n8\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0243,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "8\n8\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0229,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "8\n8\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0387
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n0?01?0?0?0\n10011001?1\n??111?011?\n11?1101001\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n10\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0284,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n10\n9\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0225,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "9\n10\n9\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0244
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?1?1?001?1\n?0?010???0\n00?1?11?00\n01?0?1???0\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n6\n8\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.023,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n6\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0274,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n6\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0244
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n??????0?11\n?11???0?0?\n0010?0?01?\n00?100011?\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "6\n7\n7\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0221,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "6\n8\n7\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0235,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "6\n8\n7\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0253
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n0?01011?00\n1?010??001\n0???010001\n001000??00\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "6\n7\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0236,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "8\n10\n10\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0229,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "8\n10\n10\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0239
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n0100?1?000\n??10??1?1?\n1110?110??\n01?1?11?11\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n6\n8\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0227,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n6\n8\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0243,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "4\n?10?101?10\n011111??0?\n?10110011?\n0??00?1?00\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n8\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0229,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "8\n8\n10\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0259,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "8\n8\n10\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0234
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?1101?0111\n000001?01?\n??0?000110\n0?1?100??0\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "9\n10\n7\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0244,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n10\n10\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0245,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "9\n10\n10\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0238
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n??0?1?1000\n??00?0?1?0\n0??101?11?\n01011?1000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n7\n6\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0225,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n7\n8\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0236,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "7\n7\n8\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0234
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n??0100010?\n???111?0?1\n?1000??001\n??100?1000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n7\n7\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0249,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n8\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0249,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "9\n8\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0235
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n011100?0?0\n110?100??0\n10100?00?1\n010???1??1\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "9\n9\n8\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0442,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n9\n8\n6\n",
+        "stderr_tail": "",
+        "seconds": 0.0262,
+        "correct": true
+      }
+    },
+    {
+      "stdin": "4\n01?01??0?0\n0101110110\n0???010010\n1110000001\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n7\n6\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0277,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n7\n10\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.023,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "9\n7\n10\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0257
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n110?0?1?00\n?110101111\n0101?00101\n0?0?111100\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n7\n7\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0234,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n7\n7\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0241,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n7\n7\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0243
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?110?10000\n?01??0??10\n???0?0?0?1\n0011???101\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "9\n6\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0233,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n6\n6\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0241,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n6\n6\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0223
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1?10?11?1?\n111100??1?\n??010?01??\n1?00??0110\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n9\n6\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0246,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n9\n9\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0244,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "7\n9\n9\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0237
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n?11101?01?\n??100?00?1\n01???01?00\n11?1000111\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n8\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0246,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n8\n8\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0237,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n8\n8\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0233
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1111?11?01\n???100?1?0\n??1100??1?\n???00?0000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "9\n7\n8\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0235,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n9\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0252,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10\n9\n8\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0258
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1??1?01?11\n?010?11011\n11101?1101\n?111????0?\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n7\n7\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0236,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n7\n7\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0264,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "7\n7\n7\n8\n",
+        "stderr_tail": "",
+        "seconds": 0.0242
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n011??0????\n??????0100\n010000?1??\n?0?0010000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "8\n6\n8\n9\n",
+        "stderr_tail": "",
+        "seconds": 0.0236,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "8\n6\n8\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.025,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "8\n6\n8\n10\n",
+        "stderr_tail": "",
+        "seconds": 0.0233
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n1??11?1110\n?01101??10\n11000000?0\n0100?10001\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "7\n8\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0242,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "7\n9\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.022,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "7\n9\n10\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0229
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "stdin": "4\n0??10100?0\n????1?0011\n?0??1???00\n1?0?1??111\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "6\n6\n6\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.022,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "9\n6\n6\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0554,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "9\n6\n6\n7\n",
+        "stderr_tail": "",
+        "seconds": 0.0268
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    }
+  ],
+  "wall_seconds": 3.2686
+}

@@ -1,0 +1,18 @@
+{
+  "question": "Can a constrained JSON input schema inferred from a new problem statement generate valid stdin and confirmed answer divergences as reliably as a hand-written schema at 32 checks per task?",
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "frozen_rows": {"digits": 24, "penalty": 26, "cherry": 33},
+  "selection": "Scalar integer, fixed-length string and counted integer list; task names selected from metadata before inspecting selected program code",
+  "pair_selection": "Use public-example selection from solutions/stdin_transfer/prepare.py; no private or generated tests",
+  "manual_schema": {
+    "digits": {"max_cases": 1000, "case": {"type": "int", "min": 1, "max": 1000000000}},
+    "penalty": {"max_cases": 1000, "case": {"type": "fixed_string", "length": 10, "alphabet": "01?"}},
+    "cherry": {"max_cases": 10000, "case": {"type": "counted_int_list", "min_length": 2, "max_length": 100000, "min_value": 1, "max_value": 1000000}}
+  },
+  "model": {"temperature": 0, "max_completion_tokens": 700, "calls_per_task": 1},
+  "generation": {"per_task_inputs": 32, "seed": 251128, "max_generated_list_length": 8, "keep_public_case_count": true},
+  "positive": "Independent manual parser validates input; reference answer agrees with independent oracle; checked output differs on two identical runs",
+  "public_examples_count_as_new": false
+}
