@@ -163,7 +163,7 @@ def load_profile_tools(snapshot, config):
 
 
 def start_profile(profile_dir, config, catalog, instructions, client_factory,
-                  resume=None, max_model_calls=None, progress=None, model_record=None):
+                  resume=None, max_model_calls=None, progress=None, model_record=None, on_run=None):
     profile_dir = Path(profile_dir).resolve()
     runs = profile_dir/'.runs'
     if max_model_calls is not None and (type(max_model_calls) is not int or not 1 <= max_model_calls <= 300):
@@ -184,6 +184,8 @@ def start_profile(profile_dir, config, catalog, instructions, client_factory,
         freeze_profile(profile_dir, run_dir, config, catalog, instructions)
         config,catalog,instructions=read_frozen_profile(profile_dir,run_dir)
     tools_factory=load_profile_tools(run_dir/'profile',config)
+    if on_run is not None:
+        on_run(run_dir)
     state = run_task(
         config['materials_dir'], run_dir, client_factory,
         max_calls=config['max_model_calls'] if max_model_calls is None else max_model_calls,
@@ -197,7 +199,7 @@ def start_profile(profile_dir, config, catalog, instructions, client_factory,
     return run_dir, state
 
 
-def main(profile_dir=None, argv=None):
+def main(profile_dir=None, argv=None, *, on_run=None, on_result=None):
     parser = argparse.ArgumentParser(description='Автономный Qwen с отдельным профилем задачи')
     if profile_dir is None:
         parser.add_argument('--task', type=int, choices=range(1, 11), required=True)
@@ -274,6 +276,7 @@ def main(profile_dir=None, argv=None):
             profile_dir, config, catalog, instructions, client_factory,
             resume=args.resume, max_model_calls=args.max_model_calls,
             progress=progress, model_record=api_record,
+            on_run=on_run,
         )
         retries=[]
         while state['status']=='execution_error' and len(retries)<config.get('rate_limit_retries',0):
@@ -292,7 +295,9 @@ def main(profile_dir=None, argv=None):
             run_dir,state=start_profile(
                 profile_dir,config,catalog,instructions,client_factory,
                 resume=run_dir.name,max_model_calls=state['limits']['max_model_calls'],
-                progress=progress,model_record=api_record)
+                progress=progress,model_record=api_record,on_run=on_run)
+        if on_result is not None:
+            on_result(run_dir,state)
         print(json.dumps({'run_dir': str(run_dir), 'status': state['status'],
                           'model_calls': state['model_calls'], 'programs': state['programs']},
                          ensure_ascii=False, indent=2))

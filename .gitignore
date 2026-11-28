@@ -14,6 +14,10 @@ official/problems.zip
 # Журналы автономных запусков содержат локальные материалы задач и ответы модели.
 /experiment/task_*/.runs/
 
+# Финальные журналы содержат исходники задач и ответы модели.
+/final/.runs/
+/final/profiles/task_*/.runs/
+
 # Временный файл атомарной сборки архива.
 baseline/submission.zip.tmp
 
