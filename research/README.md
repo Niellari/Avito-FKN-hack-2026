@@ -11,13 +11,14 @@
 | Дата | Исследование | Issue | Статус | Решение или вывод | Артефакты |
 |---|---|---|---|---|---|
 | 2026-11-28 | [Переносимый LLM-baseline](2026-11-28-llm-baseline.md) | [#2](https://github.com/streetsoulZIP/FKN-hack/issues/2) | подтверждено | Полный путь проверен; пара `1-1` официально принята | [`solutions/llm_baseline/`](../solutions/llm_baseline/README.md) |
+| 2026-11-28 | [Переносимые выводы из решений задач генерации тестовых входов](2026-11-28-transferable-test-generation-evidence.md) | [#4](https://github.com/streetsoulZIP/FKN-hack/issues/4) | обзор; гипотеза в очереди | Разобраны девять решений, их механизмы, ограничения и проверяемые выводы для FKN | [отчёт](2026-11-28-transferable-test-generation-evidence.md) |
 | 2026-11-28 | [Общий набор C++ входов](2026-11-28-common-cpp-set.md) | [#5](https://github.com/streetsoulZIP/FKN-hack/issues/5) | семь пар официально приняты | Общие наборы задач 2, 7 и 8 дали 7 новых пар без вызова модели; полное сравнение с прицельным поиском не завершено | [`solutions/common_cpp_set/`](../solutions/common_cpp_set/README.md) |
-
 | 2026-11-28 | [Перебор турнирных очков](2026-11-28-tournament-enumeration.md) | [#6](https://github.com/streetsoulZIP/FKN-hack/issues/6) | две пары официально приняты | 70 новых допустимых случаев выявили `7-3` и `7-4`; `7-5` осталась открытой | [`solutions/tournament_enumeration/`](../solutions/tournament_enumeration/README.md) |
-
 | 2026-11-28 | [Прямая LLM-генерация Python-входов](2026-11-28-python-llm-wave.md) | [#3](https://github.com/streetsoulZIP/FKN-hack/issues/3) | две пары официально приняты | Восемь вызовов дали `1-2` и `4-2`; затем нужен прицельный поиск | [`solutions/llm_baseline/`](../solutions/llm_baseline/README.md) |
+| 2026-11-28 | [Карта идей из логики задачи](2026-11-28-first-principles-search-map.md) | [карточки](https://github.com/streetsoulZIP/FKN-hack/issues?q=is%3Aissue+in%3Atitle+%22%5BFKN-EXP%5D%22) | аналитический срез; статусы в Issues | Девять проверок зарегистрированы; часть уже завершена, #9 закрыта как дубликат #11 | [отчёт](2026-11-28-first-principles-search-map.md) |
 | 2026-11-28 | [Повторная проверка накопленных входов](2026-11-28-candidate-replay.md) | [#7](https://github.com/streetsoulZIP/FKN-hack/issues/7) | шесть пар официально приняты | 94 новые локальные проверки дали шесть новых принятых пар без вызова модели; общий результат 23/50 | [`solutions/candidate_replay/`](../solutions/candidate_replay/README.md) |
 | 2026-11-28 | [Границы пересечения кассовых смен](2026-11-28-cashier-boundaries.md) | [#14](https://github.com/streetsoulZIP/FKN-hack/issues/14) | пара `5-4` официально принята | Пять граничных расписаний дали четыре локальных расхождения и одну новую принятую пару; общий результат 24/50 | [`solutions/cashier_boundaries/`](../solutions/cashier_boundaries/README.md) |
+| 2026-11-28 | [Границы выгодной покупки карточек](2026-11-28-card-boundaries.md) | [#15](https://github.com/streetsoulZIP/FKN-hack/issues/15) | пара `6-1` официально принята | 793 новые проверки дали одну принятую пару; для `6-4` и `6-5` малая сетка результата не дала; общий итог 25/50 | [`solutions/card_boundaries/`](../solutions/card_boundaries/README.md) |
 
 ## Как добавить
 
@@ -29,3 +30,4 @@
 6. Добавьте строку в индекс со ссылкой на Issue и на реализацию в `solutions/`, если она появилась.
 
 Отрицательный результат сохраняется, если он предотвращает повтор проверки той же гипотезы. Большие или регенерируемые данные не добавляются: вместо них фиксируются способ получения, идентификатор и контрольная сумма, когда это доступно.
+
