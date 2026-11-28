@@ -2,15 +2,13 @@
 import hashlib
 import json
 import math
-import os
 import random
 import shutil
-import subprocess
-import tempfile
 import time
 import uuid
 
 from core import BaselineError, file_sha256
+from cpu_measure import measured_run
 from local_agent import LocalTools
 from local_validation import InvalidInput, validate
 
@@ -56,33 +54,6 @@ def write_layout(path,a,b,prefix_bytes):
         while remaining:
             count=min(remaining,len(block));f.write(block[:count]);remaining-=count
         f.write(f'{b}\n'.encode())
-
-
-def measured_run(command,path,wall_timeout=10):
-    """wait4 измеряет CPU именно этого процесса, без компилятора и других jobs."""
-    if not hasattr(os,'wait4'):
-        raise BaselineError('Измерение CPU требует POSIX wait4')
-    started=time.monotonic();timed_out=False
-    with path.open('rb') as stdin,tempfile.TemporaryFile() as stdout,tempfile.TemporaryFile() as stderr:
-        process=subprocess.Popen(command,stdin=stdin,stdout=stdout,stderr=stderr)
-        try:
-            while True:
-                pid,status,usage=os.wait4(process.pid,os.WNOHANG)
-                if pid:break
-                if time.monotonic()-started>wall_timeout:
-                    process.kill();_,status,usage=os.wait4(process.pid,0);timed_out=True;break
-                time.sleep(.01)
-        except BaseException:
-            process.kill();_,status,usage=os.wait4(process.pid,0)
-            process.returncode=os.waitstatus_to_exitcode(status)
-            raise
-        process.returncode=os.waitstatus_to_exitcode(status)
-        stdout.seek(0);out=stdout.read(65537);stderr.seek(0);err=stderr.read(65537)
-    return {'status':'timeout' if timed_out else 'ok' if process.returncode==0 else 'runtime_error',
-            'returncode':process.returncode,'stdout':out[:65536].decode(errors='replace'),
-            'stderr':err[:65536].decode(errors='replace'),'truncated_stdout':len(out)>65536,
-            'truncated_stderr':len(err)>65536,'elapsed_seconds':time.monotonic()-started,
-            'cpu_seconds':usage.ru_utime+usage.ru_stime,'measurement':'wait4_child_cpu'}
 
 
 def classify_cpu(reference,checked,expected):
