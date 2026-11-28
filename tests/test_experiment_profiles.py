@@ -12,11 +12,18 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT/'experiment'), str(ROOT/'solutions/llm_baseline')]
 from core import BaselineError
-from harness import main, profile_material, read_frozen_profile, start_profile
+from harness import main, profile_material, read_frozen_profile, start_profile, safe_api_detail
 from local_agent import ReplayClient, resolve_skill_catalog
 
 
 class ExperimentProfilesTest(unittest.TestCase):
+    def test_api_diagnostic_removes_keys_and_signed_urls(self):
+        error=RuntimeError('HTTP 429 quota. key=private-test-key hc_abcdef123456 https://host.test/path?signature=secret Bearer unknown-value')
+        text=safe_api_detail(error,'private-test-key')
+        for forbidden in ['private-test-key','hc_abcdef123456','signature=secret','unknown-value']:
+            self.assertNotIn(forbidden,text)
+        self.assertIn('429',text)
+
     def setUp(self):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
@@ -148,6 +155,60 @@ class ExperimentProfilesTest(unittest.TestCase):
         path.write_text(json.dumps(config))
         _, resumed = self.start(profile, resume=run.name)
         self.assertEqual(set(resumed['programs']), {'2-2'})
+
+    def test_rate_limit_restarts_same_checkpoint_after_server_delay(self):
+        from api import ApiSettings
+        profile=self.make_profile('rate_profile','Скилл')
+        path=profile/'config.json';config=json.loads(path.read_text())
+        config.update(rate_limit_retries=1,api_min_interval=0)
+        path.write_text(json.dumps(config))
+        run=profile/'.runs/test_run';run.mkdir(parents=True)
+        limited={'status':'execution_error','model_calls':1,'limits':{'max_model_calls':6},
+                 'programs':{'2-1':{'status':'execution_error','http_status':429,'retry_after_seconds':60}}}
+        complete={'status':'complete','model_calls':2,'programs':{'2-1':{'status':'saved_locally'}}}
+        with (patch('api.ApiSettings.from_environment',return_value=ApiSettings('https://example.test/v1/chat/completions','test','dummy')),
+                patch('harness.start_profile',side_effect=[(run,limited),(run,complete)]) as start,
+                patch('harness.time.sleep') as sleep,
+                contextlib.redirect_stdout(io.StringIO())):
+            self.assertEqual(main(profile,['--model-api']),0)
+        self.assertEqual(start.call_count,2)
+        self.assertEqual(start.call_args.kwargs['resume'],'test_run')
+        self.assertEqual(sum(call.args[0] for call in sleep.call_args_list),60)
+
+    def test_insufficient_quota_does_not_repeat_requests_or_sleep(self):
+        from api import ApiSettings
+        profile=self.make_profile('quota_profile','Скилл')
+        path=profile/'config.json';config=json.loads(path.read_text())
+        config['rate_limit_retries']=4;path.write_text(json.dumps(config))
+        run=profile/'.runs/test_run';run.mkdir(parents=True)
+        stopped={'status':'execution_error','model_calls':1,'limits':{'max_model_calls':6},
+                 'programs':{'2-1':{'status':'execution_error','http_status':429,
+                                      'api_error_code':'insufficient_quota','retry_after_seconds':60}}}
+        with (patch('api.ApiSettings.from_environment',return_value=ApiSettings('https://example.test/v1/chat/completions','test','dummy')),
+                patch('harness.start_profile',return_value=(run,stopped)) as start,
+                patch('harness.time.sleep') as sleep,
+                contextlib.redirect_stdout(io.StringIO())):
+            self.assertEqual(main(profile,['--model-api']),2)
+        self.assertEqual(start.call_count,1)
+        sleep.assert_not_called()
+
+    def test_real_api_error_classification_is_checkpointed_without_a_live_request(self):
+        from api import ApiSettings
+        from urllib.error import HTTPError
+        profile=self.make_profile('classified_quota','Скилл')
+        path=profile/'config.json';config=json.loads(path.read_text())
+        config['rate_limit_retries']=4;path.write_text(json.dumps(config))
+        error=BaselineError('LLM API returned HTTP 429: {"error":{"code":"insufficient_quota"}}')
+        error.__cause__=HTTPError('https://example.test/v1/chat/completions',429,'quota',{'Retry-After':'60'},None)
+        with (patch('api.ApiSettings.from_environment',return_value=ApiSettings('https://example.test/v1/chat/completions','test','dummy')),
+                patch('api.OpenAIChatClient.complete',side_effect=error) as complete,
+                patch('task_agent.contract_for',return_value=2),
+                patch('harness.time.sleep') as sleep,
+                contextlib.redirect_stdout(io.StringIO())):
+            self.assertEqual(main(profile,['--model-api']),2)
+        complete.assert_called_once();sleep.assert_not_called()
+        state=json.loads(next((profile/'.runs').glob('*/task.json')).read_text())
+        self.assertEqual(state['programs']['2-1']['api_error_code'],'insufficient_quota')
 
     def test_all_ten_profiles_discover_their_materials_without_execution(self):
         for task in range(1, 11):

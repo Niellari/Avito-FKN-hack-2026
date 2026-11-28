@@ -2,9 +2,12 @@
 import argparse
 from dataclasses import replace
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
+import re
 import sys
+import time
 import uuid
 from urllib.parse import urlsplit
 
@@ -24,7 +27,7 @@ def load_config(profile_dir):
               'shared_skills', 'max_model_calls', 'turns_per_program', 'max_tokens',
               'program_timeout', 'max_input_bytes'}
     if (not isinstance(config, dict) or not fields.issubset(config)
-            or set(config)-fields-{'programs'}):
+            or set(config)-fields-{'programs','tools_file','api_min_interval','rate_limit_retries'}):
         raise BaselineError('Поля config.json не соответствуют схеме профиля')
     bounds = {'task_id': (1, 10), 'max_model_calls': (1, 300),
               'turns_per_program': (1, 30), 'max_tokens': (128, 8192),
@@ -33,6 +36,12 @@ def load_config(profile_dir):
         raise BaselineError('Неизвестная версия профиля')
     if not isinstance(config['shared_skills'], list):
         raise BaselineError('shared_skills должен быть списком имён')
+    interval=config.get('api_min_interval',0)
+    retries=config.get('rate_limit_retries',0)
+    if type(interval) not in (int,float) or not 0 <= interval <= 60:
+        raise BaselineError('api_min_interval: 0..60 секунд')
+    if type(retries) is not int or not 0 <= retries <= 10:
+        raise BaselineError('rate_limit_retries: целое 0..10')
     if 'programs' in config:
         programs=config['programs']
         if (not isinstance(programs,list) or not programs
@@ -52,6 +61,14 @@ def load_config(profile_dir):
         raise BaselineError('Не задана модель')
     if not isinstance(config['materials_dir'], str) or not config['materials_dir']:
         raise BaselineError('Не задан materials_dir')
+    if 'tools_file' in config:
+        name=config['tools_file']
+        if not isinstance(name,str):
+            raise BaselineError('tools_file должен указывать Python-модуль профиля')
+        module_path=(profile_dir/name).resolve()
+        if (not module_path.is_relative_to(profile_dir) or module_path.suffix!='.py'
+                or not module_path.is_file()):
+            raise BaselineError('tools_file должен находиться внутри профиля и иметь расширение .py')
     config['materials_dir'] = str((profile_dir/config['materials_dir']).resolve())
     return config
 
@@ -72,11 +89,25 @@ def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def safe_api_detail(error, key):
+    text=str(error)
+    if key:
+        text=text.replace(key,'[REDACTED]')
+    text=re.sub(r'hc_[A-Za-z0-9]+|(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]+','[REDACTED]',text)
+    text=re.sub(r'https?://\S+','[URL]',text)
+    text=re.sub(r'Bearer\s+\S+','Bearer [REDACTED]',text,flags=re.IGNORECASE)
+    return text[:1200]
+
+
 def freeze_profile(profile_dir, run_dir, config, catalog, instructions):
     """Снимок содержит именно те тексты, которые будут переданы модели."""
     snapshot = run_dir/'profile'
     snapshot.mkdir()
-    write_json(snapshot/'config.json', config)
+    frozen_config=dict(config)
+    if 'tools_file' in config:
+        (snapshot/'tools.py').write_bytes((Path(profile_dir)/config['tools_file']).read_bytes())
+        frozen_config['tools_file']='tools.py'
+    write_json(snapshot/'config.json', frozen_config)
     (snapshot/'prompt.md').write_text(instructions, encoding='utf-8')
     for name, skill in catalog.items():
         target = snapshot/'skills'/name/'SKILL.md'
@@ -111,6 +142,26 @@ def read_frozen_profile(profile_dir, run_dir):
     return config, catalog, instructions
 
 
+def load_profile_tools(snapshot, config):
+    if 'tools_file' not in config:
+        return None
+    path=(snapshot/config['tools_file']).resolve()
+    name='fkn_profile_tools_'+hashlib.sha256(str(path).encode()).hexdigest()[:16]
+    spec=importlib.util.spec_from_file_location(name,path)
+    module=importlib.util.module_from_spec(spec)
+    previous=sys.dont_write_bytecode
+    try:
+        sys.dont_write_bytecode=True
+        spec.loader.exec_module(module)
+    finally:
+        sys.dont_write_bytecode=previous
+    from local_agent import LocalTools
+    cls=getattr(module,'Tools',None)
+    if not isinstance(cls,type) or not issubclass(cls,LocalTools):
+        raise BaselineError('Модуль tools_file должен экспортировать класс Tools(LocalTools)')
+    return cls
+
+
 def start_profile(profile_dir, config, catalog, instructions, client_factory,
                   resume=None, max_model_calls=None, progress=None, model_record=None):
     profile_dir = Path(profile_dir).resolve()
@@ -131,6 +182,8 @@ def start_profile(profile_dir, config, catalog, instructions, client_factory,
         run_dir = runs/uuid.uuid4().hex
         run_dir.mkdir(parents=True)
         freeze_profile(profile_dir, run_dir, config, catalog, instructions)
+        config,catalog,instructions=read_frozen_profile(profile_dir,run_dir)
+    tools_factory=load_profile_tools(run_dir/'profile',config)
     state = run_task(
         config['materials_dir'], run_dir, client_factory,
         max_calls=config['max_model_calls'] if max_model_calls is None else max_model_calls,
@@ -139,6 +192,7 @@ def start_profile(profile_dir, config, catalog, instructions, client_factory,
         resume=bool(resume), progress=progress, model_record=model_record,
         skills_dir=run_dir/'profile/skills', shared_skills=[], instructions=instructions,
         wrong_ids=config.get('programs'),
+        tools_factory=tools_factory,
     )
     return run_dir, state
 
@@ -185,11 +239,30 @@ def main(profile_dir=None, argv=None):
             if urlsplit(settings.endpoint).path.rstrip('/') != '/v1/chat/completions':
                 raise BaselineError('Разрешён только API модели /v1/chat/completions')
             api_record = dict(settings.public_record(), temperature=config['temperature'])
+            next_request_at=0.0
 
             class ProfileClient:
                 def complete(self, messages, max_tokens):
-                    return OpenAIChatClient(settings).complete(
-                        messages, max_tokens=max_tokens, temperature=config['temperature'])
+                    nonlocal next_request_at
+                    delay=next_request_at-time.monotonic()
+                    if delay > 0:
+                        time.sleep(delay)
+                    next_request_at=time.monotonic()+config.get('api_min_interval',0)
+                    try:
+                        return OpenAIChatClient(settings).complete(
+                            messages, max_tokens=max_tokens, temperature=config['temperature'])
+                    except Exception as error:
+                        detail=safe_api_detail(error,settings.api_key)
+                        classification=re.search(r'"code"\s*:\s*"(insufficient_quota|rate_limit_exceeded)"',detail)
+                        if classification:
+                            error.api_error_code=classification[1]
+                        record={'timestamp':time.time(),'detail':detail,
+                                'input_chars':sum(len(m['content']) for m in messages),
+                                'max_tokens':max_tokens}
+                        path=profile_dir/'.runs/api-errors.jsonl'
+                        with path.open('a',encoding='utf-8') as stream:
+                            stream.write(json.dumps(record,ensure_ascii=False)+'\n')
+                        raise
 
             def client_factory(target):
                 return ProfileClient()
@@ -202,6 +275,24 @@ def main(profile_dir=None, argv=None):
             resume=args.resume, max_model_calls=args.max_model_calls,
             progress=progress, model_record=api_record,
         )
+        retries=[]
+        while state['status']=='execution_error' and len(retries)<config.get('rate_limit_retries',0):
+            failed=[entry for entry in state['programs'].values()
+                    if entry['status']=='execution_error' and entry.get('http_status')==429
+                    and entry.get('api_error_code')!='insufficient_quota']
+            if not failed or state['model_calls']>=state['limits']['max_model_calls']:
+                break
+            delay=max(entry.get('retry_after_seconds',60) for entry in failed)
+            retries.append({'after_model_calls':state['model_calls'],'retry_after_seconds':delay})
+            write_json(run_dir/'rate-limit-retries.json',retries)
+            progress({'status':'waiting_rate_limit','retry_after_seconds':delay,'run_dir':str(run_dir)})
+            remaining=delay
+            while remaining > 0:
+                time.sleep(min(30,remaining));remaining-=min(30,remaining)
+            run_dir,state=start_profile(
+                profile_dir,config,catalog,instructions,client_factory,
+                resume=run_dir.name,max_model_calls=state['limits']['max_model_calls'],
+                progress=progress,model_record=api_record)
         print(json.dumps({'run_dir': str(run_dir), 'status': state['status'],
                           'model_calls': state['model_calls'], 'programs': state['programs']},
                          ensure_ascii=False, indent=2))

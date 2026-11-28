@@ -117,6 +117,9 @@ class LocalTools:
         return {name:read_text(path) for name,path in [('statement',self.target.statement),
                  ('reference',self.target.reference),('checked',self.target.wrong)]}
 
+    def tool_specs(self):
+        return TOOLS
+
     def input_bytes(self,args):
         value=args.get('input')
         if not isinstance(value,str) or not value.strip():
@@ -145,13 +148,17 @@ class LocalTools:
         different=not valid_output(self.validation_problem,data,other.stdout,ref.stdout)
         return dict(result,status='different' if different else 'same',confirmed=different)
 
-    def call(self,name,args):
-        if name not in TOOLS:
+    def validate_tool_call(self,name,args):
+        specs=self.tool_specs()
+        if name not in specs:
             raise ValueError('неизвестный инструмент')
-        if not isinstance(args,dict) or set(args) != set(TOOLS[name]['args']):
+        if not isinstance(args,dict) or set(args) != set(specs[name]['args']):
             raise ValueError('аргументы не соответствуют описанию инструмента')
         if self.target.source_hashes() != self.source_hashes:
             raise BaselineError('Материалы задачи изменились во время работы')
+
+    def call(self,name,args):
+        self.validate_tool_call(name,args)
         if name == 'read_task':
             return self.material()
         if name == 'select_skills':
@@ -227,7 +234,22 @@ def decode_tool_call(content):
     fenced=re.fullmatch(r'```(?:json)?\s*\n(.*?)\n```',payload,re.DOTALL)
     if fenced:
         payload=fenced[1]
-    request=json.loads(payload)
+    try:
+        request=json.loads(payload)
+    except json.JSONDecodeError as error:
+        # Восстанавливаем только выбор скиллов, никогда stdin или код.
+        # Полный исходный ответ остаётся в session.json.
+        prefix=re.match(r'^\{\s*"tool"\s*:\s*"select_skills"\s*,\s*"args"\s*:\s*\{\s*"names"\s*:\s*',payload)
+        if prefix is None or not error.msg.startswith('Unterminated string'):
+            raise
+        names,end=json.JSONDecoder().raw_decode(payload,prefix.end())
+        reason=re.match(r'\s*,\s*"reason"\s*:\s*"',payload[end:])
+        if (reason is None or error.pos != end+reason.end()-1
+                or not isinstance(names,list) or any(not isinstance(n,str) for n in names)):
+            raise
+        return {'tool':'select_skills','args':{'names':names,
+                'reason':'Список скиллов выбран моделью; незавершённое обоснование сохранено в исходном ответе.'},
+                '_recovery':{'kind':'unfinished_selection_reason','input_or_code_recovered':False}}
     if not isinstance(request,dict) or set(request)!={'tool','args'} or not isinstance(request['tool'],str):
         raise ValueError('ожидался объект tool/args')
     return request
@@ -237,11 +259,14 @@ def dispatch_response(content,tools,auto_save):
     try:
         request=decode_tool_call(content)
         result=tools.call(request['tool'],request['args'])
+        if '_recovery' in request:
+            result['response_recovery']=request['_recovery']
         if auto_save and request['tool']=='validate_input' and result.get('status')=='valid':
             result={'validation_result':result, **tools.call('run_pair',request['args'])}
         if auto_save and request['tool'] in ('run_pair','validate_input') and result.get('confirmed'):
             result={'search_result':result, **tools.call('save_candidate',request['args'])}
-        if auto_save and request['tool']=='run_batch' and result.get('confirmed'):
+        if (auto_save and request['tool'] not in ('run_pair','validate_input','save_candidate')
+                and result.get('confirmed') and isinstance(result.get('input'),str)):
             result={'search_result':result, **tools.call('save_candidate',{'input':result['input']})}
         return result
     except UnsupportedValidation as error:
@@ -266,7 +291,7 @@ def run_session(client,tools,max_turns=12,max_tokens=3072,instructions=None,auto
             'превышение официального лимита. После расхождения вызови save_candidate.\n'
             +tools.catalog['core']['body']+'\nКаталог скиллов:\n'
             +json.dumps(catalog,ensure_ascii=False)+'\nИнструменты:\n'
-            +json.dumps(TOOLS,ensure_ascii=False))
+            +json.dumps(tools.tool_specs(),ensure_ascii=False))
     messages=[{'role':'system','content':system},
               {'role':'user','content':json.dumps(tools.material(),ensure_ascii=False)}]
     if instructions:

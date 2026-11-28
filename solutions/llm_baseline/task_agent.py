@@ -82,6 +82,12 @@ def safe_error(error):
         code=getattr(current,'code',None)
         if isinstance(code,int):
             result['http_status']=code
+        service_code=getattr(current,'api_error_code',None)
+        if service_code in ('insufficient_quota','rate_limit_exceeded'):
+            result['api_error_code']=service_code
+        headers=getattr(current,'headers',None)
+        if headers and headers.get('Retry-After','').isdigit():
+            result['retry_after_seconds']=int(headers['Retry-After'])
         result['cause_type']=type(current).__name__
         current=current.__cause__
     return result
@@ -148,7 +154,7 @@ def export_candidate(run_dir, pair_dir, target, source_hashes):
 def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=12,
              max_tokens=3072, timeout=2.0, resume=False, progress=None, model_record=None,
              skills_dir=None, shared_skills=None, instructions=None, max_input_bytes=MAX_TEXT,
-             wrong_ids=None):
+             wrong_ids=None, tools_factory=None):
     if not 1 <= max_calls <= 300 or not 1 <= turns_per_program <= 30:
         raise BaselineError('Бюджет: 1..300 вызовов, 1..30 ходов на программу')
     if not 128 <= max_tokens <= 8192 or not 0 < timeout <= 10:
@@ -236,13 +242,16 @@ def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=
                     checkpoint()
                     continue
             entry.update(status='running', allocated_turns=turns)
+            for key in ('error_type','cause_type','http_status','retry_after_seconds','api_error_code'):
+                entry.pop(key,None)
             checkpoint()
             if progress:
                 progress({'pair': target.pair, 'status': 'running', 'allocated_turns': turns})
             pair_dir = run_dir/'programs'/target.pair
             try:
                 client = BudgetClient(client_factory(target), state, checkpoint, max_calls)
-                tools = LocalTools(target, pair_dir, timeout=timeout, validation_problem=adapter,
+                tools_class = LocalTools if tools_factory is None else tools_factory
+                tools = tools_class(target, pair_dir, timeout=timeout, validation_problem=adapter,
                                    max_input_bytes=max_input_bytes,skills_dir=skills_dir,
                                    shared_skills=shared_skills)
                 result = run_session(client, tools, max_turns=turns, max_tokens=max_tokens,

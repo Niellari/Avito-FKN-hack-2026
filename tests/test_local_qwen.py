@@ -130,6 +130,25 @@ class LocalQwenTest(unittest.TestCase):
         log=json.loads((self.root/'runs/session.json').read_text())
         self.assertTrue(all(t['result']['status']=='tool_error' for t in log['turns']))
 
+    def test_unfinished_selection_reason_keeps_model_skill_choice_and_raw_response(self):
+        response='{"tool":"select_skills","args":{"names":["arithmetic"],"reason":"Незавершённый текст'
+        path=self.root/'unfinished.json';path.write_text(json.dumps([response]))
+        run_session(ReplayClient(path),self.tools,max_turns=1)
+        log=json.loads((self.root/'runs/session.json').read_text())
+        self.assertEqual(log['turns'][0]['response'],response)
+        result=log['turns'][0]['result']
+        self.assertIn('arithmetic',result['skills'])
+        self.assertEqual(result['response_recovery']['kind'],'unfinished_selection_reason')
+        self.assertFalse(result['response_recovery']['input_or_code_recovered'])
+
+    def test_unfinished_test_input_is_never_repaired_or_executed(self):
+        path=self.root/'unfinished-test.json'
+        path.write_text(json.dumps(['{"tool":"run_pair","args":{"input":"6\\n4']))
+        with patch.object(self.tools.runner,'run',side_effect=AssertionError('Не запускать')):
+            run_session(ReplayClient(path),self.tools,max_turns=1)
+        log=json.loads((self.root/'runs/session.json').read_text())
+        self.assertEqual(log['turns'][0]['result']['status'],'tool_error')
+
     def test_catalog_and_selection_return_only_requested_instructions(self):
         catalog=skill_catalog()
         self.assertEqual(set(self.select()['skills']),{'arithmetic'})
