@@ -49,6 +49,9 @@ class ExperimentProfilesTest(unittest.TestCase):
         skill.write_text('---\nname: task-strategy\ndescription: Локальная инструкция профиля.\n---\n'+body)
         config = json.loads((ROOT/'experiment/task_2/config.json').read_text())
         config.pop('programs', None)
+        # Этот fixture проверяет общий LocalTools; профильные модули имеют
+        # собственные интеграционные проверки и сюда не копируются.
+        config.pop('tools_file', None)
         config.update(materials_dir=str(self.materials), max_model_calls=6,
                       shared_skills=['arithmetic'], turns_per_program=4)
         (directory/'config.json').write_text(json.dumps(config))
