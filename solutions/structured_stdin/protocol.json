@@ -1,0 +1,16 @@
+{
+  "issue": 26,
+  "question": "Does deterministic rendering of structured cases improve valid confirmed answer divergences over directly generated full stdin strings on unseen tasks?",
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "frozen_rows": {"balanced": 98, "combinatorics": 112, "dragon": 113},
+  "selection": "Public metadata and statements fixed before inspecting programs; no task or near duplicate shared with prior external evaluations",
+  "pair_selection": "Shortest safe Python 3 reference and incorrect program that both pass a public example under an independent semantic checker",
+  "arms": ["full", "structured"],
+  "order": ["balanced:full", "balanced:structured", "combinatorics:structured", "combinatorics:full", "dragon:full", "dragon:structured"],
+  "structured_contract": "One JSON input object per candidate; a deterministic task adapter serializes required test counts, lengths and lines; the model does not write wrapper lines",
+  "model": {"temperature": 0, "max_completion_tokens": 1400, "max_candidates": 12, "calls_per_arm_per_task": 1},
+  "positive": "Valid nonpublic input; reference agrees with independent oracle/checker; checked answer is semantically wrong identically on two ordinary runs",
+  "private_or_generated_tests_used": false
+}

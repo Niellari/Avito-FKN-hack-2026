@@ -1,0 +1,1 @@
+for s in[*open(0)][1:]:*a,m=map(int,s.split());print('YNEOS'[sum(a)<m+3::2])

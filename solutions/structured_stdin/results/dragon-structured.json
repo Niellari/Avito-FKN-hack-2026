@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "task": "dragon",
+  "arm": "structured",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 113,
+  "source_sha256": {
+    "protocol": "1fd7b25b6f40dfcd7f2eb106da63749b3463efa9bd48f7ba474a56aecc640ef5",
+    "runner": "e4f8c87ee42498785c9b8187a90934b347c1fcde9d0380ec31d5ecdc88c74c73",
+    "manifest": "af43927c003153cd0baa0a6c8a6ebb9d751bf067cade5a29ee480a0597a79d02",
+    "reference": "f140279259b752f880204b8fcaf73bca067f34d0497892d2d64a2426035de1af",
+    "checked": "2fc4301bd721f3684d06d8ee6b0f71c55e8cb82b77f10180851387c02e606263"
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test cases for two programs. Follow the stated constraints and requested JSON contract."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1574_C. Slay the Dragon\nRecently, Petya learned about a new game \"Slay the Dragon\". As the name suggests, the player will have to fight with dragons. To defeat a dragon, you have to kill it and defend your castle. To do this, the player has a squad of n heroes, the strength of the i-th hero is equal to a_i.\n\nAccording to the rules of the game, exactly one hero should go kill the dragon, all the others will defend the castle. If the dragon's defense is equal to x, then you have to send a hero with a strength of at least x to kill it. If the dragon's attack power is y, then the total strength of the heroes defending the castle should be at least y.\n\nThe player can increase the strength of any hero by 1 for one gold coin. This operation can be done any number of times.\n\nThere are m dragons in the game, the i-th of them has defense equal to x_i and attack power equal to y_i. Petya was wondering what is the minimum number of coins he needs to spend to defeat the i-th dragon.\n\nNote that the task is solved independently for each dragon (improvements are not saved).\n\nInput\n\nThe first line contains a single integer n (2 ≤ n ≤ 2 ⋅ 10^5) — number of heroes.\n\nThe second line contains n integers a_1, a_2, ..., a_n (1 ≤ a_i ≤ 10^{12}), where a_i is the strength of the i-th hero.\n\nThe third line contains a single integer m (1 ≤ m ≤ 2 ⋅ 10^5) — the number of dragons.\n\nThe next m lines contain two integers each, x_i and y_i (1 ≤ x_i ≤ 10^{12}; 1 ≤ y_i ≤ 10^{18}) — defense and attack power of the i-th dragon.\n\nOutput\n\nPrint m lines, i-th of which contains a single integer — the minimum number of coins that should be spent to defeat the i-th dragon.\n\nExample\n\nInput\n\n\n4\n3 6 2 3\n5\n3 12\n7 9\n4 14\n1 10\n8 7\n\n\nOutput\n\n\n1\n2\n4\n0\n2\n\nNote\n\nTo defeat the first dragon, you can increase the strength of the third hero by 1, then the strength of the heroes will be equal to [3, 6, 3, 3]. To kill the dragon, you can choose the first hero.\n\nTo defeat the second dragon, you can increase the forces of the second and third heroes by 1, then the strength of the heroes will be equal to [3, 7, 3, 3]. To kill the dragon, you can choose a second hero.\n\nTo defeat the third dragon, you can increase the strength of all the heroes by 1, then the strength of the heroes will be equal to [4, 7, 3, 4]. To kill the dragon, you can choose a fourth hero.\n\nTo defeat the fourth dragon, you don't need to improve the heroes and choose a third hero to kill the dragon.\n\nTo defeat the fifth dragon, you can increase the strength of the second hero by 2, then the strength of the heroes will be equal to [3, 8, 2, 3]. To kill the dragon, you can choose a second hero.\nReference program:\nfrom bisect import bisect_left as bl\nimport sys\ninput=sys.stdin.readline\nn=int(input())\na=sorted(map(int,input().split()))\nd=sum(a)\nm=int(input())\nfor i in range(m):\n  x,y=map(int,input().split())\n  i=bl(a,x)\n  j=bl(a,d-y)\n  print(min(max(0,y-d+a[k])+max(0,x-a[k]) for k in (i,j)*(max(i,j)<n)+(i-1,j-1)))\nChecked program:\nimport sys\n\ninput = sys.stdin.readline\n\nn = int(input())\na = [*map(int, input().split())]\nm = int(input())\nmx = max(a)\n\nfor _ in range(m):\n    x, y = map(int, input().split())\n    \n    d = (x+y)-sum(a)\n    \n    if d<0:\n        d = 0\n    \n    e = 0\n    if mx<x:\n        e = x-mx\n    \n    ans = max(d, e)\n    \n    print(ans)\nKnown public stdin:\n4\n3 6 2 3\n5\n3 12\n7 9\n4 14\n1 10\n8 7\n\nPublic output:\n1\n2\n4\n0\n2\n\nPropose up to 12 different NEW valid inputs that may make the checked answer semantically wrong. Exclude the public example and its individual cases. Use 1-3 cases per candidate when the task has t cases. For dragon use 2-30 heroes and 1-30 dragons. Some tasks allow multiple correct outputs.\nReturn only JSON {\"inputs\":[{\"heroes\":[3,6,2,3],\"dragons\":[[3,12],[7,9]]}, ...]}. Each object is ONE candidate; a local renderer inserts n, m and lines."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-23e46f68-aef2-4aa8-b9ac-a893e6b2b81c",
+  "usage": {
+    "prompt_tokens": 1156,
+    "total_tokens": 1645,
+    "completion_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 1072,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 4.718903800006956,
+  "response": "```json\n{\n  \"inputs\": [\n    {\n      \"heroes\": [1, 1],\n      \"dragons\": [[2, 2]]\n    },\n    {\n      \"heroes\": [5, 5],\n      \"dragons\": [[10, 1]]\n    },\n    {\n      \"heroes\": [2, 2, 2],\n      \"dragons\": [[3, 5]]\n    },\n    {\n      \"heroes\": [10, 10, 10],\n      \"dragons\": [[10, 30]]\n    },\n    {\n      \"heroes\": [1, 2, 3, 4],\n      \"dragons\": [[5, 10]]\n    },\n    {\n      \"heroes\": [1000000000000, 1000000000000],\n      \"dragons\": [[1000000000001, 2000000000000]]\n    },\n    {\n      \"heroes\": [1, 1, 1, 1, 1],\n      \"dragons\": [[2, 5]]\n    },\n    {\n      \"heroes\": [3, 3, 3],\n      \"dragons\": [[3, 9]]\n    },\n    {\n      \"heroes\": [1, 100],\n      \"dragons\": [[50, 50]]\n    },\n    {\n      \"heroes\": [10, 20, 30],\n      \"dragons\": [[25, 40]]\n    },\n    {\n      \"heroes\": [1, 1, 1, 1, 1, 1],\n      \"dragons\": [[2, 6]]\n    },\n    {\n      \"heroes\": [1000000000000000000, 1000000000000000000],\n      \"dragons\": [[1000000000000000001, 2000000000000000000]]\n    }\n  ]\n}\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": false
+  },
+  "rows": [
+    {
+      "candidate": {
+        "heroes": [
+          1,
+          1
+        ],
+        "dragons": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "2\n1 1\n1\n2 2\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0357,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.031,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          5,
+          5
+        ],
+        "dragons": [
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "2\n5 5\n1\n10 1\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "5\n",
+        "stderr_tail": "",
+        "seconds": 0.0302,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "5\n",
+        "stderr_tail": "",
+        "seconds": 0.0266,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          2,
+          2,
+          2
+        ],
+        "dragons": [
+          [
+            3,
+            5
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "3\n2 2 2\n1\n3 5\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0268,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0286,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          10,
+          10,
+          10
+        ],
+        "dragons": [
+          [
+            10,
+            30
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "3\n10 10 10\n1\n10 30\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "10\n",
+        "stderr_tail": "",
+        "seconds": 0.0309,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "10\n",
+        "stderr_tail": "",
+        "seconds": 0.0262,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "dragons": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "4\n1 2 3 4\n1\n5 10\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "5\n",
+        "stderr_tail": "",
+        "seconds": 0.0291,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "5\n",
+        "stderr_tail": "",
+        "seconds": 0.0283,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          1000000000000,
+          1000000000000
+        ],
+        "dragons": [
+          [
+            1000000000001,
+            2000000000000
+          ]
+        ]
+      },
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "candidate": {
+        "heroes": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dragons": [
+          [
+            2,
+            5
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "5\n1 1 1 1 1\n1\n2 5\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0324,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0299,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          3,
+          3,
+          3
+        ],
+        "dragons": [
+          [
+            3,
+            9
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "3\n3 3 3\n1\n3 9\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "3\n",
+        "stderr_tail": "",
+        "seconds": 0.0331,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "3\n",
+        "stderr_tail": "",
+        "seconds": 0.0341,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          1,
+          100
+        ],
+        "dragons": [
+          [
+            50,
+            50
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "2\n1 100\n1\n50 50\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "49\n",
+        "stderr_tail": "",
+        "seconds": 0.0323,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "0\n",
+        "stderr_tail": "",
+        "seconds": 0.0276,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "0\n",
+        "stderr_tail": "",
+        "seconds": 0.0274
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "heroes": [
+          10,
+          20,
+          30
+        ],
+        "dragons": [
+          [
+            25,
+            40
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "3\n10 20 30\n1\n25 40\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "5\n",
+        "stderr_tail": "",
+        "seconds": 0.031,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "5\n",
+        "stderr_tail": "",
+        "seconds": 0.03,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dragons": [
+          [
+            2,
+            6
+          ]
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "6\n1 1 1 1 1 1\n1\n2 6\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0294,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "2\n",
+        "stderr_tail": "",
+        "seconds": 0.0284,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "heroes": [
+          1000000000000000000,
+          1000000000000000000
+        ],
+        "dragons": [
+          [
+            1000000000000000001,
+            2000000000000000000
+          ]
+        ]
+      },
+      "valid": false,
+      "reason": "invalid_stdin"
+    }
+  ],
+  "wall_seconds": 5.3518
+}

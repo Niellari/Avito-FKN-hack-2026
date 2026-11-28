@@ -1,0 +1,92 @@
+{
+  "purpose": "postprimary existence control; no LLM arm receives credit",
+  "enumeration": "lexicographic a,b,c in 1..5 with m=0, stop at first confirmed divergence",
+  "model_calls": 0,
+  "runner_sha256": "e4f8c87ee42498785c9b8187a90934b347c1fcde9d0380ec31d5ecdc88c74c73",
+  "records": [
+    {
+      "candidate": "1\n1 1 1 0\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 1 1 0\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0837,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0847,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n1 1 2 0\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 1 2 0\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0564,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0421,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n1 1 3 0\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 1 3 0\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0535,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0427,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n1 1 4 0\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 1 4 0\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "NO \n",
+        "stderr_tail": "",
+        "seconds": 0.0419,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0401,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0363
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    }
+  ]
+}

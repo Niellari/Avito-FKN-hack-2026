@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "task": "dragon",
+  "arm": "full",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 113,
+  "source_sha256": {
+    "protocol": "1fd7b25b6f40dfcd7f2eb106da63749b3463efa9bd48f7ba474a56aecc640ef5",
+    "runner": "e4f8c87ee42498785c9b8187a90934b347c1fcde9d0380ec31d5ecdc88c74c73",
+    "manifest": "af43927c003153cd0baa0a6c8a6ebb9d751bf067cade5a29ee480a0597a79d02",
+    "reference": "f140279259b752f880204b8fcaf73bca067f34d0497892d2d64a2426035de1af",
+    "checked": "2fc4301bd721f3684d06d8ee6b0f71c55e8cb82b77f10180851387c02e606263"
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test cases for two programs. Follow the stated constraints and requested JSON contract."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1574_C. Slay the Dragon\nRecently, Petya learned about a new game \"Slay the Dragon\". As the name suggests, the player will have to fight with dragons. To defeat a dragon, you have to kill it and defend your castle. To do this, the player has a squad of n heroes, the strength of the i-th hero is equal to a_i.\n\nAccording to the rules of the game, exactly one hero should go kill the dragon, all the others will defend the castle. If the dragon's defense is equal to x, then you have to send a hero with a strength of at least x to kill it. If the dragon's attack power is y, then the total strength of the heroes defending the castle should be at least y.\n\nThe player can increase the strength of any hero by 1 for one gold coin. This operation can be done any number of times.\n\nThere are m dragons in the game, the i-th of them has defense equal to x_i and attack power equal to y_i. Petya was wondering what is the minimum number of coins he needs to spend to defeat the i-th dragon.\n\nNote that the task is solved independently for each dragon (improvements are not saved).\n\nInput\n\nThe first line contains a single integer n (2 ≤ n ≤ 2 ⋅ 10^5) — number of heroes.\n\nThe second line contains n integers a_1, a_2, ..., a_n (1 ≤ a_i ≤ 10^{12}), where a_i is the strength of the i-th hero.\n\nThe third line contains a single integer m (1 ≤ m ≤ 2 ⋅ 10^5) — the number of dragons.\n\nThe next m lines contain two integers each, x_i and y_i (1 ≤ x_i ≤ 10^{12}; 1 ≤ y_i ≤ 10^{18}) — defense and attack power of the i-th dragon.\n\nOutput\n\nPrint m lines, i-th of which contains a single integer — the minimum number of coins that should be spent to defeat the i-th dragon.\n\nExample\n\nInput\n\n\n4\n3 6 2 3\n5\n3 12\n7 9\n4 14\n1 10\n8 7\n\n\nOutput\n\n\n1\n2\n4\n0\n2\n\nNote\n\nTo defeat the first dragon, you can increase the strength of the third hero by 1, then the strength of the heroes will be equal to [3, 6, 3, 3]. To kill the dragon, you can choose the first hero.\n\nTo defeat the second dragon, you can increase the forces of the second and third heroes by 1, then the strength of the heroes will be equal to [3, 7, 3, 3]. To kill the dragon, you can choose a second hero.\n\nTo defeat the third dragon, you can increase the strength of all the heroes by 1, then the strength of the heroes will be equal to [4, 7, 3, 4]. To kill the dragon, you can choose a fourth hero.\n\nTo defeat the fourth dragon, you don't need to improve the heroes and choose a third hero to kill the dragon.\n\nTo defeat the fifth dragon, you can increase the strength of the second hero by 2, then the strength of the heroes will be equal to [3, 8, 2, 3]. To kill the dragon, you can choose a second hero.\nReference program:\nfrom bisect import bisect_left as bl\nimport sys\ninput=sys.stdin.readline\nn=int(input())\na=sorted(map(int,input().split()))\nd=sum(a)\nm=int(input())\nfor i in range(m):\n  x,y=map(int,input().split())\n  i=bl(a,x)\n  j=bl(a,d-y)\n  print(min(max(0,y-d+a[k])+max(0,x-a[k]) for k in (i,j)*(max(i,j)<n)+(i-1,j-1)))\nChecked program:\nimport sys\n\ninput = sys.stdin.readline\n\nn = int(input())\na = [*map(int, input().split())]\nm = int(input())\nmx = max(a)\n\nfor _ in range(m):\n    x, y = map(int, input().split())\n    \n    d = (x+y)-sum(a)\n    \n    if d<0:\n        d = 0\n    \n    e = 0\n    if mx<x:\n        e = x-mx\n    \n    ans = max(d, e)\n    \n    print(ans)\nKnown public stdin:\n4\n3 6 2 3\n5\n3 12\n7 9\n4 14\n1 10\n8 7\n\nPublic output:\n1\n2\n4\n0\n2\n\nPropose up to 12 different NEW valid inputs that may make the checked answer semantically wrong. Exclude the public example and its individual cases. Use 1-3 cases per candidate when the task has t cases. For dragon use 2-30 heroes and 1-30 dragons. Some tasks allow multiple correct outputs.\nReturn only JSON {\"inputs\":[\"complete stdin including all count and length lines\", ...]}; each string must run directly."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-d1903858-179e-4a01-b938-6283052285ee",
+  "usage": {
+    "prompt_tokens": 1131,
+    "total_tokens": 1723,
+    "completion_tokens": 592,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 1072,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 5.475990599996294,
+  "response": "```json\n[\n  {\n    \"input\": \"3\\n5 5 5\\n2\\n6 14\\n5 16\"\n  },\n  {\n    \"input\": \"4\\n1 1 1 1\\n3\\n2 3\\n4 3\\n3 4\"\n  },\n  {\n    \"input\": \"5\\n10 20 30 40 50\\n4\\n50 150\\n51 149\\n49 151\\n100 100\"\n  },\n  {\n    \"input\": \"2\\n1 1\\n3\\n2 1\\n1 2\\n2 2\"\n  },\n  {\n    \"input\": \"6\\n100 200 300 400 500 600\\n5\\n600 2100\\n601 2099\\n599 2101\\n1000 1700\\n1 2100\"\n  },\n  {\n    \"input\": \"3\\n1000000000000 1000000000000 1000000000000\\n2\\n1000000000001 2999999999999\\n1000000000000 3000000000001\"\n  },\n  {\n    \"input\": \"4\\n1 2 3 4\\n5\\n5 9\\n5 10\\n4 10\\n3 11\\n2 12\"\n  },\n  {\n    \"input\": \"5\\n2 2 2 2 2\\n3\\n3 8\\n3 9\\n2 11\"\n  },\n  {\n    \"input\": \"3\\n1 2 3\\n4\\n4 5\\n4 6\\n3 6\\n2 7\"\n  },\n  {\n    \"input\": \"4\\n10 10 10 10\\n4\\n10 30\\n11 29\\n10 31\\n9 32\"\n  },\n  {\n    \"input\": \"5\\n1 3 5 7 9\\n4\\n9 24\\n10 23\\n8 26\\n7 27\"\n  },\n  {\n    \"input\": \"6\\n1 1 1 1 1 1\\n3\\n2 5\\n2 6\\n3 4\"\n  }\n]\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": true
+  },
+  "rows": [
+    {
+      "candidate": {
+        "input": "3\n5 5 5\n2\n6 14\n5 16"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "4\n1 1 1 1\n3\n2 3\n4 3\n3 4"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "5\n10 20 30 40 50\n4\n50 150\n51 149\n49 151\n100 100"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "2\n1 1\n3\n2 1\n1 2\n2 2"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "6\n100 200 300 400 500 600\n5\n600 2100\n601 2099\n599 2101\n1000 1700\n1 2100"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "3\n1000000000000 1000000000000 1000000000000\n2\n1000000000001 2999999999999\n1000000000000 3000000000001"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "4\n1 2 3 4\n5\n5 9\n5 10\n4 10\n3 11\n2 12"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "5\n2 2 2 2 2\n3\n3 8\n3 9\n2 11"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "3\n1 2 3\n4\n4 5\n4 6\n3 6\n2 7"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "4\n10 10 10 10\n4\n10 30\n11 29\n10 31\n9 32"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "5\n1 3 5 7 9\n4\n9 24\n10 23\n8 26\n7 27"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    },
+    {
+      "candidate": {
+        "input": "6\n1 1 1 1 1 1\n3\n2 5\n2 6\n3 4"
+      },
+      "valid": false,
+      "reason": "not_a_short_renderable_input"
+    }
+  ],
+  "wall_seconds": 5.4781
+}

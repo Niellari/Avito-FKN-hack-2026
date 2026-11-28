@@ -1,0 +1,7 @@
+{
+  "purpose": "Postprimary parse of saved dragon full-arm response; primary files and scores remain unchanged",
+  "source": "solutions/structured_stdin/results/dragon-full.json only",
+  "rule": "For each primary-invalid candidate that is exactly a JSON object with the single key input and a string value, use that string as the proposed full stdin; do not modify its characters or numbers",
+  "verification": "Apply the same independent validator, oracle, ordinary runner and repeat rule as the primary full arm",
+  "new_model_calls": 0
+}

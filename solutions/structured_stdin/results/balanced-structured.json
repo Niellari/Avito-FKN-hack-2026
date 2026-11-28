@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "task": "balanced",
+  "arm": "structured",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 98,
+  "source_sha256": {
+    "protocol": "1fd7b25b6f40dfcd7f2eb106da63749b3463efa9bd48f7ba474a56aecc640ef5",
+    "runner": "e4f8c87ee42498785c9b8187a90934b347c1fcde9d0380ec31d5ecdc88c74c73",
+    "manifest": "1aa78e37cc987b8577b2aef4ae4fee3d6eeb404a566bb42542af53c6d46d89af",
+    "reference": "89c8f33ea4e03529412c1017d4700345e5727a197a6cc3cb3e39d866b4c66771",
+    "checked": "00aa2a307d47a18eae0343da61bfa9ef600cb7751529d9938c36215a75e41e39"
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test cases for two programs. Follow the stated constraints and requested JSON contract."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1569_A. Balanced Substring\nYou are given a string s, consisting of n letters, each letter is either 'a' or 'b'. The letters in the string are numbered from 1 to n.\n\ns[l; r] is a continuous substring of letters from index l to r of the string inclusive. \n\nA string is called balanced if the number of letters 'a' in it is equal to the number of letters 'b'. For example, strings \"baba\" and \"aabbab\" are balanced and strings \"aaab\" and \"b\" are not.\n\nFind any non-empty balanced substring s[l; r] of string s. Print its l and r (1 ≤ l ≤ r ≤ n). If there is no such substring, then print -1 -1.\n\nInput\n\nThe first line contains a single integer t (1 ≤ t ≤ 1000) — the number of testcases.\n\nThen the descriptions of t testcases follow.\n\nThe first line of the testcase contains a single integer n (1 ≤ n ≤ 50) — the length of the string.\n\nThe second line of the testcase contains a string s, consisting of n letters, each letter is either 'a' or 'b'.\n\nOutput\n\nFor each testcase print two integers. If there exists a non-empty balanced substring s[l; r], then print l r (1 ≤ l ≤ r ≤ n). Otherwise, print -1 -1.\n\nExample\n\nInput\n\n\n4\n1\na\n6\nabbaba\n6\nabbaba\n9\nbabbabbaa\n\n\nOutput\n\n\n-1 -1\n1 6\n3 6\n2 5\n\nNote\n\nIn the first testcase there are no non-empty balanced subtrings.\n\nIn the second and third testcases there are multiple balanced substrings, including the entire string \"abbaba\" and substring \"baba\".\nReference program:\nfor _ in range(int(input())):\n  n=int(input())\n  s=input()\n  if len(set(s))==1:\n    print(-1,-1)\n  else:\n    m=max(s.index(\"a\"),s.index(\"b\"))\n    print(m,m+1)\nChecked program:\nfor i in range(int(input())):\n    d = int(input())\n    x = input()\n    if len(x)<2:\n        print(-1,-1)\n    else:\n        print(1,2)\nKnown public stdin:\n4\n1\na\n6\nabbaba\n6\nabbaba\n9\nbabbabbaa\n\nPublic output:\n-1 -1\n1 2\n1 2\n1 2\n\nPropose up to 12 different NEW valid inputs that may make the checked answer semantically wrong. Exclude the public example and its individual cases. Use 1-3 cases per candidate when the task has t cases. For dragon use 2-30 heroes and 1-30 dragons. Some tasks allow multiple correct outputs.\nReturn only JSON {\"inputs\":[{\"cases\":[\"abba\", \"aabb\"]}, ...]}. Each object is ONE candidate; provide just case strings. A local renderer inserts t and n lines."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-f102c381-5dc6-41ce-8ba3-6c6b8d59e36d",
+  "usage": {
+    "prompt_tokens": 683,
+    "total_tokens": 835,
+    "completion_tokens": 152,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 1.9866070999996737,
+  "response": "```json\n[\n  {\n    \"cases\": [\"ab\"]\n  },\n  {\n    \"cases\": [\"ba\"]\n  },\n  {\n    \"cases\": [\"aab\"]\n  },\n  {\n    \"cases\": [\"bba\"]\n  },\n  {\n    \"cases\": [\"aaab\"]\n  },\n  {\n    \"cases\": [\"bbba\"]\n  },\n  {\n    \"cases\": [\"abab\"]\n  },\n  {\n    \"cases\": [\"baba\"]\n  },\n  {\n    \"cases\": [\"aaabbb\"]\n  },\n  {\n    \"cases\": [\"ababab\"]\n  },\n  {\n    \"cases\": [\"aaabaa\"]\n  },\n  {\n    \"cases\": [\"bbabbab\"]\n  }\n]\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": true
+  },
+  "rows": [
+    {
+      "candidate": {
+        "cases": [
+          "ab"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n2\nab\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0326,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "cases": [
+          "ba"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n2\nba\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0267,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0272,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "cases": [
+          "aab"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n3\naab\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0285,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0273,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0263
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "cases": [
+          "bba"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n3\nbba\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0281,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0291,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0273
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "cases": [
+          "aaab"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n4\naaab\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "3 4\n",
+        "stderr_tail": "",
+        "seconds": 0.0277,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0278,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0283
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "cases": [
+          "bbba"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n4\nbbba\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "3 4\n",
+        "stderr_tail": "",
+        "seconds": 0.0299,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0308,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0326
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "cases": [
+          "abab"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n4\nabab\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0301,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0306,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "cases": [
+          "baba"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n4\nbaba\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0304,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0296,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "cases": [
+          "aaabbb"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n6\naaabbb\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "3 4\n",
+        "stderr_tail": "",
+        "seconds": 0.0271,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.027,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0282
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "cases": [
+          "ababab"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n6\nababab\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0315,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0282,
+        "correct": true
+      }
+    },
+    {
+      "candidate": {
+        "cases": [
+          "aaabaa"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n6\naaabaa\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "3 4\n",
+        "stderr_tail": "",
+        "seconds": 0.0295,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0265,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0275
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "candidate": {
+        "cases": [
+          "bbabbab"
+        ]
+      },
+      "valid": true,
+      "canonical_stdin": "1\n7\nbbabbab\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "2 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0279,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0282,
+        "correct": false
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0294
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    }
+  ],
+  "wall_seconds": 2.8883
+}

@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "task": "combinatorics",
+  "arm": "full",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 112,
+  "source_sha256": {
+    "protocol": "1fd7b25b6f40dfcd7f2eb106da63749b3463efa9bd48f7ba474a56aecc640ef5",
+    "runner": "e4f8c87ee42498785c9b8187a90934b347c1fcde9d0380ec31d5ecdc88c74c73",
+    "manifest": "5109484df16029cdea68124a8ff28643a858e317ab8283973c5552866200cead",
+    "reference": "0653fbc50e7b5b1b063553a026d504a2b8c3208608f65421a4017f848576c3b9",
+    "checked": "dc304e40ab5cb25cbb91bbcf1966f64d7e51a6dcdaea3226ab760004524e2a8e"
+  },
+  "prompt": [
+    {
+      "role": "system",
+      "content": "Generate valid test cases for two programs. Follow the stated constraints and requested JSON contract."
+    },
+    {
+      "role": "user",
+      "content": "Task: 1574_B. Combinatorics Homework\nYou are given four integer values a, b, c and m.\n\nCheck if there exists a string that contains: \n\n  * a letters 'A'; \n  * b letters 'B'; \n  * c letters 'C'; \n  * no other letters; \n  * exactly m pairs of adjacent equal letters (exactly m such positions i that the i-th letter is equal to the (i+1)-th one). \n\nInput\n\nThe first line contains a single integer t (1 ≤ t ≤ 10^4) — the number of testcases.\n\nEach of the next t lines contains the description of the testcase — four integers a, b, c and m (1 ≤ a, b, c ≤ 10^8; 0 ≤ m ≤ 10^8).\n\nOutput\n\nFor each testcase print \"YES\" if there exists a string that satisfies all the requirements. Print \"NO\" if there are no such strings.\n\nYou may print every letter in any case you want (so, for example, the strings yEs, yes, Yes and YES will all be recognized as positive answer).\n\nExample\n\nInput\n\n\n3\n2 2 1 0\n1 1 1 1\n1 2 3 2\n\n\nOutput\n\n\nYES\nNO\nYES\n\nNote\n\nIn the first testcase strings \"ABCAB\" or \"BCABA\" satisfy the requirements. There exist other possible strings.\n\nIn the second testcase there's no way to put adjacent equal letters if there's no letter that appears at least twice.\n\nIn the third testcase string \"CABBCC\" satisfies the requirements. There exist other possible strings.\nReference program:\nfor s in[*open(0)][1:]:*a,m=map(int,s.split());print('NYOE S'[2*max(a)-m-2<sum(a)>m+2::2])\nChecked program:\nfor s in[*open(0)][1:]:*a,m=map(int,s.split());print('YNEOS'[sum(a)<m+3::2])\nKnown public stdin:\n3\n2 2 1 0\n1 1 1 1\n1 2 3 2\n\nPublic output:\nYES\nNO\nYES\n\nPropose up to 12 different NEW valid inputs that may make the checked answer semantically wrong. Exclude the public example and its individual cases. Use 1-3 cases per candidate when the task has t cases. For dragon use 2-30 heroes and 1-30 dragons. Some tasks allow multiple correct outputs.\nReturn only JSON {\"inputs\":[\"complete stdin including all count and length lines\", ...]}; each string must run directly."
+    }
+  ],
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 30.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-58280286-6355-4ce7-9da4-00fa739f6489",
+  "usage": {
+    "prompt_tokens": 600,
+    "total_tokens": 900,
+    "completion_tokens": 300,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 3.207799600000726,
+  "response": "```json\n{\n  \"inputs\": [\n    \"1\\n1 1 1 0\\n\",\n    \"1\\n2 2 2 5\\n\",\n    \"1\\n3 3 3 7\\n\",\n    \"1\\n1 1 2 1\\n\",\n    \"1\\n2 1 1 1\\n\",\n    \"1\\n1 2 1 1\\n\",\n    \"1\\n100000000 100000000 100000000 299999997\\n\",\n    \"1\\n100000000 100000000 100000000 299999998\\n\",\n    \"1\\n100000000 100000000 100000000 299999999\\n\",\n    \"2\\n5 5 5 13\\n5 5 5 14\\n\",\n    \"2\\n1 1 3 2\\n1 3 1 2\\n\",\n    \"3\\n2 2 2 4\\n2 2 2 5\\n2 2 2 6\\n\"\n  ]\n}\n```",
+  "parse_error": null,
+  "normalization": {
+    "fence_removed": true,
+    "bare_array": false
+  },
+  "rows": [
+    {
+      "candidate": "1\n1 1 1 0\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 1 1 0\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.037,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0319,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n2 2 2 5\n",
+      "valid": true,
+      "canonical_stdin": "1\n2 2 2 5\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "NO \n",
+        "stderr_tail": "",
+        "seconds": 0.0257,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "NO\n",
+        "stderr_tail": "",
+        "seconds": 0.0279,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n3 3 3 7\n",
+      "valid": true,
+      "canonical_stdin": "1\n3 3 3 7\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "NO \n",
+        "stderr_tail": "",
+        "seconds": 0.0276,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "NO\n",
+        "stderr_tail": "",
+        "seconds": 0.0281,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n1 1 2 1\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 1 2 1\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0264,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0272,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n2 1 1 1\n",
+      "valid": true,
+      "canonical_stdin": "1\n2 1 1 1\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0274,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0279,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n1 2 1 1\n",
+      "valid": true,
+      "canonical_stdin": "1\n1 2 1 1\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.0289,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\n",
+        "stderr_tail": "",
+        "seconds": 0.027,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "1\n100000000 100000000 100000000 299999997\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "candidate": "1\n100000000 100000000 100000000 299999998\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "candidate": "1\n100000000 100000000 100000000 299999999\n",
+      "valid": false,
+      "reason": "invalid_stdin"
+    },
+    {
+      "candidate": "2\n5 5 5 13\n5 5 5 14\n",
+      "valid": true,
+      "canonical_stdin": "2\n5 5 5 13\n5 5 5 14\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "NO \nNO \n",
+        "stderr_tail": "",
+        "seconds": 0.0268,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "NO\nNO\n",
+        "stderr_tail": "",
+        "seconds": 0.0278,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "2\n1 1 3 2\n1 3 1 2\n",
+      "valid": true,
+      "canonical_stdin": "2\n1 1 3 2\n1 3 1 2\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "YES\nYES\n",
+        "stderr_tail": "",
+        "seconds": 0.0277,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "YES\nYES\n",
+        "stderr_tail": "",
+        "seconds": 0.0268,
+        "correct": true
+      }
+    },
+    {
+      "candidate": "3\n2 2 2 4\n2 2 2 5\n2 2 2 6\n",
+      "valid": true,
+      "canonical_stdin": "3\n2 2 2 4\n2 2 2 5\n2 2 2 6\n",
+      "reference": {
+        "status": "ok",
+        "stdout": "NO \nNO \nNO \n",
+        "stderr_tail": "",
+        "seconds": 0.0324,
+        "oracle_agrees": true
+      },
+      "checked": {
+        "status": "ok",
+        "stdout": "NO\nNO\nNO\n",
+        "stderr_tail": "",
+        "seconds": 0.0328,
+        "correct": true
+      }
+    }
+  ],
+  "wall_seconds": 3.7288
+}

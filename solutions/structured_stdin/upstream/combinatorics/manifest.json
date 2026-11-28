@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 112,
+  "name": "1574_B. Combinatorics Homework",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "description": "You are given four integer values a, b, c and m.\n\nCheck if there exists a string that contains: \n\n  * a letters 'A'; \n  * b letters 'B'; \n  * c letters 'C'; \n  * no other letters; \n  * exactly m pairs of adjacent equal letters (exactly m such positions i that the i-th letter is equal to the (i+1)-th one). \n\nInput\n\nThe first line contains a single integer t (1 ≤ t ≤ 10^4) — the number of testcases.\n\nEach of the next t lines contains the description of the testcase — four integers a, b, c and m (1 ≤ a, b, c ≤ 10^8; 0 ≤ m ≤ 10^8).\n\nOutput\n\nFor each testcase print \"YES\" if there exists a string that satisfies all the requirements. Print \"NO\" if there are no such strings.\n\nYou may print every letter in any case you want (so, for example, the strings yEs, yes, Yes and YES will all be recognized as positive answer).\n\nExample\n\nInput\n\n\n3\n2 2 1 0\n1 1 1 1\n1 2 3 2\n\n\nOutput\n\n\nYES\nNO\nYES\n\nNote\n\nIn the first testcase strings \"ABCAB\" or \"BCABA\" satisfy the requirements. There exist other possible strings.\n\nIn the second testcase there's no way to put adjacent equal letters if there's no letter that appears at least twice.\n\nIn the third testcase string \"CABBCC\" satisfies the requirements. There exist other possible strings.",
+  "public_input": "3\n2 2 1 0\n1 1 1 1\n1 2 3 2\n",
+  "public_output": "YES\nNO\nYES\n",
+  "selected": {
+    "reference": {
+      "upstream_index": 131,
+      "safe_candidates_tested": 1,
+      "sha256": "0653fbc50e7b5b1b063553a026d504a2b8c3208608f65421a4017f848576c3b9",
+      "public_semantic_pass": true
+    },
+    "checked": {
+      "upstream_index": 338,
+      "safe_candidates_tested": 1,
+      "sha256": "dc304e40ab5cb25cbb91bbcf1966f64d7e51a6dcdaea3226ab760004524e2a8e",
+      "public_semantic_pass": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}
