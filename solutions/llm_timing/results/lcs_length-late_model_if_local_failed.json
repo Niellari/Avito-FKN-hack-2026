@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "task": "lcs_length",
+  "stage": "late_model_if_local_failed",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_hashes": {
+    "python_programs": "ab35b03aa24601348e41e39b70514c9837d5d029009862c0b1d9c90e09b9f532",
+    "correct_python_programs": "c0c66a9a499e75814743654a7a5403dc9d826ebdd0a151859047f66ddfa0fc27"
+  },
+  "protocol_sha256": "cb168773abf8bd7fcef5ed490711bac8d9e9efd8627f5d5acdb14b1c0255017b",
+  "runner_sha256": "aac3282c81e2f2f68e66e3d7d88078e83c1ff2ac4a2f6a496db2422c36c273c8",
+  "skipped": "local_search_found_pair",
+  "rows": [],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "wall_seconds": 0.0125
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "benchmark": "jkoppel/QuixBugs Python",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "fkn_base_revision": "38367a40aa1f049ee3be5dd0898a479141d99c86",
+  "development_tasks": {
+    "bitcount": {"seed_args": [1], "input_shape": "nonnegative_integer"},
+    "max_sublist_sum": {"seed_args": [[1, 2, 3]], "input_shape": "integer_list"}
+  },
+  "held_out_tasks": {
+    "find_first_in_sorted": {"seed_args": [[1, 2, 3], 2], "input_shape": "sorted_integer_list_and_target"},
+    "is_valid_parenthesization": {"seed_args": ["()"], "input_shape": "parentheses_string"}
+  },
+  "selection": "Four distinct algorithm families with simple input contracts; find_in_sorted excluded as a near duplicate of find_first_in_sorted. No target program source or outcomes inspected before freezing the mutation policy.",
+  "mutation_policy": [
+    "For an integer leaf, try x-1, x+1, 2*x and 0 within the adapter domain.",
+    "For a sequence, try every adjacent swap, duplicate the first and last element, remove the first and last element, concatenate the sequence with itself, and reverse it.",
+    "For a string, use the sequence edits on characters and retain only characters from its original alphabet.",
+    "For a sorted-list task, sort the edited list before validation; do not otherwise repair invalid inputs.",
+    "Deduplicate by canonical JSON; use deterministic operation order and at most 32 mutated candidates per task."
+  ],
+  "comparison": "Replay checks the sole seed once per task. Mutation checks the same seed plus up to 32 distinct generated candidates. Report incremental yield and actual check counts. The arms do not have equal distinct-input budgets because replay has only one seed.",
+  "success": "A new valid input, different from the seed, for which the reference returns a valid answer and the checked program has a different semantic result on repeated execution.",
+  "limitations": "QuixBugs exposes functions rather than contest stdin; local findings are not official FKN acceptances. This small selected set is an initial prospective transfer check, not a representative benchmark estimate."
+}

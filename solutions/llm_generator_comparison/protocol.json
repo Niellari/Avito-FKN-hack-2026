@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "question": "Does one model-written bounded generator find more new valid divergent inputs than one call returning ready input values?",
+  "benchmark": "jkoppel/QuixBugs Python",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "tasks": ["gcd", "levenshtein", "kth", "sieve"],
+  "execution_order": ["gcd:ready_inputs", "gcd:restricted_python_generator", "levenshtein:restricted_python_generator", "levenshtein:ready_inputs", "kth:ready_inputs", "kth:restricted_python_generator", "sieve:restricted_python_generator", "sieve:ready_inputs"],
+  "selection": "Four distinct algorithm families with scalar, string-pair, list-and-rank, and scalar-to-list interfaces, disjoint from #23. Names selected before reading these four programs or asking the model.",
+  "arms": ["ready_inputs", "restricted_python_generator"],
+  "per_arm": {"model_calls": 1, "max_completion_tokens": 1024, "temperature": 0, "max_candidates": 12},
+  "confirmation": "Validate each candidate, compare the reference with an independent oracle, execute the checked program, and repeat any differing answer. Timeouts and exceptions are reported separately.",
+  "primary_unit": "Number of task pairs with at least one newly confirmed valid answer divergence, counted once per task.",
+  "secondary": ["valid_candidate_fraction", "checked_candidates", "repeated_nonanswer_signals", "model_usage_tokens", "model_latency_seconds", "wall_seconds"],
+  "limitations": "Selected public function benchmark and four tasks are a narrow transfer test. A generated program uses a restricted Python subset and is not arbitrary code. Equal model calls and completion cap do not guarantee equal actual output tokens or equal numbers of valid candidates."
+}

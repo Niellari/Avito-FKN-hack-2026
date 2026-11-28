@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "task": "gcd",
+  "arm": "restricted_python_generator",
+  "protocol_sha256": "22d726579922839bd02e788f5bc41c4170d417ae07a0dda8f9ffe1e1f651bf06",
+  "runner_sha256": "34f412239b2f6e52ad4591c5f48e1305aee67d9c7d9478f1ad710d333adc881f",
+  "safe_generator_sha256": "eb61005551d21f913dd6e9682a907e267433a4b08845d6f665d1a77f99b02ff4",
+  "source_hashes": {
+    "python_programs": "d68e155c2af40d787f617f03c596005edabee3d9e33626b9185d83650895636f",
+    "correct_python_programs": "68ed345fa14c13fa0d3b70ebfd3ab3e30ca937a52fd4a7f139630177ca005d9b"
+  },
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 35.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-cad5956e-d37e-4ff6-9dad-438c04ccd393",
+  "usage": {
+    "prompt_tokens": 419,
+    "total_tokens": 547,
+    "completion_tokens": 128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 6.7187229999981355,
+  "response": "```json\n{\n  \"code\": \"def generate():\\n    yield [1, 0]\\n    yield [0, 1]\\n    yield [2, 2]\\n    yield [3, 6]\\n    yield [6, 3]\\n    yield [4, 2]\\n    yield [2, 4]\\n    yield [5, 10]\\n    yield [10, 5]\\n    yield [7, 14]\\n    yield [14, 7]\\n    yield [9, 3]\"\n}\n```",
+  "parse_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "wall_seconds": 6.7216,
+  "rows": []
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "task": "is_valid_parenthesization",
+  "split": "held_out",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_sha256": {
+    "reference": "77d7131ce9cadd9876621835bbf18f8299ee52882a1860593409260e41cbb559",
+    "checked": "2340cddfce49b055a5a7a70c3341351bf130702512278bafaed5d5b345d0ba60"
+  },
+  "protocol_sha256": "c3c5dbfdfb65417b09732061a15c2155e22564f245a3efb56ce0db53648e9d52",
+  "runner_sha256": "43e442e49db24ed7f8fe06a7ca29b6d6a115f8ea7129d927ff72ccaa78d530ed",
+  "python": "3.10.11",
+  "timeout_seconds": 0.35,
+  "llm_calls": 0,
+  "llm_tokens": 0,
+  "wall_seconds": 1.799,
+  "rows": [
+    {
+      "operation": "seed",
+      "args": [
+        "()"
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1406,
+        "value": true
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1203,
+        "value": true
+      }
+    },
+    {
+      "operation": "arg_0_swap_0",
+      "args": [
+        ")("
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1318,
+        "value": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1259,
+        "value": false
+      }
+    },
+    {
+      "operation": "arg_0_duplicate_first",
+      "args": [
+        "(()"
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0986,
+        "value": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1087,
+        "value": true
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.1143,
+        "value": true
+      },
+      "confirmed_divergence": true
+    },
+    {
+      "operation": "arg_0_duplicate_last",
+      "args": [
+        "())"
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1049,
+        "value": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1022,
+        "value": false
+      }
+    },
+    {
+      "operation": "arg_0_remove_first",
+      "args": [
+        ")"
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1039,
+        "value": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.106,
+        "value": false
+      }
+    },
+    {
+      "operation": "arg_0_remove_last",
+      "args": [
+        "("
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.106,
+        "value": false
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1042,
+        "value": true
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.1074,
+        "value": true
+      },
+      "confirmed_divergence": true
+    },
+    {
+      "operation": "arg_0_concatenate",
+      "args": [
+        "()()"
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1185,
+        "value": true
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1033,
+        "value": true
+      }
+    }
+  ]
+}

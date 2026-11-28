@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "task": "next_palindrome",
+  "stage": "late_model_if_local_failed",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_hashes": {
+    "python_programs": "e383f403abe2f85fff232871f691b560d5aadd6cccbfbbf205d25099abe734ce",
+    "correct_python_programs": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6"
+  },
+  "protocol_sha256": "cb168773abf8bd7fcef5ed490711bac8d9e9efd8627f5d5acdb14b1c0255017b",
+  "runner_sha256": "aac3282c81e2f2f68e66e3d7d88078e83c1ff2ac4a2f6a496db2422c36c273c8",
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 35.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-13716d2d-bedb-46fa-a35e-0dc680e92e46",
+  "usage": {
+    "prompt_tokens": 716,
+    "total_tokens": 868,
+    "completion_tokens": 152,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 9.993891899997834,
+  "response": "```json\n{\n  \"inputs\": [\n    [[9]],\n    [[9, 9]],\n    [[9, 9, 9]],\n    [[1, 9, 1]],\n    [[2, 9, 2]],\n    [[8, 9, 8]],\n    [[1, 9, 9, 1]],\n    [[2, 9, 9, 2]],\n    [[9, 9, 9, 9]],\n    [[1, 0, 0, 0, 1]],\n    [[1, 9, 9, 9, 1]],\n    [[9, 9, 9, 9, 9]]\n  ]\n}\n```",
+  "parse_error": null,
+  "markdown_fence_removed": true,
+  "rows": [
+    {
+      "origin": "model",
+      "args": [
+        [
+          9
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0765,
+        "value": [
+          1,
+          1
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0798,
+        "value": [
+          1,
+          0,
+          1
+        ]
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0688,
+        "value": [
+          1,
+          0,
+          1
+        ]
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          9,
+          9
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0721,
+        "value": [
+          1,
+          0,
+          1
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0718,
+        "value": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0674,
+        "value": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          9,
+          9,
+          9
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0702,
+        "value": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0698,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0699,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          1,
+          9,
+          1
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0685,
+        "value": [
+          2,
+          0,
+          2
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0694,
+        "value": [
+          2,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          2,
+          9,
+          2
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0713,
+        "value": [
+          3,
+          0,
+          3
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0691,
+        "value": [
+          3,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          8,
+          9,
+          8
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0651,
+        "value": [
+          9,
+          0,
+          9
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0712,
+        "value": [
+          9,
+          0,
+          9
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          1,
+          9,
+          9,
+          1
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0699,
+        "value": [
+          2,
+          0,
+          0,
+          2
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0714,
+        "value": [
+          2,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          2,
+          9,
+          9,
+          2
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0698,
+        "value": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0717,
+        "value": [
+          3,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          9,
+          9,
+          9,
+          9
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0681,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0694,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0711,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0726,
+        "value": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0705,
+        "value": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          1,
+          9,
+          9,
+          9,
+          1
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0727,
+        "value": [
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0713,
+        "value": [
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        [
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0736,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0727,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0658,
+        "value": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    }
+  ],
+  "wall_seconds": 12.0586
+}

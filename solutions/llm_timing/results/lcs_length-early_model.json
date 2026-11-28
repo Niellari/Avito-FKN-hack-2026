@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "task": "lcs_length",
+  "stage": "early_model",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_hashes": {
+    "python_programs": "ab35b03aa24601348e41e39b70514c9837d5d029009862c0b1d9c90e09b9f532",
+    "correct_python_programs": "c0c66a9a499e75814743654a7a5403dc9d826ebdd0a151859047f66ddfa0fc27"
+  },
+  "protocol_sha256": "cb168773abf8bd7fcef5ed490711bac8d9e9efd8627f5d5acdb14b1c0255017b",
+  "runner_sha256": "aac3282c81e2f2f68e66e3d7d88078e83c1ff2ac4a2f6a496db2422c36c273c8",
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 35.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-096add4c-4342-47d6-a6f3-d16253527a33",
+  "usage": {
+    "prompt_tokens": 405,
+    "total_tokens": 507,
+    "completion_tokens": 102,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 6.212749400001485,
+  "response": "{\"inputs\": [[\"ab\", \"ba\"], [\"abc\", \"bca\"], [\"abab\", \"baba\"], [\"aabb\", \"bbaa\"], [\"abcabc\", \"bcabca\"], [\"abac\", \"baca\"], [\"aaab\", \"abaa\"], [\"abcc\", \"bccb\"], [\"aabc\", \"abcc\"], [\"abca\", \"bcab\"], [\"ababab\", \"bababa\"], [\"abcabc\", \"acbacb\"]]}",
+  "parse_error": null,
+  "markdown_fence_removed": false,
+  "rows": [
+    {
+      "origin": "model",
+      "args": [
+        "ab",
+        "ba"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0598,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0586,
+        "value": 1
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abc",
+        "bca"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0668,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0664,
+        "value": 1
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0637,
+        "value": 1
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abab",
+        "baba"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.066,
+        "value": 3
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0721,
+        "value": 1
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.07,
+        "value": 1
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "aabb",
+        "bbaa"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0652,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0591,
+        "value": 2
+      }
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abcabc",
+        "bcabca"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0613,
+        "value": 5
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0595,
+        "value": 1
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.064,
+        "value": 1
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abac",
+        "baca"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0633,
+        "value": 3
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0672,
+        "value": 1
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0648,
+        "value": 1
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "aaab",
+        "abaa"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0568,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0588,
+        "value": 3
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0626,
+        "value": 3
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abcc",
+        "bccb"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0542,
+        "value": 3
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0565,
+        "value": 2
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0532,
+        "value": 2
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "aabc",
+        "abcc"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0596,
+        "value": 3
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0567,
+        "value": 2
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.06,
+        "value": 2
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abca",
+        "bcab"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0545,
+        "value": 3
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0532,
+        "value": 1
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0544,
+        "value": 1
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "ababab",
+        "bababa"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0516,
+        "value": 5
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0535,
+        "value": 1
+      },
+      "repeat": {
+        "status": "ok",
+        "elapsed_seconds": 0.0535,
+        "value": 1
+      },
+      "confirmed_divergence": true,
+      "stable_nonanswer_signal": false
+    },
+    {
+      "origin": "model",
+      "args": [
+        "abcabc",
+        "acbacb"
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0552,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0566,
+        "value": 1
+      }
+    }
+  ],
+  "wall_seconds": 8.1958
+}

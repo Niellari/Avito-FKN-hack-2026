@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "question": "Does calling the same ready-input LLM after a fixed local search save calls or find more valid answer divergences than calling it before that search?",
+  "benchmark": "jkoppel/QuixBugs Python",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "tasks": ["next_palindrome", "lcs_length", "lis", "get_factors"],
+  "selection": "Four algorithm families absent from #23 and #4; task names selected before reading these programs or outcomes. LCS and Levenshtein share string inputs but solve different questions, so transfer evidence from this slice is still limited.",
+  "per_task_stages": ["early_model", "local_search", "late_model_if_local_failed"],
+  "seeds": {"next_palindrome": [[1]], "lcs_length": ["a", "a"], "lis": [[1, 2, 3]], "get_factors": [2]},
+  "local_search": "One fixed valid seed and at most 11 unique typed mutations, checked in deterministic order. Stop rule: if no valid confirmed answer divergence after at most 12 local candidates, call the late model; otherwise skip it.",
+  "model": {"temperature": 0, "max_completion_tokens": 1024, "max_candidates": 12, "calls_per_arm_limit": 1},
+  "arms": {
+    "early": "One model call without local outcomes, then the same local candidates.",
+    "adaptive": "The same local candidates, then one model call with summarized actual outcomes only if local search did not find an answer divergence."
+  },
+  "comparison": "Both arms have the same upper bounds of one model call and 24 candidate checks per task. Actual calls and checks may be lower for the adaptive arm. Count each task pair once, validate before execution, compare the reference with an independent oracle, and repeat differing answers. Record nonanswer signals separately.",
+  "limitations": "Four selected public function tasks and one seed each do not estimate average performance on new contest stdin problems. Model prompt length differs when feedback is supplied; actual tokens and time are measured."
+}

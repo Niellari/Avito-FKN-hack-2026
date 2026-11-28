@@ -1,0 +1,628 @@
+{
+  "post_hoc": true,
+  "not_primary_score": true,
+  "records": [
+    {
+      "source_file": "gcd-restricted_python_generator.json",
+      "source_sha256": "8df235341eaf0d698953c74b00ea3793b5e3623e3449c85d95ce4890dcbaac57",
+      "normalization": "remove one exact leading ```json\\n and trailing \\n```",
+      "parse_error_after": null,
+      "rows": [
+        {
+          "args": [
+            1,
+            0
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.108,
+            "value": 1
+          }
+        },
+        {
+          "args": [
+            0,
+            1
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0967,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            2,
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0881,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            3,
+            6
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0862,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            6,
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0969,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            4,
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0964,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            2,
+            4
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.1041,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            5,
+            10
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0876,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            10,
+            5
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0829,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            7,
+            14
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0892,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            14,
+            7
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0795,
+            "exception_type": "RecursionError"
+          }
+        },
+        {
+          "args": [
+            9,
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0873,
+            "exception_type": "RecursionError"
+          }
+        }
+      ]
+    },
+    {
+      "source_file": "kth-restricted_python_generator.json",
+      "source_sha256": "1b45a586aa5daa96137cd5ae534a29e2bfa7ddbfae1f3850f4ad18353166c1af",
+      "normalization": "remove one exact leading ```json\\n and trailing \\n```",
+      "parse_error_after": null,
+      "rows": [
+        {
+          "args": [
+            [
+              3,
+              1,
+              2
+            ],
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0876,
+            "value": 3
+          }
+        },
+        {
+          "args": [
+            [
+              2,
+              1,
+              3
+            ],
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0887,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              1,
+              2,
+              3
+            ],
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0911,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              4,
+              2,
+              1,
+              3
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0832,
+            "value": 4
+          }
+        },
+        {
+          "args": [
+            [
+              5,
+              1,
+              3,
+              2,
+              4
+            ],
+            4
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0845,
+            "value": 5
+          }
+        },
+        {
+          "args": [
+            [
+              3,
+              3,
+              1,
+              2
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0923,
+            "value": 3
+          }
+        },
+        {
+          "args": [
+            [
+              2,
+              2,
+              1,
+              3
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0858,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              1,
+              1,
+              1,
+              2
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0932,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              2,
+              1,
+              1,
+              1
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.099,
+            "value": 2
+          }
+        },
+        {
+          "args": [
+            [
+              4,
+              1,
+              2,
+              3
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0826,
+            "value": 4
+          }
+        },
+        {
+          "args": [
+            [
+              3,
+              2,
+              1,
+              4
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0887,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              1,
+              3,
+              2,
+              4
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0992,
+            "exception_type": "IndexError"
+          }
+        }
+      ]
+    },
+    {
+      "source_file": "kth-ready_inputs.json",
+      "source_sha256": "dcfb8b23902cda5419b841302a72b93ece1bb25ef6d74c42343b8b1af2a5dc1b",
+      "normalization": "post hoc insert missing outer list brackets around inputs value",
+      "parse_error_after": null,
+      "rows": [
+        {
+          "args": [
+            [
+              3,
+              1,
+              2,
+              1
+            ],
+            1
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0859,
+            "value": 1
+          }
+        },
+        {
+          "args": [
+            [
+              5,
+              5,
+              5,
+              5
+            ],
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0887,
+            "value": 5
+          }
+        },
+        {
+          "args": [
+            [
+              -3,
+              -1,
+              -2,
+              0
+            ],
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0822,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0836,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              10,
+              -10,
+              0,
+              5,
+              -5
+            ],
+            4
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.1032,
+            "value": 10
+          }
+        },
+        {
+          "args": [
+            [
+              2,
+              2,
+              1,
+              1,
+              3
+            ],
+            2
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.0789,
+            "value": 2
+          }
+        },
+        {
+          "args": [
+            [
+              -5,
+              3,
+              -5,
+              3,
+              0
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.0936,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              1,
+              1,
+              1,
+              2,
+              2
+            ],
+            3
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.1012,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            5
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "ok",
+            "elapsed_seconds": 0.1055,
+            "value": 4
+          }
+        },
+        {
+          "args": [
+            [
+              -2,
+              -2,
+              -1,
+              -1,
+              0
+            ],
+            4
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.1111,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              6,
+              3,
+              8,
+              1,
+              9,
+              2
+            ],
+            5
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.108,
+            "exception_type": "IndexError"
+          }
+        },
+        {
+          "args": [
+            [
+              -7,
+              -3,
+              -7,
+              -3,
+              -3,
+              0
+            ],
+            5
+          ],
+          "valid": true,
+          "oracle_agrees": true,
+          "checked": {
+            "status": "exception",
+            "elapsed_seconds": 0.144,
+            "exception_type": "IndexError"
+          }
+        }
+      ]
+    }
+  ]
+}

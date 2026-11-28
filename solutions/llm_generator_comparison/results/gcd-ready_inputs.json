@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "task": "gcd",
+  "arm": "ready_inputs",
+  "protocol_sha256": "22d726579922839bd02e788f5bc41c4170d417ae07a0dda8f9ffe1e1f651bf06",
+  "runner_sha256": "34f412239b2f6e52ad4591c5f48e1305aee67d9c7d9478f1ad710d333adc881f",
+  "safe_generator_sha256": "eb61005551d21f913dd6e9682a907e267433a4b08845d6f665d1a77f99b02ff4",
+  "source_hashes": {
+    "python_programs": "d68e155c2af40d787f617f03c596005edabee3d9e33626b9185d83650895636f",
+    "correct_python_programs": "68ed345fa14c13fa0d3b70ebfd3ab3e30ca937a52fd4a7f139630177ca005d9b"
+  },
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "api": {
+    "endpoint": "https://hack-contest.hse-hack-club.ru/v1/chat/completions",
+    "model": "Qwen/Qwen3-Coder-Next",
+    "timeout_seconds": 35.0,
+    "max_attempts": 1
+  },
+  "request_id": "chatcmpl-e44c450c-6895-4749-968d-fc1edfaf41d1",
+  "usage": {
+    "prompt_tokens": 325,
+    "total_tokens": 425,
+    "completion_tokens": 100,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0,
+      "multimodal_tokens": null
+    },
+    "completion_tokens_details": null
+  },
+  "api_seconds": 10.669154599992908,
+  "response": "{\"inputs\": [[12, 8], [15, 10], [20, 15], [24, 16], [28, 21], [30, 18], [36, 24], [40, 25], [42, 28], [45, 30], [54, 36], [60, 45]]}",
+  "parse_error": null,
+  "wall_seconds": 13.098,
+  "rows": [
+    {
+      "args": [
+        12,
+        8
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0916,
+        "value": 4
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.083,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0826,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        15,
+        10
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0726,
+        "value": 5
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0757,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0792,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        20,
+        15
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0698,
+        "value": 5
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0779,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0729,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        24,
+        16
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0554,
+        "value": 8
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0595,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0597,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        28,
+        21
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0563,
+        "value": 7
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0659,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0688,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        30,
+        18
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0578,
+        "value": 6
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0649,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0618,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        36,
+        24
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.061,
+        "value": 12
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0625,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0644,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        40,
+        25
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0649,
+        "value": 5
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0619,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0581,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        42,
+        28
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0633,
+        "value": 14
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0674,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0734,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        45,
+        30
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0647,
+        "value": 15
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0662,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0756,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        54,
+        36
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.079,
+        "value": 18
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0612,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0588,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    },
+    {
+      "args": [
+        60,
+        45
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0606,
+        "value": 15
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.0615,
+        "exception_type": "RecursionError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.0638,
+        "exception_type": "RecursionError"
+      },
+      "confirmed_divergence": false,
+      "stable_nonanswer_signal": true
+    }
+  ]
+}

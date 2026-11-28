@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "task": "find_first_in_sorted",
+  "split": "held_out",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_sha256": {
+    "reference": "815d382f87c7ccc215305b5c28429c96cd605755d44f466bae3448be298bc17d",
+    "checked": "59bdf7033f9b0f0f63aed032d18e89f30e333eee8689354b666d12ef4d7e3fda"
+  },
+  "protocol_sha256": "c3c5dbfdfb65417b09732061a15c2155e22564f245a3efb56ce0db53648e9d52",
+  "runner_sha256": "43e442e49db24ed7f8fe06a7ca29b6d6a115f8ea7129d927ff72ccaa78d530ed",
+  "python": "3.10.11",
+  "timeout_seconds": 0.35,
+  "llm_calls": 0,
+  "llm_tokens": 0,
+  "wall_seconds": 7.9011,
+  "rows": [
+    {
+      "operation": "seed",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1082,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.112,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_duplicate_first",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1094,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1048,
+        "value": 2
+      }
+    },
+    {
+      "operation": "arg_0_duplicate_last",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1081,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1116,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_remove_first",
+      "args": [
+        [
+          2,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1002,
+        "value": 0
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1111,
+        "value": 0
+      }
+    },
+    {
+      "operation": "arg_0_remove_last",
+      "args": [
+        [
+          1,
+          2
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1161,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1211,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_concatenate",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.098,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0967,
+        "value": 2
+      }
+    },
+    {
+      "operation": "arg_0_item_0_minus_one",
+      "args": [
+        [
+          0,
+          2,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0955,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1075,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_item_0_plus_one",
+      "args": [
+        [
+          2,
+          2,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0949,
+        "value": 0
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0905,
+        "value": 0
+      }
+    },
+    {
+      "operation": "arg_0_item_1_minus_one",
+      "args": [
+        [
+          1,
+          1,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0943,
+        "value": -1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3704
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3609
+      },
+      "stable_failure_signal": true
+    },
+    {
+      "operation": "arg_0_item_1_plus_one",
+      "args": [
+        [
+          1,
+          3,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1169,
+        "value": -1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3672
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3721
+      },
+      "stable_failure_signal": true
+    },
+    {
+      "operation": "arg_0_item_1_double",
+      "args": [
+        [
+          1,
+          3,
+          4
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1292,
+        "value": -1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3663
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3593
+      },
+      "stable_failure_signal": true
+    },
+    {
+      "operation": "arg_0_item_1_zero",
+      "args": [
+        [
+          0,
+          1,
+          3
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1175,
+        "value": -1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3655
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3613
+      },
+      "stable_failure_signal": true
+    },
+    {
+      "operation": "arg_0_item_2_minus_one",
+      "args": [
+        [
+          1,
+          2,
+          2
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1819,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.128,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_item_2_plus_one",
+      "args": [
+        [
+          1,
+          2,
+          4
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1365,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1754,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_item_2_double",
+      "args": [
+        [
+          1,
+          2,
+          6
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1319,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1158,
+        "value": 1
+      }
+    },
+    {
+      "operation": "arg_0_item_2_zero",
+      "args": [
+        [
+          0,
+          1,
+          2
+        ],
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1381,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1301,
+        "value": 2
+      }
+    },
+    {
+      "operation": "arg_1_minus_one",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        1
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.13,
+        "value": 0
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.1205,
+        "value": 0
+      }
+    },
+    {
+      "operation": "arg_1_plus_one",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        3
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1171,
+        "value": 2
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.122,
+        "value": 2
+      }
+    },
+    {
+      "operation": "arg_1_double",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        4
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1181,
+        "value": -1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "exception",
+        "elapsed_seconds": 0.1126,
+        "exception_type": "IndexError"
+      },
+      "repeat": {
+        "status": "exception",
+        "elapsed_seconds": 0.1251,
+        "exception_type": "IndexError"
+      },
+      "stable_failure_signal": true
+    },
+    {
+      "operation": "arg_1_zero",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        0
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1096,
+        "value": -1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3575
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3763
+      },
+      "stable_failure_signal": true
+    }
+  ]
+}

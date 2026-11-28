@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "task": "next_palindrome",
+  "stage": "local_search",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_hashes": {
+    "python_programs": "e383f403abe2f85fff232871f691b560d5aadd6cccbfbbf205d25099abe734ce",
+    "correct_python_programs": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6"
+  },
+  "protocol_sha256": "cb168773abf8bd7fcef5ed490711bac8d9e9efd8627f5d5acdb14b1c0255017b",
+  "runner_sha256": "aac3282c81e2f2f68e66e3d7d88078e83c1ff2ac4a2f6a496db2422c36c273c8",
+  "rows": [
+    {
+      "origin": "seed",
+      "args": [
+        [
+          1
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0868,
+        "value": [
+          2
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0955,
+        "value": [
+          2
+        ]
+      }
+    },
+    {
+      "origin": "arg_0_duplicate_first",
+      "args": [
+        [
+          1,
+          1
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0876,
+        "value": [
+          2,
+          2
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0827,
+        "value": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "origin": "arg_0_remove_first",
+      "args": [
+        []
+      ],
+      "valid": false,
+      "public_example": false
+    },
+    {
+      "origin": "arg_0_item_0_minus_one",
+      "args": [
+        [
+          0
+        ]
+      ],
+      "valid": false,
+      "public_example": false
+    },
+    {
+      "origin": "arg_0_item_0_plus_one",
+      "args": [
+        [
+          2
+        ]
+      ],
+      "valid": true,
+      "public_example": false,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0813,
+        "value": [
+          3
+        ]
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.079,
+        "value": [
+          3
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "wall_seconds": 0.5142
+}

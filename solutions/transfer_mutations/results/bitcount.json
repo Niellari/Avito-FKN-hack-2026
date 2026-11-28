@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "task": "bitcount",
+  "split": "development",
+  "source_revision": "jkoppel/QuixBugs@4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "source_sha256": {
+    "reference": "debc7dc00e3084e106c388d31e90087b3b86845aa5bae1b848d6bac97ec872b4",
+    "checked": "585fc5e7140a87d698574ad74acfd4cf5de4e03e460dea7e87725e2694b60b8c"
+  },
+  "protocol_sha256": "c3c5dbfdfb65417b09732061a15c2155e22564f245a3efb56ce0db53648e9d52",
+  "runner_sha256": "43e442e49db24ed7f8fe06a7ca29b6d6a115f8ea7129d927ff72ccaa78d530ed",
+  "python": "3.10.11",
+  "timeout_seconds": 0.35,
+  "llm_calls": 0,
+  "llm_tokens": 0,
+  "wall_seconds": 1.8668,
+  "rows": [
+    {
+      "operation": "seed",
+      "args": [
+        1
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.107,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3662
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3573
+      },
+      "stable_failure_signal": true
+    },
+    {
+      "operation": "arg_0_minus_one",
+      "args": [
+        0
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.1111,
+        "value": 0
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "elapsed_seconds": 0.0929,
+        "value": 0
+      }
+    },
+    {
+      "operation": "arg_0_plus_one",
+      "args": [
+        2
+      ],
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "elapsed_seconds": 0.0921,
+        "value": 1
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3628
+      },
+      "repeat": {
+        "status": "timeout",
+        "elapsed_seconds": 0.3736
+      },
+      "stable_failure_signal": true
+    }
+  ]
+}
