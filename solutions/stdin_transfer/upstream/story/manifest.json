@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 11,
+  "name": "1551_C. Interesting Story",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "6\n3\nbac\naaada\ne\n3\naba\nabcde\naba\n2\nbaba\nbaba\n4\nab\nab\nc\nbc\n5\ncbdca\nd\na\nd\ne\n3\nb\nc\nca\n",
+  "public_output": "3\n2\n0\n2\n3\n2\n",
+  "description": "Stephen Queen wants to write a story. He is a very unusual writer, he uses only letters 'a', 'b', 'c', 'd' and 'e'!\n\nTo compose a story, Stephen wrote out n words consisting of the first 5 lowercase letters of the Latin alphabet. He wants to select the maximum number of words to make an interesting story.\n\nLet a story be a sequence of words that are not necessarily different. A story is called interesting if there exists a letter which occurs among all words of the story more times than all other letters together.\n\nFor example, the story consisting of three words \"bac\", \"aaada\", \"e\" is interesting (the letter 'a' occurs 5 times, all other letters occur 4 times in total). But the story consisting of two words \"aba\", \"abcde\" is not (no such letter that it occurs more than all other letters in total).\n\nYou are given a sequence of n words consisting of letters 'a', 'b', 'c', 'd' and 'e'. Your task is to choose the maximum number of them to make an interesting story. If there's no way to make a non-empty story, output 0.\n\nInput\n\nThe first line contains one integer t (1 ≤ t ≤ 5000) — the number of test cases. Then t test cases follow.\n\nThe first line of each test case contains one integer n (1 ≤ n ≤ 2 ⋅ 10^5) — the number of the words in the sequence. Then n lines follow, each of them contains a word — a non-empty string consisting of lowercase letters of the Latin alphabet. The words in the sequence may be non-distinct (i. e. duplicates are allowed). Only the letters 'a', 'b', 'c', 'd' and 'e' may occur in the words.\n\nIt is guaranteed that the sum of n over all test cases doesn't exceed 2 ⋅ 10^5; the sum of the lengths of all words over all test cases doesn't exceed 4 ⋅ 10^5.\n\nOutput\n\nFor each test case, output the maximum number of words that compose an interesting story. Print 0 if there's no way to make a non-empty interesting story.\n\nExample\n\nInput\n\n\n6\n3\nbac\naaada\ne\n3\naba\nabcde\naba\n2\nbaba\nbaba\n4\nab\nab\nc\nbc\n5\ncbdca\nd\na\nd\ne\n3\nb\nc\nca\n\n\nOutput\n\n\n3\n2\n0\n2\n3\n2\n\nNote\n\nIn the first test case of the example, all 3 words can be used to make an interesting story. The interesting story is \"bac aaada e\".\n\nIn the second test case of the example, the 1-st and the 3-rd words can be used to make an interesting story. The interesting story is \"aba aba\". Stephen can't use all three words at the same time.\n\nIn the third test case of the example, Stephen can't make a non-empty interesting story. So the answer is 0.\n\nIn the fourth test case of the example, Stephen can use the 3-rd and the 4-th words to make an interesting story. The interesting story is \"c bc\".",
+  "selected": {
+    "reference": {
+      "upstream_index": 225,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "1b88bcf3e3a697ef7090379d3711b238763120505d7c59418ea25abf3c7a47a9",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 260,
+      "shorter_safe_candidates_tested": 3,
+      "sha256": "fe6f290489bbb0d9f3d70f990265f41cbc0994928936d5e7e287c65d2fe4413b",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}

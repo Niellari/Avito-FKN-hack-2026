@@ -1,0 +1,19 @@
+{
+  "question": "Do general valid-input mutations find new answer divergences on unseen stdin tasks at a matched up-to-32-check budget, compared with public-example replay and valid random inputs?",
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "frozen_rows": {
+    "coins": 8,
+    "story": 11,
+    "permutation": 16
+  },
+  "pair_selection": "Shortest safe Python 3 reference and shortest safe incorrect program that pass the public example; no private or generated tests accessed",
+  "mutations": "Reuse type-directed edits from solutions/transfer_mutations/run.py, round-robin over public-example cases; preserve stdin schema and limits",
+  "random_control": "Same number of unique valid whole inputs as available mutations, up to 32 per task; preserve public-example case count and each case's word or string count/length, seed 241128",
+  "max_mutations": 32,
+  "max_random_inputs": 32,
+  "random_seed": 241128,
+  "timeout_seconds": 0.5,
+  "positive": "Independent oracle accepts reference output and rejects checked output; repeat checked run with same output; runtime failures are separate signals"
+}

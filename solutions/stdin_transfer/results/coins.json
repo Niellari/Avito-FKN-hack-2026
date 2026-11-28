@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "task": "coins",
+  "source": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "row_index": 8,
+  "source_sha256": {
+    "protocol": "5cd1889f3a47db18e5b74c9b3c3c5afb04b451374a04d56d2eacef5d1d5a9b02",
+    "runner": "cba2a7b9e4d6b79d43dd63b3b8fab2b8761a04b996a835a31ec2f17f65ebc154",
+    "mutator": "43e442e49db24ed7f8fe06a7ca29b6d6a115f8ea7129d927ff72ccaa78d530ed",
+    "reference": "3e69f80d64786983bd88d84949e2dacc083de36744c47e21889220b783ad9095",
+    "checked": "f3d18a39329fde714d69a1e4247e0f2d45d4a7d71c1a8293e06577f35509a431",
+    "manifest": "f6456ba949f86a757fd6b83bad0ba9a136e536e971b8f1c789a33411323bd7eb"
+  },
+  "python": "3.10.11",
+  "llm_calls": 0,
+  "llm_tokens": 0,
+  "wall_seconds": 3.0164,
+  "records": [
+    {
+      "arm": "replay",
+      "label": "public_example",
+      "stdin": "6\n1000\n30\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0497,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0457,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_0_minus_one",
+      "stdin": "6\n999\n30\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "333 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0397,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "333 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.042,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_1_minus_one",
+      "stdin": "6\n1000\n29\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n9 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0375,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n9 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.039,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_2_plus_one",
+      "stdin": "6\n1000\n30\n2\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n0 1\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0377,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n0 1\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0378,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_3_minus_one",
+      "stdin": "6\n1000\n30\n1\n31\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n11 10\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0377,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0363,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0384,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "mutation",
+      "label": "case_4_minus_one",
+      "stdin": "6\n1000\n30\n1\n32\n999999999\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333333 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0416,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333333 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0466,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_5_minus_one",
+      "stdin": "6\n1000\n30\n1\n32\n1000000000\n4\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n2 1\n",
+        "stderr_tail": "",
+        "seconds": 0.044,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0387,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0392,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "mutation",
+      "label": "case_0_plus_one",
+      "stdin": "6\n1001\n30\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "333 334\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0446,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "333 334\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0421,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_1_plus_one",
+      "stdin": "6\n1000\n31\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n11 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0394,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 11\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0392,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "334 333\n10 11\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0423,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "mutation",
+      "label": "case_3_plus_one",
+      "stdin": "6\n1000\n30\n1\n33\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n11 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0494,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n11 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0449,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_5_plus_one",
+      "stdin": "6\n1000\n30\n1\n32\n1000000000\n6\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n2 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0373,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n2 2\n",
+        "stderr_tail": "",
+        "seconds": 0.04,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_0_double",
+      "stdin": "6\n2000\n30\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "666 667\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0374,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "667 666\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0376,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "667 666\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "mutation",
+      "label": "case_1_double",
+      "stdin": "6\n1000\n60\n1\n32\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n20 20\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.038,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n20 20\n1 0\n10 11\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0405,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "mutation",
+      "label": "case_3_double",
+      "stdin": "6\n1000\n30\n1\n64\n1000000000\n5\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n22 21\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0395,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n21 22\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0369,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n21 22\n333333334 333333333\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0386,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "mutation",
+      "label": "case_5_double",
+      "stdin": "6\n1000\n30\n1\n32\n1000000000\n10\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n4 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0376,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n4 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "random",
+      "label": "random_1",
+      "stdin": "6\n31\n345669891\n685453610\n3\n32\n4\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "11 10\n115223297 115223297\n228484536 228484537\n1 1\n10 11\n2 1\n",
+        "stderr_tail": "",
+        "seconds": 0.0375,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "10 11\n115223297 115223297\n228484537 228484536\n1 1\n10 11\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0369,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10 11\n115223297 115223297\n228484537 228484536\n1 1\n10 11\n1 2\n",
+        "stderr_tail": "",
+        "seconds": 0.0405,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_2",
+      "stdin": "6\n962365230\n2\n391363047\n1\n1\n1000000000\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "320788410 320788410\n0 1\n130454349 130454349\n1 0\n1 0\n333333334 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0363,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "320788410 320788410\n0 1\n130454349 130454349\n1 0\n1 0\n333333334 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0385,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "random",
+      "label": "random_3",
+      "stdin": "6\n688654846\n685606402\n3\n1955697\n1\n999999999\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "229551616 229551615\n228535468 228535467\n1 1\n651899 651899\n1 0\n333333333 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0458,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "229551615 229551616\n228535467 228535468\n1 1\n651899 651899\n1 0\n333333333 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0414,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "229551615 229551616\n228535467 228535468\n1 1\n651899 651899\n1 0\n333333333 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0432,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_4",
+      "stdin": "6\n9189920\n730717911\n130544391\n2\n31\n10\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "3063306 3063307\n243572637 243572637\n43514797 43514797\n0 1\n11 10\n4 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "3063307 3063306\n243572637 243572637\n43514797 43514797\n0 1\n10 11\n4 3\n",
+        "stderr_tail": "",
+        "seconds": 0.034,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "3063307 3063306\n243572637 243572637\n43514797 43514797\n0 1\n10 11\n4 3\n",
+        "stderr_tail": "",
+        "seconds": 0.0349,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_5",
+      "stdin": "6\n999999999\n977474019\n10\n32\n7742398\n2\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "333333333 333333333\n325824673 325824673\n4 3\n10 11\n2580800 2580799\n0 1\n",
+        "stderr_tail": "",
+        "seconds": 0.0332,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "333333333 333333333\n325824673 325824673\n4 3\n10 11\n2580799 2580800\n0 1\n",
+        "stderr_tail": "",
+        "seconds": 0.0311,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "333333333 333333333\n325824673 325824673\n4 3\n10 11\n2580799 2580800\n0 1\n",
+        "stderr_tail": "",
+        "seconds": 0.0372,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_6",
+      "stdin": "6\n199057520\n437015343\n31\n1\n964865680\n31\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "66352506 66352507\n145671781 145671781\n11 10\n1 0\n321621894 321621893\n11 10\n",
+        "stderr_tail": "",
+        "seconds": 0.042,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "66352507 66352506\n145671781 145671781\n10 11\n1 0\n321621894 321621893\n10 11\n",
+        "stderr_tail": "",
+        "seconds": 0.0399,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "66352507 66352506\n145671781 145671781\n10 11\n1 0\n321621894 321621893\n10 11\n",
+        "stderr_tail": "",
+        "seconds": 0.0397,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_7",
+      "stdin": "6\n205766159\n930143464\n259380631\n999999999\n999999999\n2\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "68588719 68588720\n310047822 310047821\n86460211 86460210\n333333333 333333333\n333333333 333333333\n0 1\n",
+        "stderr_tail": "",
+        "seconds": 0.044,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "68588719 68588720\n310047821 310047822\n86460210 86460211\n333333333 333333333\n333333333 333333333\n0 1\n",
+        "stderr_tail": "",
+        "seconds": 0.0433,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "68588719 68588720\n310047821 310047822\n86460210 86460211\n333333333 333333333\n333333333 333333333\n0 1\n",
+        "stderr_tail": "",
+        "seconds": 0.0373,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_8",
+      "stdin": "6\n203353763\n738045152\n747666110\n880655817\n2\n728613403\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "67784587 67784588\n246015050 246015051\n249222036 249222037\n293551939 293551939\n0 1\n242871135 242871134\n",
+        "stderr_tail": "",
+        "seconds": 0.036,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "67784587 67784588\n246015050 246015051\n249222037 249222036\n293551939 293551939\n0 1\n242871134 242871135\n",
+        "stderr_tail": "",
+        "seconds": 0.0378,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "67784587 67784588\n246015050 246015051\n249222037 249222036\n293551939 293551939\n0 1\n242871134 242871135\n",
+        "stderr_tail": "",
+        "seconds": 0.0396,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_9",
+      "stdin": "6\n128919620\n3\n31\n313953942\n662595394\n948180056\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "42973206 42973207\n1 1\n11 10\n104651314 104651314\n220865132 220865131\n316060018 316060019\n",
+        "stderr_tail": "",
+        "seconds": 0.0381,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "42973207 42973206\n1 1\n10 11\n104651314 104651314\n220865131 220865132\n316060018 316060019\n",
+        "stderr_tail": "",
+        "seconds": 0.0418,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "42973207 42973206\n1 1\n10 11\n104651314 104651314\n220865131 220865132\n316060018 316060019\n",
+        "stderr_tail": "",
+        "seconds": 0.0403,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_10",
+      "stdin": "6\n836048214\n10\n2\n801008132\n5\n1\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "278682738 278682738\n4 3\n0 1\n267002710 267002711\n1 2\n1 0\n",
+        "stderr_tail": "",
+        "seconds": 0.0411,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "278682738 278682738\n4 3\n0 1\n267002710 267002711\n1 2\n1 0\n",
+        "stderr_tail": "",
+        "seconds": 0.0388,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "arm": "random",
+      "label": "random_11",
+      "stdin": "6\n1000000000\n118791376\n10\n972545462\n32\n154857830\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "333333334 333333333\n39597126 39597125\n4 3\n324181820 324181821\n10 11\n51619276 51619277\n",
+        "stderr_tail": "",
+        "seconds": 0.0434,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "333333334 333333333\n39597125 39597126\n4 3\n324181820 324181821\n10 11\n51619277 51619276\n",
+        "stderr_tail": "",
+        "seconds": 0.0426,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "333333334 333333333\n39597125 39597126\n4 3\n324181820 324181821\n10 11\n51619277 51619276\n",
+        "stderr_tail": "",
+        "seconds": 0.0389,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_12",
+      "stdin": "6\n31\n480214799\n518962121\n4\n3\n967465119\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "11 10\n160071599 160071600\n172987373 172987374\n2 1\n1 1\n322488373 322488373\n",
+        "stderr_tail": "",
+        "seconds": 0.0418,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "10 11\n160071599 160071600\n172987373 172987374\n1 2\n1 1\n322488373 322488373\n",
+        "stderr_tail": "",
+        "seconds": 0.0397,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "10 11\n160071599 160071600\n172987373 172987374\n1 2\n1 1\n322488373 322488373\n",
+        "stderr_tail": "",
+        "seconds": 0.0437,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_13",
+      "stdin": "6\n94739602\n469821475\n3\n517988451\n852508046\n999999999\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "31579868 31579867\n156607159 156607158\n1 1\n172662817 172662817\n284169348 284169349\n333333333 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0454,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "31579867 31579868\n156607158 156607159\n1 1\n172662817 172662817\n284169348 284169349\n333333333 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0485,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "31579867 31579868\n156607158 156607159\n1 1\n172662817 172662817\n284169348 284169349\n333333333 333333333\n",
+        "stderr_tail": "",
+        "seconds": 0.0395,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    },
+    {
+      "arm": "random",
+      "label": "random_14",
+      "stdin": "6\n10\n517303899\n328716693\n212694142\n608025136\n773291789\n",
+      "valid": true,
+      "reference": {
+        "status": "ok",
+        "stdout": "4 3\n172434633 172434633\n109572231 109572231\n70898048 70898047\n202675046 202675045\n257763929 257763930\n",
+        "stderr_tail": "",
+        "seconds": 0.045,
+        "check": {
+          "valid_output": true,
+          "correct": true,
+          "case_correct": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "oracle_agrees": true,
+      "checked": {
+        "status": "ok",
+        "stdout": "4 3\n172434633 172434633\n109572231 109572231\n70898047 70898048\n202675045 202675046\n257763929 257763930\n",
+        "stderr_tail": "",
+        "seconds": 0.0454,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      "repeat": {
+        "status": "ok",
+        "stdout": "4 3\n172434633 172434633\n109572231 109572231\n70898047 70898048\n202675045 202675046\n257763929 257763930\n",
+        "stderr_tail": "",
+        "seconds": 0.0451,
+        "check": {
+          "valid_output": true,
+          "correct": false,
+          "case_correct": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      "confirmed_answer_divergence": true,
+      "stable_runtime_failure": false
+    }
+  ]
+}

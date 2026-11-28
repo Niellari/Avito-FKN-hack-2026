@@ -1,0 +1,9 @@
+{
+  "purpose": "Diagnostic for the number of changed public-example cases per candidate; original primary results remain unchanged",
+  "input_budget": "Match each task's recorded primary mutation count (14, 32, 32)",
+  "construction": "Change one round-robin case per input; for story change one randomly chosen word within that case; keep other example cases untouched",
+  "sampling": "Coins: boundary-or-uniform valid integer; story: letters a-e, original word length; permutation: lowercase English letters, original string length",
+  "random_seed": 241129,
+  "duplicates": "Reject public example, primary mutations and earlier diagnostic inputs",
+  "positive": "Same independent checker and repeated-output criterion as primary runner"
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "valid",
+  "row_index": 8,
+  "name": "1551_A. Polycarp and Coins",
+  "source": 2,
+  "license": "cc-by-4.0",
+  "public_input": "6\n1000\n30\n1\n32\n1000000000\n5\n",
+  "public_output": "334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n",
+  "description": "Polycarp must pay exactly n burles at the checkout. He has coins of two nominal values: 1 burle and 2 burles. Polycarp likes both kinds of coins equally. So he doesn't want to pay with more coins of one type than with the other.\n\nThus, Polycarp wants to minimize the difference between the count of coins of 1 burle and 2 burles being used. Help him by determining two non-negative integer values c_1 and c_2 which are the number of coins of 1 burle and 2 burles, respectively, so that the total value of that number of coins is exactly n (i. e. c_1 + 2 ⋅ c_2 = n), and the absolute value of the difference between c_1 and c_2 is as little as possible (i. e. you must minimize |c_1-c_2|).\n\nInput\n\nThe first line contains one integer t (1 ≤ t ≤ 10^4) — the number of test cases. Then t test cases follow.\n\nEach test case consists of one line. This line contains one integer n (1 ≤ n ≤ 10^9) — the number of burles to be paid by Polycarp.\n\nOutput\n\nFor each test case, output a separate line containing two integers c_1 and c_2 (c_1, c_2 ≥ 0) separated by a space where c_1 is the number of coins of 1 burle and c_2 is the number of coins of 2 burles. If there are multiple optimal solutions, print any one.\n\nExample\n\nInput\n\n\n6\n1000\n30\n1\n32\n1000000000\n5\n\n\nOutput\n\n\n334 333\n10 10\n1 0\n10 11\n333333334 333333333\n1 2\n\nNote\n\nThe answer for the first test case is \"334 333\". The sum of the nominal values of all coins is 334 ⋅ 1 + 333 ⋅ 2 = 1000, whereas |334 - 333| = 1. One can't get the better value because if |c_1 - c_2| = 0, then c_1 = c_2 and c_1 ⋅ 1 + c_1 ⋅ 2 = 1000, but then the value of c_1 isn't an integer.\n\nThe answer for the second test case is \"10 10\". The sum of the nominal values is 10 ⋅ 1 + 10 ⋅ 2 = 30 and |10 - 10| = 0, whereas there's no number having an absolute value less than 0.",
+  "selected": {
+    "reference": {
+      "upstream_index": 265,
+      "shorter_safe_candidates_tested": 1,
+      "sha256": "00065ae9117d36e378534d624aa21934198566dc6c17f4a972ae955c5a8e1de8",
+      "sample_passed": true
+    },
+    "checked": {
+      "upstream_index": 340,
+      "shorter_safe_candidates_tested": 68,
+      "sha256": "9e1b618688d829ab8ce675eb64e1af66a5cabb693b0be6104f2ffea1b2350da8",
+      "sample_passed": true
+    }
+  },
+  "private_or_generated_tests_used": false
+}
