@@ -31,7 +31,7 @@ AUTONOMOUS_INSTRUCTIONS = """Самостоятельно найди один д
 """
 
 
-def discover_task(directory):
+def discover_task(directory, wrong_ids=None):
     directory = Path(directory).resolve()
     references = [p for p in directory.iterdir()
                   if p.is_file() and p.suffix in SUPPORTED_SUFFIXES
@@ -48,6 +48,14 @@ def discover_task(directory):
             ids.append(int(match[1]))
     if not ids or len(set(ids)) != len(ids):
         raise BaselineError('Проверяемые программы отсутствуют или их номера неоднозначны')
+    if wrong_ids is not None:
+        if (not isinstance(wrong_ids,list) or not wrong_ids
+                or any(type(wrong) is not int or wrong < 1 for wrong in wrong_ids)
+                or len(wrong_ids) != len(set(wrong_ids))):
+            raise BaselineError('Список программ должен содержать разные положительные номера')
+        if not set(wrong_ids).issubset(ids):
+            raise BaselineError('В материалах нет всех выбранных программ')
+        ids=[wrong for wrong in ids if wrong in wrong_ids]
     return [local_target(directory, problem, wrong) for wrong in sorted(ids)]
 
 
@@ -139,7 +147,8 @@ def export_candidate(run_dir, pair_dir, target, source_hashes):
 
 def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=12,
              max_tokens=3072, timeout=2.0, resume=False, progress=None, model_record=None,
-             skills_dir=None, shared_skills=None, instructions=None, max_input_bytes=MAX_TEXT):
+             skills_dir=None, shared_skills=None, instructions=None, max_input_bytes=MAX_TEXT,
+             wrong_ids=None):
     if not 1 <= max_calls <= 300 or not 1 <= turns_per_program <= 30:
         raise BaselineError('Бюджет: 1..300 вызовов, 1..30 ходов на программу')
     if not 128 <= max_tokens <= 8192 or not 0 < timeout <= 10:
@@ -152,7 +161,7 @@ def run_task(task_dir, run_dir, client_factory, max_calls=30, turns_per_program=
         profile={'skills':resolve_skill_catalog(skills_dir,shared_skills),
                  'instructions':instructions,'max_input_bytes':max_input_bytes}
         profile_hash=hashlib.sha256(json.dumps(profile,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
-    targets = discover_task(task_dir)
+    targets = discover_task(task_dir,wrong_ids)
     run_dir = Path(run_dir).resolve()
     run_dir.mkdir(parents=True, exist_ok=True)
     source_hashes = {t.pair: t.source_hashes() for t in targets}

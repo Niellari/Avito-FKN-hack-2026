@@ -23,7 +23,8 @@ def load_config(profile_dir):
     fields = {'schema_version', 'task_id', 'materials_dir', 'model', 'temperature',
               'shared_skills', 'max_model_calls', 'turns_per_program', 'max_tokens',
               'program_timeout', 'max_input_bytes'}
-    if not isinstance(config, dict) or set(config) != fields:
+    if (not isinstance(config, dict) or not fields.issubset(config)
+            or set(config)-fields-{'programs'}):
         raise BaselineError('Поля config.json не соответствуют схеме профиля')
     bounds = {'task_id': (1, 10), 'max_model_calls': (1, 300),
               'turns_per_program': (1, 30), 'max_tokens': (128, 8192),
@@ -32,6 +33,12 @@ def load_config(profile_dir):
         raise BaselineError('Неизвестная версия профиля')
     if not isinstance(config['shared_skills'], list):
         raise BaselineError('shared_skills должен быть списком имён')
+    if 'programs' in config:
+        programs=config['programs']
+        if (not isinstance(programs,list) or not programs
+                or any(type(value) is not int or value < 1 for value in programs)
+                or len(programs) != len(set(programs))):
+            raise BaselineError('programs должен содержать разные положительные номера программ')
     for name, (low, high) in bounds.items():
         if type(config[name]) is not int or not low <= config[name] <= high:
             raise BaselineError(f'Поле {name}: требуется целое {low}..{high}')
@@ -55,7 +62,7 @@ def profile_material(profile_dir):
     catalog = resolve_skill_catalog(profile_dir/'skills', config['shared_skills'])
     prompt = (profile_dir/'prompt.md').read_text(encoding='utf-8')
     instructions = AUTONOMOUS_INSTRUCTIONS + '\n' + prompt
-    targets = discover_task(config['materials_dir'])
+    targets = discover_task(config['materials_dir'],config.get('programs'))
     if any(t.problem_id != config['task_id'] for t in targets):
         raise BaselineError('Номер задачи в материалах не совпадает с task_id')
     return config, catalog, instructions, targets
@@ -131,6 +138,7 @@ def start_profile(profile_dir, config, catalog, instructions, client_factory,
         timeout=config['program_timeout'], max_input_bytes=config['max_input_bytes'],
         resume=bool(resume), progress=progress, model_record=model_record,
         skills_dir=run_dir/'profile/skills', shared_skills=[], instructions=instructions,
+        wrong_ids=config.get('programs'),
     )
     return run_dir, state
 
@@ -153,7 +161,7 @@ def main(profile_dir=None, argv=None):
             if run_dir.parent != (profile_dir/'.runs').resolve():
                 raise BaselineError('Запуск должен находиться в .runs/ этого профиля')
             config, catalog, instructions = read_frozen_profile(profile_dir, run_dir)
-            targets = discover_task(config['materials_dir'])
+            targets = discover_task(config['materials_dir'],config.get('programs'))
         else:
             config, catalog, instructions, targets = profile_material(profile_dir)
         if args.max_model_calls is not None and not 1 <= args.max_model_calls <= 300:

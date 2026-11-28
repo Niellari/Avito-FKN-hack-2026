@@ -8,8 +8,9 @@
     "arithmetic",
     "complexity"
   ],
-  "max_model_calls": 30,
-  "turns_per_program": 12,
+  "programs": [1, 2, 3, 4],
+  "max_model_calls": 40,
+  "turns_per_program": 10,
   "max_tokens": 3072,
   "program_timeout": 2.0,
   "max_input_bytes": 131072

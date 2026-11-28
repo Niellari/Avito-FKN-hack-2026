@@ -21,6 +21,8 @@ TOOLS = {
                       'description': 'Загрузить инструкции из каталога. Общий core уже подключён. Можно вызвать повторно.'},
     'validate_input': {'args': {'input': 'полный stdin'}, 'description': 'Проверить формат и ограничения. Неизвестный контракт не подтверждается.'},
     'run_pair': {'args': {'input': 'полный stdin'}, 'description': 'Проверить вход и запустить программы с лимитами; получить фактические ответы.'},
+    'run_batch': {'args': {'inputs': ['полный stdin первого теста', 'полный stdin следующего теста']},
+                  'description': 'Проверить пакет от 1 до 8 самостоятельно составленных stdin. Пропускать недопустимые и уже проверенные входы; остановиться на первом подтверждённом расхождении.'},
     'save_candidate': {'args': {'input': 'полный stdin'}, 'description': 'Повторно проверить расхождение и сохранить локально. Не отправляет результат.'},
     'finish': {'args': {'reason': 'вывод'}, 'description': 'Завершить работу без нового результата.'},
 }
@@ -168,6 +170,24 @@ class LocalTools:
             return {'status':'finished','reason':args['reason']}
         if not self.selected:
             raise ValueError('сначала выбери скиллы через select_skills, можно пустой список с обоснованием')
+        if name == 'run_batch':
+            inputs=args['inputs']
+            if (not isinstance(inputs,list) or not 1 <= len(inputs) <= 8
+                    or any(not isinstance(value,str) for value in inputs)):
+                raise ValueError('inputs должен содержать от 1 до 8 строк stdin')
+            results=[]
+            for index,value in enumerate(inputs,1):
+                try:
+                    check=self.call('run_pair',{'input':value})
+                except UnsupportedValidation:
+                    raise
+                except (InvalidInput,ValueError) as error:
+                    check={'status':'invalid_input','error':str(error)}
+                results.append({'index':index,'result':check})
+                if check.get('confirmed'):
+                    return {'status':'batch_confirmed','confirmed':True,'input':value,
+                            'index':index,'results':results}
+            return {'status':'batch_completed','confirmed':False,'results':results}
         data=self.input_bytes(args)
         if name == 'validate_input':
             validate(self.validation_problem,data)
@@ -221,6 +241,8 @@ def dispatch_response(content,tools,auto_save):
             result={'validation_result':result, **tools.call('run_pair',request['args'])}
         if auto_save and request['tool'] in ('run_pair','validate_input') and result.get('confirmed'):
             result={'search_result':result, **tools.call('save_candidate',request['args'])}
+        if auto_save and request['tool']=='run_batch' and result.get('confirmed'):
+            result={'search_result':result, **tools.call('save_candidate',{'input':result['input']})}
         return result
     except UnsupportedValidation as error:
         return {'status':'validation_unsupported','error':str(error)}

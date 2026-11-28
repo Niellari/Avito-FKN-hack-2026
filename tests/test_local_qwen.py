@@ -76,6 +76,31 @@ class LocalQwenTest(unittest.TestCase):
             result=self.tools.call('run_pair',{'input':'8\n4\n'})
         self.assertEqual(result['status'],'duplicate_candidate')
 
+    def test_batch_skips_invalid_duplicates_and_saves_first_confirmed_input(self):
+        path=self.root/'batch.json'
+        path.write_text(json.dumps([
+            {'tool':'select_skills','args':{'names':['arithmetic'],'reason':'Пакетная проверка'}},
+            {'tool':'run_batch','args':{'inputs':['8\n4\n','0\n4\n','8\n4\n','6\n4\n','15\n5\n']}}
+        ]))
+        with patch.object(self.tools.runner,'run',wraps=self.tools.runner.run) as execution:
+            result=run_session(ReplayClient(path),self.tools,max_turns=2,auto_save=True)
+        self.assertEqual(result['status'],'saved_locally')
+        self.assertEqual((self.root/'runs/2-1.in').read_bytes(),b'6\n4\n')
+        self.assertEqual(execution.call_count,8)
+        log=json.loads((self.root/'runs/session.json').read_text())
+        batch=log['turns'][1]['result']['search_result']
+        self.assertEqual([r['result']['status'] for r in batch['results']],
+                         ['same','invalid_input','duplicate_candidate','different'])
+        self.assertEqual(batch['index'],4)
+        self.assertEqual(len(log['turns'][1]['result']['evidence']['checks']),2)
+
+    def test_batch_rejects_invalid_container_before_execution(self):
+        self.select()
+        for inputs in [[],['8\n4\n']*9,[1,2]]:
+            with patch.object(self.tools.runner,'run',side_effect=AssertionError('Не запускать')):
+                with self.assertRaises(ValueError):
+                    self.tools.call('run_batch',{'inputs':inputs})
+
     def test_timeout_and_output_truncation_do_not_confirm(self):
         self.select()
         ref=Execution('ok',0,b'2\n',b'',0.01)

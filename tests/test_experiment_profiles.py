@@ -41,6 +41,7 @@ class ExperimentProfilesTest(unittest.TestCase):
         skill.parent.mkdir(parents=True)
         skill.write_text('---\nname: task-strategy\ndescription: Локальная инструкция профиля.\n---\n'+body)
         config = json.loads((ROOT/'experiment/task_2/config.json').read_text())
+        config.pop('programs', None)
         config.update(materials_dir=str(self.materials), max_model_calls=6,
                       shared_skills=['arithmetic'], turns_per_program=4)
         (directory/'config.json').write_text(json.dumps(config))
@@ -134,15 +135,32 @@ class ExperimentProfilesTest(unittest.TestCase):
             with patch('task_agent.contract_for', return_value=2), contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(main(profile, ['--replay-dir', str(self.replays)]), 0)
 
+    def test_program_selection_is_respected_and_frozen(self):
+        profile = self.make_profile('a', 'Скилл')
+        path = profile/'config.json'
+        config = json.loads(path.read_text())
+        config['programs'] = [2]
+        path.write_text(json.dumps(config))
+        run, result = self.start(profile)
+        self.assertEqual(set(result['programs']), {'2-2'})
+        self.assertFalse((run/'candidates/2-1.in').exists())
+        config['programs'] = [1]
+        path.write_text(json.dumps(config))
+        _, resumed = self.start(profile, resume=run.name)
+        self.assertEqual(set(resumed['programs']), {'2-2'})
+
     def test_all_ten_profiles_discover_their_materials_without_execution(self):
         for task in range(1, 11):
             with self.subTest(task=task):
                 profile = ROOT/f'experiment/task_{task}'
-                expected = [SimpleNamespace(problem_id=task, pair=f'{task}-{w}') for w in range(1, 6)]
-                with patch('harness.discover_task', return_value=expected):
+                def fake_discover(directory, wrong_ids=None):
+                    return [SimpleNamespace(problem_id=task, pair=f'{task}-{w}')
+                            for w in (wrong_ids or range(1, 6))]
+                with patch('harness.discover_task', side_effect=fake_discover):
                     config, catalog, _, targets = profile_material(profile)
                 self.assertEqual(config['task_id'], task)
-                self.assertEqual([t.pair for t in targets], [f'{task}-{w}' for w in range(1, 6)])
+                self.assertEqual([t.pair for t in targets],
+                                 [f'{task}-{w}' for w in config.get('programs', range(1, 6))])
                 self.assertIn('core', catalog)
                 self.assertIn('task-strategy', catalog)
 

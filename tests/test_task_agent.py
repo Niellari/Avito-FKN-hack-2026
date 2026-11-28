@@ -72,6 +72,12 @@ class TaskAgentTest(unittest.TestCase):
         self.assertEqual(result['model_calls'], 0)
         self.assertTrue(all(e['status'] == 'validation_unsupported' for e in result['programs'].values()))
 
+    def test_unknown_selected_program_is_rejected(self):
+        with self.assertRaises(BaselineError):
+            discover_task(self.task,[3])
+        with self.assertRaises(BaselineError):
+            discover_task(self.task,[1,1])
+
     def test_resume_complete_never_calls_model_again(self):
         before = self.run_known(max_calls=6)
         with patch.object(self, 'factory', side_effect=AssertionError('Не повторять')):
