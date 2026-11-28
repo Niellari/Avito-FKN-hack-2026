@@ -8,10 +8,10 @@ import string
 import time
 import uuid
 
-from core import BaselineError, file_sha256
-from cpu_measure import measured_run
-from file_manager_check import parse_input, valid_output
-from local_agent import LocalTools
+from .runner import BaselineError, file_sha256
+from .cpu_measure import measured_run
+from .file_manager_check import parse_input, valid_output
+from .agent import LocalTools
 
 
 def budget(args,fields):

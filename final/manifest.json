@@ -8,8 +8,8 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Пять локальных контртестов в одном запуске.",
       "files": {
-        "address_tools.py": "4b079ac2d9d7938111126f91467c22ad2b9cd3ef8644814674210de326f293cf",
-        "config.json": "c8a5c6f0daad789876c67f782d8fd16f4edbd47a90636ba9b0ed3db97cc36fe1",
+        "address_tools.py": "6926bf9ff8102c2d3c233c98b64c9b8a9d36c1647430098a650cd6cc4854c75c",
+        "config.json": "3891f69c48211e5fddc6e68a9175d1043b21a02f29171c1419848c1a00afce77",
         "prompt.md": "505f29412cab6e45be43b8875fb56960311ab6d7154549cd18ce8f34495c19aa",
         "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
         "skills/core/SKILL.md": "66fb263cf124afe4d1102f252d69c187d4ad10ebdb0f43a34c6457cd3c72dc86",
@@ -24,8 +24,8 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Четыре обычных контртеста; для 2-5 CPU на большом пробельном префиксе, допустимость файла на платформе неизвестна.",
       "files": {
-        "config.json": "5fdc5ff95a00e27d8e497a9eb2b0a3adbbb5bcc1354a1ec9bda04109fcfa758d",
-        "gcd_tools.py": "c0a4b880b5e4809d6e5b4e01be3836d5d58767dbc2820395e7bb2ffc69aa7315",
+        "config.json": "d322e812dda17541fee339a13ec62108bb84614e468fe45ee5ae6ad1070de850",
+        "gcd_tools.py": "654dce6e6d2d3ed57ddfce4a4afacabd6caf0b1866e6c47fb5fc3fbd87d5c7f1",
         "prompt.md": "587ca7a08b72bd2a13d1031e75d50abd2e0f1c96d38b758f62999c4edb15b17e",
         "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
         "skills/complexity/SKILL.md": "678cb901a5eb61a436c0c1960552cfae58ad57ece9c68d07a797547fea69b695",
@@ -42,8 +42,8 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Подтверждены 3-1,3-3,3-5. CPU/хеш-инструменты и ограничение повторов требуют живой проверки после восстановления квоты.",
       "files": {
-        "config.json": "99e8d2736db9b32b7c4f5f109ecd46e501b63806873e9ad39611061118444665",
-        "file_tools.py": "a63ffe0dc716876cc28e18d72547e3fbd984a6e8dd9cadc4a3cd489141450820",
+        "config.json": "1f91273a4bf7acc80576ef71a3dec863571edc7d0c09485c98a1c5b82844520d",
+        "file_tools.py": "d57f0728cfed657ea338db91f4441d51a425c593b02061277c47759419f9c182",
         "prompt.md": "4f6136da27cde3a7f0f7d1d2c52099c001ec0232fb3f93745b23e2bb2fb7998f",
         "skills/core/SKILL.md": "faaec30cc98f7386a2875cf81972b9e914233b1fcb7c5cfbbc2d5008e3222a57",
         "skills/graphs/SKILL.md": "3bafc5b58fc993affa2f9b70cf82fc3dae55d027b3db79abb2168ef431c9bf2f",
@@ -59,7 +59,7 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
       "files": {
-        "config.json": "f74b06b21e6860e6c83dffa870fbdde33305661c4c21f213be96bd3812baf431",
+        "config.json": "e8179ac0aba5e23d400c62b50662d9f019c08d3977dc70123dde13b62ff18f08",
         "prompt.md": "ece9d49742626ada3eab977fceb16f9846dbebf70adb7fec1245595370f768b3",
         "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
         "skills/dynamic-programming/SKILL.md": "24607fa26dce30a7551dff7fb8e22521009810093472722a9bfe2ce8da66d892",
@@ -74,7 +74,7 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
       "files": {
-        "config.json": "b01a9a64c67ae3ba9f1217b433acf5921ddb234e46ea381195e98acd10d93060",
+        "config.json": "5ba061fb7942a1397f3f9af67f0b9c2716bfdfe4c129e2c8fc6756cc37a9e072",
         "prompt.md": "07e83a262ef630979bd557d20b2d38e077d46f088aa077f7c67a89a926a6f7e3",
         "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
         "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
@@ -89,8 +89,8 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Пять локальных контртестов в одном запуске.",
       "files": {
-        "card_tools.py": "8daa89ac52e5f6f3bf09fbca6f4e16ad920f5720c1d3800e5a0b187448cde6a9",
-        "config.json": "6f7082bcd5642eb4690e97edbb5504c4b38efc84c906be15428e56e96b76084a",
+        "card_tools.py": "15b07dfb18b5faa3d1ad1bb51595342f226866668c6774544b0b8f32a59c9fa8",
+        "config.json": "4ee5f9a7231ac70cab7cdfe1958ff6d17fb6f14bb9efd53b1a0a9ec84a2eb99b",
         "prompt.md": "5028dae1b634f8215e37330f47dc81f44a58f55c1cfc071dbcfdf17ebc5c9c4e",
         "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
         "skills/card-arithmetic/SKILL.md": "6566776b634bfc0b6e56f396e0531689ebb8521cdbeda6a14eff922776a9e04a",
@@ -108,7 +108,7 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
       "files": {
-        "config.json": "eaf73328cdb476abaae442985f55c5b8268b4ca378a73a54632d6bc4a04c9ea3",
+        "config.json": "c3e979f23f887a1de799a02b10cd5811547966c58eb34ff196754d4a15b413a6",
         "prompt.md": "6efb45036b0465738dabd3525f8c9429c7da7840a5ca8e34174a56960ec84f40",
         "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
         "skills/graphs/SKILL.md": "3bafc5b58fc993affa2f9b70cf82fc3dae55d027b3db79abb2168ef431c9bf2f",
@@ -123,7 +123,7 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
       "files": {
-        "config.json": "b8c183eb51514a4049af79ef741907a58dc4271556a64362e31f96e7b1fa9a6d",
+        "config.json": "9664614d17c0f009de7edb9e3db21e7b4e91c1eb63ef83fffc02e6a017b167eb",
         "prompt.md": "0752c04faf956eaa618d4494cab7d334ea763f1a9972c5fbbfbfdcd18824c2b4",
         "skills/complexity/SKILL.md": "678cb901a5eb61a436c0c1960552cfae58ad57ece9c68d07a797547fea69b695",
         "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
@@ -140,7 +140,7 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
       "files": {
-        "config.json": "6336d5153040394b2378beedc729bdf603d8c2a83e4200835d6ef1d1e4168950",
+        "config.json": "e9ac91e5a2a131d0fc2a45302a65289aa0815e1003bcf9f2650aa23c7d35886f",
         "prompt.md": "8c814d657e80d5fb11c9cd055d76063d4bf2a03ff2d9486ff21684934ab8d016",
         "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
         "skills/complexity/SKILL.md": "678cb901a5eb61a436c0c1960552cfae58ad57ece9c68d07a797547fea69b695",
@@ -156,7 +156,7 @@
       "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
       "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
       "files": {
-        "config.json": "33863f72d4f58b1a899083ce2592d734d7cfcd372da7aaedb5267dbb46a36d0b",
+        "config.json": "d0ea12442358a2c0afaa49e7ce8890073d7f5691fa7b06516a160ddbf76568c6",
         "prompt.md": "aebcdf2ae6b61b34e20bd7173779ccb3398c37b4cc861979b8457f3e398656b1",
         "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
         "skills/geometry/SKILL.md": "f90fc6a229d391e9e5ee3770c8abce549f5cfa77f7beac36e0e8d842701a4b79",
@@ -166,5 +166,23 @@
       "catalog_sha256": "ee3e084bc5fa6cae42129649527b51e3ff01af7afe00a3e2cf8c9287da5985e2",
       "instructions_sha256": "f7878aa9dfeaf5380ce4db4da5de79f52b4fbf3863ec627f75bcb1f178298f20"
     }
+  },
+  "runtime_version": 1,
+  "self_contained": true,
+  "runtime_files": {
+    "engine/__init__.py": "32e12d65e82f6fe744ec56e1b4a2a9491612b083255c3ed138a91919732ab528",
+    "engine/agent.py": "6d1341b64194b4501af5c08b347bec1992ae8ea6edcaeebab35633cea4622da4",
+    "engine/contracts.json": "b3a876f008ff3736e630187177ea457bafe1637d2a853835115561ac561a9edb",
+    "engine/cpu_measure.py": "6f4defa578f5c0626025b7d54dbe9ae540560bb981a5456d48a8a710a583e42c",
+    "engine/entry.py": "791cb5c3472d20737664666d72794ed4ca54d63988611adb7292bc6ecb57b4e9",
+    "engine/file_manager_check.py": "fa2e6599668a185b94a6bc0d058749ead8eeb07f3a5eae2124268d317161a74e",
+    "engine/harness.py": "a72e1ebea2af16cd22d62ed19a19d2f6cfad740fda1f62a4c4e8c0f887c34a5d",
+    "engine/input_checks.py": "a4c70ad044925d9514ada661ccfc1fc0f28cd084e2962b8bfc38b104d2c8de66",
+    "engine/model_client.py": "4525cfb87689c160ecec807ee3df79ae02f94a444ceb53e1e03fdf3c0c60f046",
+    "engine/runner.py": "b7b66f6ac33f2f9e1dbaca7a7c96e85827bca58829ba5f3c325af9df212ae949",
+    "engine/storage.py": "69f493360a8b3463d91c602284db6d48f5aa54745f281aa85d913d2a4f06c932",
+    "engine/task_agent.py": "7e2574e3e5a90d1e8b3064e80f32bc8bffc345b61fa84bffda51480c1bba8244",
+    "engine/tools.py": "46eb12dd3cc0c9ec265961279cba18b1b212aa7f2d026a7e9be1b776ec0c0e03",
+    "engine/validation.py": "2a20b26ab4ddfc238bc6f6ee57c10710072ccc26f27305042dd61b948c60a0df"
   }
 }

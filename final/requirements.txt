@@ -1,0 +1,2 @@
+# Python 3.10+; runtime and tests use only the standard library.
+# A C++17 compiler is required for C++ programs; POSIX wait4 is used for CPU probes.

@@ -17,6 +17,8 @@ official/problems.zip
 # Финальные журналы содержат исходники задач и ответы модели.
 /final/.runs/
 /final/profiles/task_*/.runs/
+/final/materials/
+/final/.secrets/
 
 # Временный файл атомарной сборки архива.
 baseline/submission.zip.tmp

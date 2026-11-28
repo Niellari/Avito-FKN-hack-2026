@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "task_id": 2,
-  "materials_dir": "../../../tasks/task_2",
+  "materials_dir": "../../materials/task_2",
   "model": "Qwen/Qwen3-Coder-Next",
   "temperature": 0.4,
   "shared_skills": [],

@@ -11,11 +11,11 @@
 Единый автономный запуск Qwen находится в [`final/`](final/README.md):
 
 ```bash
-python3 final/run.py --all --inspect
-python3 final/run.py --task 1 --model-api
+python3 final/run.py inspect --materials ./tasks
+python3 final/run.py solve --tasks 1 --materials ./tasks --key-file ./.secrets/participant.token
 ```
 
-Он ищет и подтверждает входы локально; отправка результатов в нём не включена.
+Папка `final/` самостоятельна: движок, скиллы и инструменты находятся внутри неё. Материалы и ключ передаются снаружи. Агент ищет и подтверждает входы локально; отправка результатов в нём не включена.
 Степень проверки каждого профиля и команды продолжения указаны в `final/README.md`.
 
 Нужен Python 3.10+; зависимости вне стандартной библиотеки пока не требуются.

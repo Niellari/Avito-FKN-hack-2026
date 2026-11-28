@@ -7,9 +7,9 @@ import random
 import time
 import uuid
 
-from core import BaselineError
-from local_agent import LocalTools
-from local_validation import InvalidInput, validate
+from .runner import BaselineError
+from .agent import LocalTools
+from .validation import InvalidInput, validate
 
 
 def integers(values, name, low, high, max_length=64):
