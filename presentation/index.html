@@ -24,14 +24,19 @@
 <article><p class="eyebrow">Оптимизация</p><h3>DP</h3><p>Смысл состояния,<br>базовые случаи,<br>переходы и порядок<br>обновления массива.</p></article>
 <article><p class="eyebrow">Обработка данных</p><h3>Строки и парсинг</h3><p>Границы строк,<br>разделители,<br>особенности чтения<br>и сравнения данных.</p></article>
 </div><p class="skills-more">Отдельные скиллы есть также для арифметики,<br>геометрии и оценки сложности алгоритмов.</p>
-<footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>04 / 09</span></footer></section><section class="slide " id="slide-5" aria-label="Слайд 5: От архива задач до отправки"><header><h2>От архива задач до отправки</h2><p class=subtitle>Конечный контур Closed Harness</p></header>
-<div class="pipeline">
- <article><span class="step-index">01</span><h3>Архив задач</h3><p>Условие и эталон<br>Пять проверяемых<br>программ</p></article><div class="arrow">→</div>
- <article><span class="step-index">02</span><h3>Поиск Qwen</h3><p>Аналитик<br>Конструктор<br>Ремонтник</p></article><div class="arrow">→</div>
- <article><span class="step-index">03</span><h3>Проверка</h3><p>Запуск программ<br>Сравнение вывода<br>Повторный запуск</p></article><div class="arrow">→</div>
- <article><span class="step-index">04</span><h3>ZIP и client.py</h3><p>Сборка архива<br>Встроенный клиент<br>Автоотправка</p></article>
-</div><div class="feedback"><span>←</span><p>Если попытка не сработала,<br>возвращаем модели факты запуска</p></div>
-<div class="bottom-note">Python 3.12 и C++17. Результаты компиляции кешируются.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>05 / 09</span></footer></section><section class="slide " id="slide-6" aria-label="Слайд 6: Как развивалось решение"><header><h2>Как развивалось решение</h2></header>
+<footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>04 / 09</span></footer></section><section class="slide iteration-slide" id="slide-5" aria-label="Слайд 5: Итеративный поиск контртестов"><header><h2>Итеративный поиск контртестов</h2></header>
+<div class="iteration-flow">
+<article class="iteration-sources"><h3>Qwen · аналитик</h3><p>Анализирует код<br>и предлагает гипотезу.</p><h3 class="fuzzer-label">Фаззер</h3><p>Тоже делает попытки:<br>генерирует входы и примеры.</p></article>
+<span class="iteration-arrow first" aria-hidden="true">→</span>
+<article class="iteration-builder"><h3>Qwen · конструктор</h3><p>Реализует гипотезу<br>или развивает результат<br>фаззера в новый вход.</p></article>
+<span class="iteration-arrow second" aria-hidden="true">→</span>
+<article class="iteration-check"><h3>Локальная проверка</h3><p>Запускаем эталон<br>и проверяемую программу.<br>Сравниваем результаты.</p><div class="iteration-success"><strong>Есть расхождение</strong><p>Повторяем проверку<br>и сохраняем контртест.</p></div></article>
+</div>
+<div class="iteration-return" aria-label="Если попытка не сработала, результаты поступают ремонтнику Qwen, затем цикл повторяется">
+<svg class="iteration-loop" viewBox="0 0 1428 210" aria-hidden="true"><defs><marker id="loop-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="currentColor" stroke-width="1.5"/></marker></defs><path d="M 1190 0 V 150 H 200 V 40" fill="none" stroke="currentColor" stroke-width="2.5" marker-end="url(#loop-arrow)"/></svg>
+<p class="iteration-failed">Не получилось</p><div class="iteration-repair"><h3>Qwen · ремонтник</h3><p>Получает факты запуска, меняет гипотезу или вход</p></div>
+</div><p class="iteration-summary">Не получилось с первого раза — повторяем цикл с учётом результатов.</p>
+<footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>05 / 09</span></footer></section><section class="slide " id="slide-6" aria-label="Слайд 6: Как развивалось решение"><header><h2>Как развивалось решение</h2></header>
 <div class="three-cols evolution">
  <article><p class="eyebrow">01 / Исходный бейслайн</p><h3 class="big-number">5<span>/50</span></h3><p>Короткие входы подбирали<br>вручную для пяти программ.</p></article>
  <article><p class="eyebrow">02 / Анализ кода</p><h3 class="feature">Подключили<br>Qwen</h3><p>Модель анализирует код<br>и предлагает входы<br>для проверки.</p></article>

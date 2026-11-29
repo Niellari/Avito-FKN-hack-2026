@@ -86,3 +86,21 @@ body:hover .keyboard-hint{opacity:.9}.nav-controls{opacity:0;transition:opacity 
 .skills-flow h3{font-size:40px;margin-bottom:28px}
 .skills-flow article>p:last-child{font-size:29px;line-height:1.4}
 .skills-more{margin-top:auto;border-top:1.5px solid var(--border);padding-top:25px;color:var(--text-muted);font-size:27px;line-height:1.4}
+
+/* Итеративная схема: роли Qwen, фаззер и возврат фактов запуска. */
+.iteration-flow{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;gap:100px;margin-top:61px;min-height:321px}
+.iteration-flow h3{font-size:34px;letter-spacing:-.035em;white-space:nowrap}
+.iteration-flow p{font-size:28px;line-height:1.38;margin-top:23px}
+.iteration-sources .fuzzer-label{margin-top:30px;font-size:32px}
+.iteration-sources .fuzzer-label+p{margin-top:15px}
+.iteration-arrow{position:absolute;top:3px;color:var(--primary);font-size:45px;line-height:1}
+.iteration-arrow.first{left:29.4%}.iteration-arrow.second{left:65.1%}
+.iteration-success{margin-top:30px;border-top:1.5px solid var(--border);padding-top:17px}
+.iteration-success strong{font-size:25px;font-weight:650;color:var(--text)}
+.iteration-success p{margin-top:9px;font-size:25px}
+.iteration-return{height:200px;position:relative;margin-top:22px}
+.iteration-loop{position:absolute;inset:0;width:100%;height:210px;color:var(--primary);overflow:visible}
+.iteration-failed{position:absolute;left:1080px;top:27px;padding:5px 12px;background:var(--bg);font-size:24px;color:var(--text-muted);white-space:nowrap}
+.iteration-repair{position:absolute;left:355px;top:107px;min-width:680px;text-align:center;padding:0 25px;background:var(--bg)}
+.iteration-repair h3{font-size:33px}.iteration-repair p{font-size:25px;line-height:1.35;margin-top:11px;color:var(--text-muted)}
+.iteration-summary{font-size:27px;line-height:1.35;margin-top:auto;color:var(--text)}
