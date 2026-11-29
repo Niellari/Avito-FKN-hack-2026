@@ -78,3 +78,11 @@ body:hover .keyboard-hint{opacity:.9}.nav-controls{opacity:0;transition:opacity 
 .fuzz-flow h3{font-size:40px;margin-bottom:38px}
 .fuzz-flow article>p:last-child{font-size:29px;line-height:1.45}
 .fuzz-takeaway{margin-top:auto;border-top:1.5px solid var(--border);padding-top:27px;color:var(--text-muted);font-size:29px;line-height:1.4}
+
+/* Выбор предметного скилла после анализа условия и кода. */
+.skills-intro{font-size:30px;line-height:1.4;margin-top:30px;color:var(--text-muted)}
+.skills-flow{margin-top:50px;min-height:310px}
+.skills-flow .eyebrow{margin-bottom:24px;font-size:24px}
+.skills-flow h3{font-size:40px;margin-bottom:28px}
+.skills-flow article>p:last-child{font-size:29px;line-height:1.4}
+.skills-more{margin-top:auto;border-top:1.5px solid var(--border);padding-top:25px;color:var(--text-muted);font-size:27px;line-height:1.4}
