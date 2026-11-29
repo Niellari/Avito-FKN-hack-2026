@@ -1,0 +1,27 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "train",
+  "selection_status": "metadata_and_statement_candidates_not_verified_pairs",
+  "first_wave": [1908, 1502, 2104, 2004, 1601, 1409, 1704, 2106, 2202, 1204],
+  "expansion": [1202, 1306, 1702, 1708, 1808, 2003, 2300, 2408],
+  "specialized_reserve": [1104, 1302, 1400, 1508, 1907, 2200],
+  "holdout": [1207, 1308, 1705, 1903, 2008, 2404, 3607],
+  "russian_language_probes": [
+    {
+      "title": "Циклическая строка",
+      "url": "https://informatics.mccme.ru/mod/statements/view.php?id=241",
+      "use": "русское условие и строковый алгоритм; проверяемые программы ещё не отобраны"
+    },
+    {
+      "title": "Хеширование",
+      "url": "https://informatics.mccme.ru/mod/statements/view.php?id=601",
+      "use": "русское условие и последовательность операций; проверяемые программы ещё не отобраны"
+    },
+    {
+      "title": "Получи дерево",
+      "url": "https://informatics.mccme.ru/mod/statements/view.php?chapterid=182",
+      "use": "русское условие и неоднозначный конструктивный ответ; нужен checker"
+    }
+  ]
+}

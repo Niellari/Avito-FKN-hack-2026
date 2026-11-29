@@ -36,6 +36,8 @@
 
 | 2026-11-28 | [Турниры большего размера](2026-11-28-tournament-scaling.md) | [#16](https://github.com/streetsoulZIP/FKN-hack/issues/16) | пара `7-5` официально принята | Для `7-5` найден допустимый вход с шестью командами; независимый общий результат 31/50 | [`solutions/tournament_scaling/`](../solutions/tournament_scaling/README.md) |
 
+| 2026-11-29 | [Пул задач для проверки переноса](2026-11-29-transfer-task-pool.md) | [#31](https://github.com/streetsoulZIP/FKN-hack/issues/31) | кандидаты отобраны, пары не проверялись | 24 кандидата, 7 отложенных задач, 3 русскоязычных зонда; 300 пар — потолок, а не цель | [выборка](future_task_pool/selection.json), [исходный срез](future_task_pool/source_sample.json) |
+
 ## Как добавить
 
 1. Создайте или получите claim на карточку `[FKN-EXP]`.
