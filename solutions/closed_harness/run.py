@@ -20,9 +20,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "solutions" / "llm_baseline"))
 
-from agent import CountertestAgent  # noqa: E402
+from agent import CountertestAgent, SYSTEM_PROMPT as LEGACY_SYSTEM_PROMPT  # noqa: E402
 from api import ApiSettings, Completion, DEFAULT_ENDPOINT, DEFAULT_MODEL, OpenAIChatClient  # noqa: E402
 from core import BaselineError, CandidateCheck, ProgramRunner, load_target  # noqa: E402
+from prompting import MAX_INPUT_BYTES, SYSTEM_PROMPT, PromptedClient  # noqa: E402
 
 
 CPP_FLAGS = ("-std=c++17", "-O2", "-pipe", "-fmax-errors=3")
@@ -150,10 +151,16 @@ def worker(args) -> int:
             if client is None:
                 summary[pair] = "no_replay_response"
                 continue
+            if args.prompt_mode == "template":
+                client = PromptedClient(client, run_dir / "raw_model", pair)
+            prompt = SYSTEM_PROMPT if args.prompt_mode == "template" else LEGACY_SYSTEM_PROMPT
             agent = CountertestAgent(client, runner, run_dir / "model_runs",
                                      run_dir / "countertests", {"endpoint": DEFAULT_ENDPOINT,
-                                     "model": DEFAULT_MODEL, "replay": replay is not None},
-                                     max_candidates_per_call=8, max_input_bytes=4096,
+                                     "model": DEFAULT_MODEL, "replay": replay is not None,
+                                     "prompt_mode": args.prompt_mode,
+                                     "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest()},
+                                     max_candidates_per_call=8,
+                                     max_input_bytes=MAX_INPUT_BYTES if args.prompt_mode == "template" else 4096,
                                      confirmations=2, max_completion_tokens=2048)
             result = agent.search(target, rounds=1)
             summary[pair] = result.status
@@ -199,6 +206,7 @@ def main(argv=None) -> int:
     parser.add_argument("--client", type=Path, default=Path("client.py"),
                         help="Выданный организаторами client.py (по умолчанию ./client.py)")
     parser.add_argument("--replay-dir", type=Path, help="Локальные ответы модели <пара>.txt для проверки без API")
+    parser.add_argument("--prompt-mode", choices=("template", "direct"), default="template")
     parser.add_argument("--python", default=sys.executable)
     parser.add_argument("--compiler", default=shutil.which("g++"))
     parser.add_argument("client_args", nargs=argparse.REMAINDER,
@@ -232,6 +240,7 @@ def main(argv=None) -> int:
             command = [args.python, "-B", str(Path(__file__).resolve()), "_worker",
                        "--root", str(folders[task].parent), "--task", str(task),
                        "--run-dir", str(task_dir), "--python", args.python]
+            command += ["--prompt-mode", args.prompt_mode]
             if args.compiler:
                 command += ["--compiler", args.compiler]
             if args.replay_dir:
@@ -287,6 +296,7 @@ def worker_main(argv) -> int:
     parser.add_argument("--python", required=True)
     parser.add_argument("--compiler")
     parser.add_argument("--replay-dir")
+    parser.add_argument("--prompt-mode", choices=("template", "direct"), required=True)
     return worker(parser.parse_args(argv))
 
 
