@@ -42,9 +42,11 @@ def main() -> None:
             (replay / f"{number}-1.txt").write_text(json.dumps(response, ensure_ascii=False), encoding="utf-8")
         client = root / "client.py"
         client.write_text(
-            "import json,sys,zipfile\n"
+            "import hashlib,json,sys,zipfile\n"
             "from pathlib import Path\n"
             "assert sys.argv[1] == 'submit'\n"
+            "assert sys.argv[3] == '--key'\n"
+            "assert sys.argv[4] == hashlib.sha256(Path(sys.argv[2]).read_bytes()).hexdigest()\n"
             "with zipfile.ZipFile(sys.argv[2]) as z:\n"
             "    assert 1 <= len(z.namelist()) <= 2\n"
             "    assert all(n in ('1-1.in', '2-1.in', '3-1.in') for n in z.namelist())\n"
@@ -52,6 +54,7 @@ def main() -> None:
             "Path(__file__).with_suffix('.receipt').write_text(json.dumps({'called': True}))\n",
             encoding="utf-8",
         )
+        single_archive_hash = None
         for label, source, selected, count in (
             ("archive", archive_path, [], 2),
             ("single_dir", root / "materials" / "1", ["--task", "1"], 1),
@@ -67,6 +70,8 @@ def main() -> None:
             output = json.loads(result.stdout)
             assert output["candidates"] == count and output["client_exit"] == 0
             assert json.loads(receipt.read_text(encoding="utf-8"))["called"]
+            if label == "single_dir":
+                single_archive_hash = output["archive_sha256"]
             print(json.dumps({"smoke": label, "archive_entries": count,
                               "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
 
@@ -94,11 +99,12 @@ def main() -> None:
             interceptor = root / "interceptor"
             interceptor.mkdir()
             (interceptor / "sitecustomize.py").write_text(
-                "import io, json, os, urllib.request, zipfile\n"
+                "import hashlib, io, json, os, urllib.request, zipfile\n"
                 "from pathlib import Path\n"
                 "def intercept(request, timeout=None):\n"
                 "    assert request.full_url == 'https://hack-contest.hse-hack-club.ru/api/v1/submissions'\n"
                 "    assert request.get_header('Authorization') == 'Bearer smoke-token'\n"
+                "    assert dict((k.lower(), v) for k, v in request.header_items())['idempotency-key'] == hashlib.sha256(request.data).hexdigest()\n"
                 "    with zipfile.ZipFile(io.BytesIO(request.data)) as z:\n"
                 "        assert z.namelist() == ['1-1.in']\n"
                 "    Path(os.environ['FKN_CLIENT_RECEIPT']).write_text('called')\n"
@@ -119,6 +125,7 @@ def main() -> None:
                 raise RuntimeError(f"official client dry-run failed: {result.stderr[-1000:]}")
             output = json.loads(result.stdout)
             assert output["client_exit"] == 0 and official_receipt.read_text() == "called"
+            assert output["archive_sha256"] == single_archive_hash
             client_output = Path(output["archive"]).parent / "client.stdout"
             assert json.loads(client_output.read_text())["submission_id"] == "smoke-id"
             print(json.dumps({"smoke": "official_client_dry_run", "archive_entries": 1,
