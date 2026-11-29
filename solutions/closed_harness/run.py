@@ -205,7 +205,7 @@ def main(argv=None) -> int:
                         help="При необходимости: аргументы после -- с {archive}")
     args = parser.parse_args(argv)
     client_args = args.client_args[1:] if args.client_args[:1] == ["--"] else args.client_args
-    client_args = client_args or ["submit", "{archive}"]
+    client_args = client_args or ["submit", "{archive}", "--key", "{key}"]
     if not args.client.is_file() or "{archive}" not in client_args:
         parser.error("Нужен существующий client.py; аргументы должны содержать {archive}")
     load_token()
@@ -245,12 +245,18 @@ def main(argv=None) -> int:
         archive_path = run_dir / "submission.zip"
         with zipfile.ZipFile(archive_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
             for candidate in candidates:
-                archive.write(candidate, candidate.name)
+                entry = zipfile.ZipInfo(candidate.name, (1980, 1, 1, 0, 0, 0))
+                entry.compress_type = zipfile.ZIP_DEFLATED
+                entry.create_system = 3
+                entry.external_attr = 0o644 << 16
+                archive.writestr(entry, candidate.read_bytes())
+        archive_hash = hashlib.sha256(archive_path.read_bytes()).hexdigest()
         remaining = min(CLIENT_SECONDS, deadline - time.monotonic())
         if remaining <= 0:
             raise BaselineError("Не осталось времени для client.py")
         command = [args.python, "-B", str(args.client.resolve()),
-                   *[str(archive_path) if arg == "{archive}" else arg for arg in client_args]]
+                   *[str(archive_path) if arg == "{archive}" else archive_hash if arg == "{key}"
+                     else arg for arg in client_args]]
         code, timed_out = bounded_call(command, remaining,
                                        run_dir / "client.stdout", run_dir / "client.stderr")
         pair_status = {}
@@ -260,7 +266,7 @@ def main(argv=None) -> int:
                 pair_status.update(json.loads(status_file.read_text(encoding="utf-8")))
         result = {"tasks": tasks, "task_results": task_results, "pair_status": pair_status,
                   "candidates": len(candidates), "archive": str(archive_path),
-                  "archive_sha256": hashlib.sha256(archive_path.read_bytes()).hexdigest(),
+                  "archive_sha256": archive_hash, "idempotency_key": archive_hash,
                   "client_exit": code, "client_timeout": timed_out,
                   "elapsed_seconds": round(time.monotonic() - started, 2),
                   "official_acceptance_verified": False}
