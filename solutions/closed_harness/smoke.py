@@ -1,7 +1,10 @@
 """Exercise archive input, candidate checking, ZIP writing, and client invocation."""
 
+import argparse
 import json
+import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -12,6 +15,10 @@ HERE = Path(__file__).resolve().parent
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--official-client", type=Path,
+                        help="Проверить выданный client.py с перехватом сети")
+    args = parser.parse_args()
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary)
         for number in (1, 2):
@@ -40,7 +47,7 @@ def main() -> None:
             "assert sys.argv[1] == 'submit'\n"
             "with zipfile.ZipFile(sys.argv[2]) as z:\n"
             "    assert 1 <= len(z.namelist()) <= 2\n"
-            "    assert all(n in ('1-1.in', '2-1.in') for n in z.namelist())\n"
+            "    assert all(n in ('1-1.in', '2-1.in', '3-1.in') for n in z.namelist())\n"
             "    assert all(z.read(n) == b'1\\n' for n in z.namelist())\n"
             "Path(__file__).with_suffix('.receipt').write_text(json.dumps({'called': True}))\n",
             encoding="utf-8",
@@ -61,6 +68,60 @@ def main() -> None:
             assert output["candidates"] == count and output["client_exit"] == 0
             assert json.loads(receipt.read_text(encoding="utf-8"))["called"]
             print(json.dumps({"smoke": label, "archive_entries": count,
+                              "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
+
+        if shutil.which("g++"):
+            task = root / "materials" / "3"
+            task.mkdir()
+            (task / "statement.md").write_text("Для целого n выведите n + 1.\n", encoding="utf-8")
+            source = "#include <iostream>\nint main() { int n; std::cin >> n; std::cout << n + OFFSET << '\\n'; }\n"
+            (task / "3-correct.cpp").write_text(source.replace("OFFSET", "1"), encoding="utf-8")
+            (task / "3-1.cpp").write_text(source.replace("OFFSET", "2"), encoding="utf-8")
+            (replay / "3-1.txt").write_text(json.dumps(response, ensure_ascii=False), encoding="utf-8")
+            receipt.unlink(missing_ok=True)
+            command = [sys.executable, "-B", str(HERE / "run.py"), "--input", str(task),
+                       "--client", str(client), "--replay-dir", str(replay)]
+            result = subprocess.run(command, text=True, capture_output=True, timeout=30, check=False)
+            if result.returncode:
+                raise RuntimeError(f"cpp smoke failed: {result.stderr[-1000:]}")
+            output = json.loads(result.stdout)
+            assert output["candidates"] == 1 and output["client_exit"] == 0
+            assert json.loads(receipt.read_text(encoding="utf-8"))["called"]
+            print(json.dumps({"smoke": "cpp", "archive_entries": 1,
+                              "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
+
+        if args.official_client:
+            interceptor = root / "interceptor"
+            interceptor.mkdir()
+            (interceptor / "sitecustomize.py").write_text(
+                "import io, json, os, urllib.request, zipfile\n"
+                "from pathlib import Path\n"
+                "def intercept(request, timeout=None):\n"
+                "    assert request.full_url == 'https://hack-contest.hse-hack-club.ru/api/v1/submissions'\n"
+                "    assert request.get_header('Authorization') == 'Bearer smoke-token'\n"
+                "    with zipfile.ZipFile(io.BytesIO(request.data)) as z:\n"
+                "        assert z.namelist() == ['1-1.in']\n"
+                "    Path(os.environ['FKN_CLIENT_RECEIPT']).write_text('called')\n"
+                "    return io.BytesIO(json.dumps({'submission_id': 'smoke-id'}).encode())\n"
+                "urllib.request.urlopen = intercept\n",
+                encoding="utf-8",
+            )
+            official_receipt = root / "official-receipt"
+            environment = os.environ.copy()
+            environment.update(HACK_TOKEN="smoke-token", PYTHONPATH=str(interceptor),
+                               FKN_CLIENT_RECEIPT=str(official_receipt))
+            command = [sys.executable, "-B", str(HERE / "run.py"), "--input",
+                       str(root / "materials" / "1"), "--client", str(args.official_client),
+                       "--replay-dir", str(replay)]
+            result = subprocess.run(command, text=True, capture_output=True,
+                                    timeout=30, check=False, env=environment)
+            if result.returncode:
+                raise RuntimeError(f"official client dry-run failed: {result.stderr[-1000:]}")
+            output = json.loads(result.stdout)
+            assert output["client_exit"] == 0 and official_receipt.read_text() == "called"
+            client_output = Path(output["archive"]).parent / "client.stdout"
+            assert json.loads(client_output.read_text())["submission_id"] == "smoke-id"
+            print(json.dumps({"smoke": "official_client_dry_run", "archive_entries": 1,
                               "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
 
 
