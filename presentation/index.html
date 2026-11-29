@@ -6,24 +6,24 @@
 <div class="cover-grid">
  <div class="cover-copy"><div class="accent-line"></div><h1>Автоматический<br>поиск контртестов</h1><p class="cover-sub">LLM и алгоритмический поиск</p></div>
  <div class="cover-result"><p class="overline">Два открытых комплекта</p><div class="hero-number">74<span>/75</span></div><p class="result-description">официально принятых<br>контртестов</p><div class="result-details"><p><strong>50/50</strong><span>онлайн</span></p><p><strong>24/25</strong><span>новый очный комплект</span></p></div></div>
-</div><p class="team">Команда «Фича»</p><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>01 / 07</span></footer></section><section class="slide " id="slide-2" aria-label="Слайд 2: Как развивалось решение"><header><h2>Как развивалось решение</h2></header>
-<div class="three-cols evolution">
- <article><p class="eyebrow">01 / Исходный бейслайн</p><h3 class="big-number">5<span>/50</span></h3><p>Короткие входы подбирали<br>вручную для пяти программ.</p></article>
- <article><p class="eyebrow">02 / Анализ кода</p><h3 class="feature">Подключили<br>Qwen</h3><p>Модель анализирует код<br>и предлагает входы<br>для проверки.</p></article>
- <article><p class="eyebrow">03 / Расширение поиска</p><h3 class="feature">Добавили<br>алгоритмы</h3><p>Генераторы входов<br>и повторная проверка<br>накопленных кандидатов.</p></article>
-</div><div class="bottom-note">Уже в бейслайне скрипты запускали обе программы, сравнивали ответы,<br>собирали ZIP и отправляли его на платформу.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>02 / 07</span></footer></section><section class="slide " id="slide-3" aria-label="Слайд 3: От архива задач до отправки"><header><h2>От архива задач до отправки</h2><p class=subtitle>Конечный контур Closed Harness</p></header>
+</div><p class="team">Команда «Фича»</p><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>01 / 07</span></footer></section><section class="slide " id="slide-2" aria-label="Слайд 2: Три роли одной Qwen"><header><h2>Три роли одной Qwen</h2><p class=subtitle>Одна Qwen3-Coder-Next, три разных поручения</p></header>
+<div class="three-cols roles">
+ <article><p class="eyebrow">01</p><h3>Аналитик</h3><blockquote>«Где программа<br>может ошибиться?»</blockquote><p>Читает условие и код.<br>Передаёт гипотезу:<br>где возможна ошибка<br>и как её вызвать.</p></article>
+ <article><p class="eyebrow">02</p><h3>Конструктор</h3><blockquote>«Каким входом<br>это проверить?»</blockquote><p>Проверяет идею по коду.<br>Готовит до 8 входов<br>и передаёт их<br>на локальную проверку.</p></article>
+ <article><p class="eyebrow">03</p><h3>Ремонтник</h3><blockquote>«Почему попытка<br>не сработала?»</blockquote><p>Изучает результат запуска.<br>Меняет вход или гипотезу<br>и предлагает<br>новую попытку.</p></article>
+</div><div class="bottom-note">Программы запускает харнесс. Ремонтник получает результаты проверки<br>и готовит следующую попытку.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>02 / 07</span></footer></section><section class="slide " id="slide-3" aria-label="Слайд 3: От архива задач до отправки"><header><h2>От архива задач до отправки</h2><p class=subtitle>Конечный контур Closed Harness</p></header>
 <div class="pipeline">
  <article><span class="step-index">01</span><h3>Архив задач</h3><p>Условие и эталон<br>Пять проверяемых<br>программ</p></article><div class="arrow">→</div>
  <article><span class="step-index">02</span><h3>Поиск Qwen</h3><p>Аналитик<br>Конструктор<br>Ремонтник</p></article><div class="arrow">→</div>
  <article><span class="step-index">03</span><h3>Проверка</h3><p>Запуск программ<br>Сравнение вывода<br>Повторный запуск</p></article><div class="arrow">→</div>
  <article><span class="step-index">04</span><h3>ZIP и client.py</h3><p>Сборка архива<br>Встроенный клиент<br>Автоотправка</p></article>
 </div><div class="feedback"><span>←</span><p>Если попытка не сработала,<br>возвращаем модели факты запуска</p></div>
-<div class="bottom-note">Python 3.12 и C++17. Результаты компиляции кешируются.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>03 / 07</span></footer></section><section class="slide " id="slide-4" aria-label="Слайд 4: Три роли одной Qwen"><header><h2>Три роли одной Qwen</h2><p class=subtitle>Одна Qwen3-Coder-Next, три разных поручения</p></header>
-<div class="three-cols roles">
- <article><p class="eyebrow">01</p><h3>Аналитик</h3><blockquote>«Где программа<br>может ошибиться?»</blockquote><p>Читает условие и код.<br>Передаёт гипотезу:<br>где возможна ошибка<br>и как её вызвать.</p></article>
- <article><p class="eyebrow">02</p><h3>Конструктор</h3><blockquote>«Каким входом<br>это проверить?»</blockquote><p>Проверяет идею по коду.<br>Готовит до 8 входов<br>и передаёт их<br>на локальную проверку.</p></article>
- <article><p class="eyebrow">03</p><h3>Ремонтник</h3><blockquote>«Почему попытка<br>не сработала?»</blockquote><p>Изучает результат запуска.<br>Меняет вход или гипотезу<br>и предлагает<br>новую попытку.</p></article>
-</div><div class="bottom-note">Программы запускает харнесс. Ремонтник получает результаты проверки<br>и готовит следующую попытку.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>04 / 07</span></footer></section><section class="slide " id="slide-5" aria-label="Слайд 5: Как Qwen задаёт длинный вход"><header><h2>Как Qwen задаёт длинный вход</h2><p class=subtitle>Пример формата: 5000 чисел, последнее отличается</p></header>
+<div class="bottom-note">Python 3.12 и C++17. Результаты компиляции кешируются.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>03 / 07</span></footer></section><section class="slide " id="slide-4" aria-label="Слайд 4: Как развивалось решение"><header><h2>Как развивалось решение</h2></header>
+<div class="three-cols evolution">
+ <article><p class="eyebrow">01 / Исходный бейслайн</p><h3 class="big-number">5<span>/50</span></h3><p>Короткие входы подбирали<br>вручную для пяти программ.</p></article>
+ <article><p class="eyebrow">02 / Анализ кода</p><h3 class="feature">Подключили<br>Qwen</h3><p>Модель анализирует код<br>и предлагает входы<br>для проверки.</p></article>
+ <article><p class="eyebrow">03 / Расширение поиска</p><h3 class="feature">Добавили<br>алгоритмы</h3><p>Генераторы входов<br>и повторная проверка<br>накопленных кандидатов.</p></article>
+</div><div class="bottom-note">Уже в бейслайне скрипты запускали обе программы, сравнивали ответы,<br>собирали ZIP и отправляли его на платформу.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>04 / 07</span></footer></section><section class="slide " id="slide-5" aria-label="Слайд 5: Как Qwen задаёт длинный вход"><header><h2>Как Qwen задаёт длинный вход</h2><p class=subtitle>Пример формата: 5000 чисел, последнее отличается</p></header>
 <div class="long-input">
  <article><h3>Qwen описывает</h3><div class="input-instructions"><p>Первая строка: <strong>5000</strong></p><p>Повторить <code>«0 »</code> <strong>4999 раз</strong></p><p>Завершить числом <strong>7</strong></p></div><p class="small muted">Поля шаблона в ответе модели</p></article>
  <div class="long-arrow">→</div>
