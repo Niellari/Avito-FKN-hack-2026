@@ -1,0 +1,1198 @@
+{
+  "batch_id": "dd329d40394f424eb824753c39130ee3",
+  "code_revision": "6b4c0d0feb6b7d30c0b1c68de9d847d896dcc1b3",
+  "backend": {
+    "endpoint": "https://api.nano-gpt.com/api/v1/chat/completions",
+    "model": "qwen/qwen3-coder-next:parasail"
+  },
+  "batch_status": "partial",
+  "tasks": [
+    {
+      "task": 1,
+      "run_id": "21b918e71c3546b9b58aeaa3b959b909",
+      "status": "partial",
+      "model_calls": 20,
+      "total_tokens": 73205,
+      "cost_usd": "0.00812090999999999980",
+      "confirmed": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4"
+      ],
+      "ordinary": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 2,
+      "run_id": "81825b13a83e44f88eb6ef521481b3c1",
+      "status": "partial",
+      "model_calls": 25,
+      "total_tokens": 93622,
+      "cost_usd": "0.01004925600000000004",
+      "confirmed": [
+        "2-1",
+        "2-2",
+        "2-3",
+        "2-4"
+      ],
+      "ordinary": [
+        "2-1",
+        "2-2",
+        "2-3",
+        "2-4"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 3,
+      "run_id": "765d816f052241b1afacef3ef82168e9",
+      "status": "partial",
+      "model_calls": 26,
+      "total_tokens": 214466,
+      "cost_usd": "0.0204615600000000007",
+      "confirmed": [
+        "3-1",
+        "3-3",
+        "3-4",
+        "3-5"
+      ],
+      "ordinary": [
+        "3-1",
+        "3-3",
+        "3-4",
+        "3-5"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 4,
+      "run_id": "fea468086c574413b4eceefbfe05cb25",
+      "status": "partial",
+      "model_calls": 30,
+      "total_tokens": 117232,
+      "cost_usd": "0.01629368999999999977",
+      "confirmed": [
+        "4-3"
+      ],
+      "ordinary": [
+        "4-3"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 5,
+      "run_id": "27c0fc9e53c74e40b30539a4a3defd11",
+      "status": "partial",
+      "model_calls": 30,
+      "total_tokens": 160936,
+      "cost_usd": "0.02069570999999999996",
+      "confirmed": [
+        "5-2"
+      ],
+      "ordinary": [
+        "5-2"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 6,
+      "run_id": "18bcdc4b095a44c284de78940c00e0c7",
+      "status": "partial",
+      "model_calls": 22,
+      "total_tokens": 131375,
+      "cost_usd": "0.01644934199999999998",
+      "confirmed": [
+        "6-1",
+        "6-2",
+        "6-3",
+        "6-5"
+      ],
+      "ordinary": [
+        "6-1",
+        "6-2",
+        "6-3",
+        "6-5"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 7,
+      "run_id": "3eed923649a54523b7185c65b8ddb124",
+      "status": "partial",
+      "model_calls": 30,
+      "total_tokens": 198413,
+      "cost_usd": "0.03411660000000000017",
+      "confirmed": [
+        "7-3"
+      ],
+      "ordinary": [
+        "7-3"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 8,
+      "run_id": "919eab047d974be09bb0a36cf13189cb",
+      "status": "partial",
+      "model_calls": 30,
+      "total_tokens": 182214,
+      "cost_usd": "0.02046063600000000070",
+      "confirmed": [
+        "8-1"
+      ],
+      "ordinary": [
+        "8-1"
+      ],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 9,
+      "run_id": "46bb2a031234410c8d3d6c074b51d7ec",
+      "status": "partial",
+      "model_calls": 30,
+      "total_tokens": 155542,
+      "cost_usd": "0.02579306100000000041",
+      "confirmed": [],
+      "ordinary": [],
+      "cpu": [],
+      "conditional": []
+    },
+    {
+      "task": 10,
+      "run_id": "9c64e6f482ae4ff0b332a89a7504b1da",
+      "status": "partial",
+      "model_calls": 23,
+      "total_tokens": 120027,
+      "cost_usd": "0.01638907200000000014",
+      "confirmed": [
+        "10-2",
+        "10-3",
+        "10-4",
+        "10-5"
+      ],
+      "ordinary": [
+        "10-2",
+        "10-3",
+        "10-4",
+        "10-5"
+      ],
+      "cpu": [],
+      "conditional": []
+    }
+  ],
+  "totals": {
+    "confirmed": 24,
+    "ordinary": 24,
+    "cpu": 0,
+    "conditional": 0,
+    "fully_solved_tasks": 0,
+    "model_calls": 266,
+    "model_responses": 266,
+    "prompt_tokens": 1374419,
+    "completion_tokens": 72613,
+    "total_tokens": 1447032,
+    "reported_cost_usd": "0.18882983700000000167",
+    "responses_with_cost": 266
+  },
+  "verified_at": "2026-11-29T00:05:52.599763+00:00",
+  "scope": "local_only",
+  "submitted": false,
+  "programs": [
+    {
+      "task": 1,
+      "pair": "1-1",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_address_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "5b9c20420b572432de3645ca24e78ec966e88f4a5ce5b38b602d62c98881f610",
+      "successful_tool": "run_address_fuzz",
+      "input_bytes": 14
+    },
+    {
+      "task": 1,
+      "pair": "1-2",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_address_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "85bce07172ab80522bda0122e092fc32c2993048f6ca1ec6d6e08968a580d059",
+      "successful_tool": "run_address_fuzz",
+      "input_bytes": 22
+    },
+    {
+      "task": 1,
+      "pair": "1-3",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_address_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "5b9c20420b572432de3645ca24e78ec966e88f4a5ce5b38b602d62c98881f610",
+      "successful_tool": "run_address_fuzz",
+      "input_bytes": 14
+    },
+    {
+      "task": 1,
+      "pair": "1-4",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_address_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "4d01f59ac9eb671fcf7cce40b35f25e66dff9e0f3669b818a1c2bc85b33aeb88",
+      "successful_tool": "run_address_fuzz",
+      "input_bytes": 30
+    },
+    {
+      "task": 1,
+      "pair": "1-5",
+      "status": "turn_limit",
+      "model_responses": 12,
+      "tools": {
+        "select_skills": 1,
+        "run_address_fuzz": 2,
+        "run_address_grid": 9
+      },
+      "tool_statuses": {
+        "family_time_budget": 2,
+        "tool_error": 9
+      }
+    },
+    {
+      "task": 2,
+      "pair": "2-1",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_pair": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "runtime_error",
+      "input_sha256": "a6e2b7a040683432de03a18fd8a1939a2fdf82585b364bfc874bdd4095c4cae1",
+      "successful_tool": "run_pair",
+      "input_bytes": 4
+    },
+    {
+      "task": 2,
+      "pair": "2-2",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_gcd_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "607776af686f4115e963d58bd18f42f2eeb3f7a7be32a21660ae97951ff37872",
+      "successful_tool": "run_gcd_fuzz",
+      "input_bytes": 8
+    },
+    {
+      "task": 2,
+      "pair": "2-3",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_gcd_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "84be55c2474e7d86342c683677e33627c95e23293d872f41f01c63c2c43dbba8",
+      "successful_tool": "run_gcd_fuzz",
+      "input_bytes": 8
+    },
+    {
+      "task": 2,
+      "pair": "2-4",
+      "status": "saved_locally",
+      "model_responses": 7,
+      "tools": {
+        "select_skills": 1,
+        "run_pair": 6
+      },
+      "tool_statuses": {
+        "same": 5,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "e39ceb5a043711a9032eac7bf8d104d7c4fbbc821193d70271b4ba26cc8d5ed1",
+      "successful_tool": "run_pair",
+      "input_bytes": 21
+    },
+    {
+      "task": 2,
+      "pair": "2-5",
+      "status": "turn_limit",
+      "model_responses": 12,
+      "tools": {
+        "select_skills": 1,
+        "run_pair": 11
+      },
+      "tool_statuses": {
+        "same": 11
+      }
+    },
+    {
+      "task": 3,
+      "pair": "3-1",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_file_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "7d5d3a890749b41dc707a52b4ccc44c0f3fd7f5c0ecedc9fb85841c636431395",
+      "successful_tool": "run_file_fuzz",
+      "input_bytes": 91
+    },
+    {
+      "task": 3,
+      "pair": "3-2",
+      "status": "turn_limit",
+      "model_responses": 12,
+      "tools": {
+        "select_skills": 1,
+        "run_file_fuzz": 3,
+        "run_file_permutations": 1,
+        "run_file_hash_family": 2,
+        "run_file_scale": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "family_completed": 4,
+        "fuzz_budget_exhausted": 1,
+        "tool_error": 1,
+        "scale_not_confirmed": 1,
+        "same": 4
+      }
+    },
+    {
+      "task": 3,
+      "pair": "3-3",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_file_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "7d5d3a890749b41dc707a52b4ccc44c0f3fd7f5c0ecedc9fb85841c636431395",
+      "successful_tool": "run_file_fuzz",
+      "input_bytes": 91
+    },
+    {
+      "task": 3,
+      "pair": "3-4",
+      "status": "saved_locally",
+      "model_responses": 8,
+      "tools": {
+        "select_skills": 2,
+        "run_file_fuzz": 3,
+        "run_pair": 2,
+        "run_file_hash_family": 1
+      },
+      "tool_statuses": {
+        "family_completed": 2,
+        "duplicate_candidate": 2,
+        "fuzz_budget_exhausted": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "12f8f57c4e424fb281b5b508be6e027efe6014b1c5ec09044e7d34307770d46e",
+      "successful_tool": "run_file_hash_family",
+      "input_bytes": 69
+    },
+    {
+      "task": 3,
+      "pair": "3-5",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_file_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "7d5d3a890749b41dc707a52b4ccc44c0f3fd7f5c0ecedc9fb85841c636431395",
+      "successful_tool": "run_file_fuzz",
+      "input_bytes": 91
+    },
+    {
+      "task": 4,
+      "pair": "4-1",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "same": 4
+      }
+    },
+    {
+      "task": 4,
+      "pair": "4-2",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 2,
+        "read_task": 1,
+        "parse_error": 3
+      },
+      "tool_statuses": {
+        "tool_error": 3
+      }
+    },
+    {
+      "task": 4,
+      "pair": "4-3",
+      "status": "saved_locally",
+      "model_responses": 5,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 3
+      },
+      "tool_statuses": {
+        "same": 2,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "e8f59e25e4065fa50877058e3b529cb674f97dfbe09c830d238de62fef3c8b22",
+      "successful_tool": "run_pair",
+      "input_bytes": 24
+    },
+    {
+      "task": 4,
+      "pair": "4-4",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "same": 4
+      }
+    },
+    {
+      "task": 4,
+      "pair": "4-5",
+      "status": "turn_limit",
+      "model_responses": 7,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 5
+      },
+      "tool_statuses": {
+        "same": 5
+      }
+    },
+    {
+      "task": 5,
+      "pair": "5-1",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 2,
+        "read_task": 1,
+        "run_pair": 3
+      },
+      "tool_statuses": {
+        "same": 3
+      }
+    },
+    {
+      "task": 5,
+      "pair": "5-2",
+      "status": "saved_locally",
+      "model_responses": 4,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 2
+      },
+      "tool_statuses": {
+        "same": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "ff05674391f258c6279f39f503d82c27a046f244aef7b77dad405cf13f3f28ea",
+      "successful_tool": "run_pair",
+      "input_bytes": 18
+    },
+    {
+      "task": 5,
+      "pair": "5-3",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 2,
+        "run_pair": 2
+      },
+      "tool_statuses": {
+        "tool_error": 2,
+        "same": 2
+      }
+    },
+    {
+      "task": 5,
+      "pair": "5-4",
+      "status": "turn_limit",
+      "model_responses": 7,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 5
+      },
+      "tool_statuses": {
+        "same": 5
+      }
+    },
+    {
+      "task": 5,
+      "pair": "5-5",
+      "status": "turn_limit",
+      "model_responses": 7,
+      "tools": {
+        "select_skills": 3,
+        "read_task": 1,
+        "run_pair": 3
+      },
+      "tool_statuses": {
+        "same": 3
+      }
+    },
+    {
+      "task": 6,
+      "pair": "6-1",
+      "status": "saved_locally",
+      "model_responses": 3,
+      "tools": {
+        "select_skills": 1,
+        "parse_error": 1,
+        "run_card_fuzz": 1
+      },
+      "tool_statuses": {
+        "tool_error": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "d08e3707b52c72c0e006cdf0db847f25222c7bb80ed05d2ff907315719e49726",
+      "successful_tool": "run_card_fuzz",
+      "input_bytes": 77
+    },
+    {
+      "task": 6,
+      "pair": "6-2",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_card_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "e4138ed15b4213992afee695c18c06473e683262ddb2a8d7b90f0a12df630453",
+      "successful_tool": "run_card_fuzz",
+      "input_bytes": 68
+    },
+    {
+      "task": 6,
+      "pair": "6-3",
+      "status": "saved_locally",
+      "model_responses": 2,
+      "tools": {
+        "select_skills": 1,
+        "run_card_fuzz": 1
+      },
+      "tool_statuses": {
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "512e7a64f85fac0399e40831b034eb16ff9f007e40eca8f0d045c6cb4598c427",
+      "successful_tool": "run_card_fuzz",
+      "input_bytes": 138
+    },
+    {
+      "task": 6,
+      "pair": "6-4",
+      "status": "turn_limit",
+      "model_responses": 12,
+      "tools": {
+        "select_skills": 1,
+        "run_card_fuzz": 1,
+        "run_card_grid": 5,
+        "run_pair": 5
+      },
+      "tool_statuses": {
+        "card_grid_completed": 2,
+        "tool_error": 3,
+        "card_grid_time_budget": 1,
+        "same": 5
+      }
+    },
+    {
+      "task": 6,
+      "pair": "6-5",
+      "status": "saved_locally",
+      "model_responses": 3,
+      "tools": {
+        "select_skills": 1,
+        "run_card_fuzz": 1,
+        "run_card_grid": 1
+      },
+      "tool_statuses": {
+        "card_grid_completed": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "0dd0b22ff74a093195d4fada817b3dedcd10bf18cac8a1713a37cd1d1d65124a",
+      "successful_tool": "run_card_grid",
+      "input_bytes": 67
+    },
+    {
+      "task": 7,
+      "pair": "7-1",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 1,
+        "run_pair": 3
+      },
+      "tool_statuses": {
+        "tool_error": 1,
+        "same": 3
+      }
+    },
+    {
+      "task": 7,
+      "pair": "7-2",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 2,
+        "validate_input": 2
+      },
+      "tool_statuses": {
+        "tool_error": 2,
+        "same": 2
+      }
+    },
+    {
+      "task": 7,
+      "pair": "7-3",
+      "status": "saved_locally",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 2,
+        "run_batch": 2
+      },
+      "tool_statuses": {
+        "tool_error": 2,
+        "batch_completed": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "3346df804b1e56d8579150f33b823965ecc7d0279501e42ef3879fd7ff42ac8e",
+      "successful_tool": "run_batch",
+      "input_bytes": 7
+    },
+    {
+      "task": 7,
+      "pair": "7-4",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 2,
+        "validate_input": 1,
+        "run_pair": 1
+      },
+      "tool_statuses": {
+        "tool_error": 2,
+        "same": 2
+      }
+    },
+    {
+      "task": 7,
+      "pair": "7-5",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 2,
+        "validate_input": 2
+      },
+      "tool_statuses": {
+        "tool_error": 2,
+        "same": 2
+      }
+    },
+    {
+      "task": 8,
+      "pair": "8-1",
+      "status": "saved_locally",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 1,
+        "run_pair": 3
+      },
+      "tool_statuses": {
+        "tool_error": 1,
+        "invalid_input": 1,
+        "same": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "6181d6e649b34dad2c3e746e3bf43e2ccc786244ff0a726ba5044f571723369d",
+      "successful_tool": "run_pair",
+      "input_bytes": 19
+    },
+    {
+      "task": 8,
+      "pair": "8-2",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 2,
+        "read_task": 1,
+        "validate_input": 2,
+        "run_batch": 1
+      },
+      "tool_statuses": {
+        "same": 2,
+        "batch_completed": 1
+      }
+    },
+    {
+      "task": 8,
+      "pair": "8-3",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "same": 4
+      }
+    },
+    {
+      "task": 8,
+      "pair": "8-4",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "same": 4
+      }
+    },
+    {
+      "task": 8,
+      "pair": "8-5",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "same": 4
+      }
+    },
+    {
+      "task": 9,
+      "pair": "9-1",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 2,
+        "read_task": 1,
+        "validate_input": 3
+      },
+      "tool_statuses": {
+        "same": 3
+      }
+    },
+    {
+      "task": 9,
+      "pair": "9-2",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 4
+      },
+      "tool_statuses": {
+        "tool_error": 4
+      }
+    },
+    {
+      "task": 9,
+      "pair": "9-3",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "local_timeout": 4
+      }
+    },
+    {
+      "task": 9,
+      "pair": "9-4",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "validate_input": 1,
+        "run_pair": 3
+      },
+      "tool_statuses": {
+        "same": 3,
+        "duplicate_candidate": 1
+      }
+    },
+    {
+      "task": 9,
+      "pair": "9-5",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "parse_error": 4,
+        "read_task": 1,
+        "select_skills": 1
+      },
+      "tool_statuses": {
+        "tool_error": 4
+      }
+    },
+    {
+      "task": 10,
+      "pair": "10-1",
+      "status": "turn_limit",
+      "model_responses": 6,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 4
+      },
+      "tool_statuses": {
+        "same": 4
+      }
+    },
+    {
+      "task": 10,
+      "pair": "10-2",
+      "status": "saved_locally",
+      "model_responses": 4,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 2
+      },
+      "tool_statuses": {
+        "same": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "677f64927e7acf3f419c2e87fae6a95a5f887eae7a9a7d69fb7839cff18da428",
+      "successful_tool": "run_pair",
+      "input_bytes": 10
+    },
+    {
+      "task": 10,
+      "pair": "10-3",
+      "status": "saved_locally",
+      "model_responses": 5,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 2,
+        "parse_error": 1
+      },
+      "tool_statuses": {
+        "same": 1,
+        "tool_error": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "ad16c6966d53392ae4c17a514c1e9501a46b7341c18f68a41ca7d5bf7c58f224",
+      "successful_tool": "run_pair",
+      "input_bytes": 18
+    },
+    {
+      "task": 10,
+      "pair": "10-4",
+      "status": "saved_locally",
+      "model_responses": 4,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "parse_error": 1,
+        "validate_input": 1
+      },
+      "tool_statuses": {
+        "tool_error": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "813c7af0d833a7f63bf98b8750b1a499edb54b4204669ca428148495bc42060c",
+      "successful_tool": "validate_input",
+      "input_bytes": 17
+    },
+    {
+      "task": 10,
+      "pair": "10-5",
+      "status": "saved_locally",
+      "model_responses": 4,
+      "tools": {
+        "select_skills": 1,
+        "read_task": 1,
+        "run_pair": 2
+      },
+      "tool_statuses": {
+        "same": 1,
+        "saved_locally": 1
+      },
+      "kind": "different",
+      "input_sha256": "a4e65d249509e989f5951bc830479c999adbcebbd2be48133cf3d0eabc28eb31",
+      "successful_tool": "run_pair",
+      "input_bytes": 19
+    }
+  ],
+  "reexecution": {
+    "confirmed": 24,
+    "checks": [
+      {
+        "pair": "1-1",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "1-2",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "1-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "1-4",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "2-1",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "runtime_error"
+      },
+      {
+        "pair": "2-2",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "2-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "2-4",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "3-1",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "3-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "3-4",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "3-5",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "4-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "5-2",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "6-1",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "6-2",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "6-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "6-5",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "7-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "8-1",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "10-2",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "10-3",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "10-4",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      },
+      {
+        "pair": "10-5",
+        "confirmed": true,
+        "reference_status": "ok",
+        "checked_status": "ok"
+      }
+    ],
+    "network_used": false
+  }
+}
