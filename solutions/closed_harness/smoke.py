@@ -18,7 +18,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--official-client", type=Path,
                         help="Проверить выданный client.py с перехватом сети")
+    parser.add_argument("--live-model", action="store_true",
+                        help="Дополнительно проверить штатную LLM на синтетической задаче")
     args = parser.parse_args()
+    if args.live_model and not args.official_client:
+        parser.error("Для --live-model нужен --official-client")
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary)
         for number in (1, 2):
@@ -101,9 +105,12 @@ def main() -> None:
             (interceptor / "sitecustomize.py").write_text(
                 "import hashlib, io, json, os, urllib.request, zipfile\n"
                 "from pathlib import Path\n"
+                "original_urlopen = urllib.request.urlopen\n"
                 "def intercept(request, timeout=None):\n"
+                "    if request.full_url.endswith('/v1/chat/completions'):\n"
+                "        return original_urlopen(request, timeout=timeout)\n"
                 "    assert request.full_url == 'https://hack-contest.hse-hack-club.ru/api/v1/submissions'\n"
-                "    assert request.get_header('Authorization') == 'Bearer smoke-token'\n"
+                "    assert request.get_header('Authorization') == 'Bearer ' + os.environ['HACK_TOKEN']\n"
                 "    assert dict((k.lower(), v) for k, v in request.header_items())['idempotency-key'] == hashlib.sha256(request.data).hexdigest()\n"
                 "    with zipfile.ZipFile(io.BytesIO(request.data)) as z:\n"
                 "        assert z.namelist() == ['1-1.in']\n"
@@ -130,6 +137,21 @@ def main() -> None:
             assert json.loads(client_output.read_text())["submission_id"] == "smoke-id"
             print(json.dumps({"smoke": "official_client_dry_run", "archive_entries": 1,
                               "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
+
+            if args.live_model:
+                live_receipt = root / "live-receipt"
+                environment["HACK_TOKEN"] = (HERE.parents[1] / ".secrets" / "participant.token").read_text(encoding="utf-8").strip()
+                environment["FKN_CLIENT_RECEIPT"] = str(live_receipt)
+                command = [sys.executable, "-B", str(HERE / "run.py"), "--input",
+                           str(root / "materials" / "1"), "--client", str(args.official_client)]
+                result = subprocess.run(command, text=True, capture_output=True,
+                                        timeout=60, check=False, env=environment)
+                if result.returncode:
+                    raise RuntimeError(f"live model integration failed: {result.stderr[-1000:]}")
+                output = json.loads(result.stdout)
+                assert output["candidates"] == 1 and live_receipt.read_text() == "called"
+                print(json.dumps({"smoke": "live_model_client_dry_run", "archive_entries": 1,
+                                  "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
 
 
 if __name__ == "__main__":
