@@ -1,0 +1,5 @@
+# Локальные превью и служебные материалы библиотеки.
+.build/
+beautiful-html-templates/screenshots/
+beautiful-html-templates/AGENTS.md
+node_modules/

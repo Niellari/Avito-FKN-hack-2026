@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Фича — автоматический поиск контртестов</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="assets/template.css"><link rel="stylesheet" href="assets/styles.css"></head>
+<body><main class="deck" aria-label="Презентация команды Фича"><section class="slide cover layout-cover" id="slide-1" aria-label="Слайд 1: Автоматический поиск контртестов">
+<div class="cover-top">Хак-контест ФКН и Авито</div>
+<div class="cover-grid">
+ <div class="cover-copy"><div class="accent-line"></div><h1>Автоматический<br>поиск контртестов</h1><p class="cover-sub">LLM и алгоритмический поиск</p></div>
+ <div class="cover-result"><p class="overline">Два открытых комплекта</p><div class="hero-number">74<span>/75</span></div><p class="result-description">официально принятых<br>контртестов</p><div class="result-details"><p><strong>50/50</strong><span>онлайн</span></p><p><strong>24/25</strong><span>новый очный комплект</span></p></div></div>
+</div><p class="team">Команда «Фича»</p><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>01 / 07</span></footer></section><section class="slide " id="slide-2" aria-label="Слайд 2: Как развивалось решение"><header><h2>Как развивалось решение</h2></header>
+<div class="three-cols evolution">
+ <article><p class="eyebrow">01 / Исходный бейслайн</p><h3 class="big-number">5<span>/50</span></h3><p>Короткие входы подбирали<br>вручную для пяти программ.</p></article>
+ <article><p class="eyebrow">02 / Анализ кода</p><h3 class="feature">Подключили<br>Qwen</h3><p>Модель анализирует код<br>и предлагает входы<br>для проверки.</p></article>
+ <article><p class="eyebrow">03 / Расширение поиска</p><h3 class="feature">Добавили<br>алгоритмы</h3><p>Генераторы входов<br>и повторная проверка<br>накопленных кандидатов.</p></article>
+</div><div class="bottom-note">Уже в бейслайне скрипты запускали обе программы, сравнивали ответы,<br>собирали ZIP и отправляли его на платформу.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>02 / 07</span></footer></section><section class="slide " id="slide-3" aria-label="Слайд 3: От архива задач до отправки"><header><h2>От архива задач до отправки</h2><p class=subtitle>Конечный контур Closed Harness</p></header>
+<div class="pipeline">
+ <article><span class="step-index">01</span><h3>Архив задач</h3><p>Условие и эталон<br>Пять проверяемых<br>программ</p></article><div class="arrow">→</div>
+ <article><span class="step-index">02</span><h3>Поиск Qwen</h3><p>Аналитик<br>Конструктор<br>Ремонтник</p></article><div class="arrow">→</div>
+ <article><span class="step-index">03</span><h3>Проверка</h3><p>Запуск программ<br>Сравнение вывода<br>Повторный запуск</p></article><div class="arrow">→</div>
+ <article><span class="step-index">04</span><h3>ZIP и client.py</h3><p>Сборка архива<br>Встроенный клиент<br>Автоотправка</p></article>
+</div><div class="feedback"><span>←</span><p>Если попытка не сработала,<br>возвращаем модели факты запуска</p></div>
+<div class="bottom-note">Python 3.12 и C++17. Результаты компиляции кешируются.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>03 / 07</span></footer></section><section class="slide " id="slide-4" aria-label="Слайд 4: Три роли одной Qwen"><header><h2>Три роли одной Qwen</h2><p class=subtitle>Одна Qwen3-Coder-Next, три разных поручения</p></header>
+<div class="three-cols roles">
+ <article><p class="eyebrow">01</p><h3>Аналитик</h3><blockquote>«Где программа<br>может ошибиться?»</blockquote><p>Читает условие и код.<br>Передаёт гипотезу:<br>где возможна ошибка<br>и как её вызвать.</p></article>
+ <article><p class="eyebrow">02</p><h3>Конструктор</h3><blockquote>«Каким входом<br>это проверить?»</blockquote><p>Проверяет идею по коду.<br>Готовит до 8 входов<br>и передаёт их<br>на локальную проверку.</p></article>
+ <article><p class="eyebrow">03</p><h3>Ремонтник</h3><blockquote>«Почему попытка<br>не сработала?»</blockquote><p>Изучает результат запуска.<br>Меняет вход или гипотезу<br>и предлагает<br>новую попытку.</p></article>
+</div><div class="bottom-note">Программы запускает харнесс. Ремонтник получает результаты проверки<br>и готовит следующую попытку.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>04 / 07</span></footer></section><section class="slide " id="slide-5" aria-label="Слайд 5: Как Qwen задаёт длинный вход"><header><h2>Как Qwen задаёт длинный вход</h2><p class=subtitle>Пример формата: 5000 чисел, последнее отличается</p></header>
+<div class="long-input">
+ <article><h3>Qwen описывает</h3><div class="input-instructions"><p>Первая строка: <strong>5000</strong></p><p>Повторить <code>«0 »</code> <strong>4999 раз</strong></p><p>Завершить числом <strong>7</strong></p></div><p class="small muted">Поля шаблона в ответе модели</p></article>
+ <div class="long-arrow">→</div>
+ <article><h3>Код строит полный вход</h3><pre class="input-code">5000
+0 0 0 … 0 7</pre><p class="small muted">4999 нулей и одна семёрка.<br>Строка показана сокращённо.</p></article>
+</div><div class="bottom-note strong-note">Короткое описание укладывается в лимит ответа Qwen — <strong>2048 токенов</strong>.<br>Код строит полный вход и передаёт его на обычную проверку.</div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>05 / 07</span></footer></section><section class="slide " id="slide-6" aria-label="Слайд 6: Скорость и организация поиска"><header><h2>Скорость и организация поиска</h2><p class=subtitle>Замер ролевого харнесса на публичных парах</p></header>
+<div class="speed-stats">
+ <article><p class="eyebrow">Около</p><div class="speed-number blue">8 минут</div><p>на 10 пар</p><p class="small muted">Суммарное время обработки</p></article>
+ <article><p class="eyebrow">В среднем</p><div class="speed-number">50 с</div><p>на одну пару</p></article>
+</div><div class="speed-bottom"><article><h3>До 3 пар одновременно</h3><p>300 с бюджета на задачу</p></article><article><p>Первый проход по всем пяти парам</p><p class="next-pass"><span>↓</span> Затем доработка входов<br>для нерешённых пар</p></article></div><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>06 / 07</span></footer></section><section class="slide " id="slide-7" aria-label="Слайд 7: Итог и запуск"><header><h2>Итог и запуск</h2></header>
+<div class="closing-grid">
+ <article><p class="eyebrow">Общий результат</p><div class="closing-number">74<span>/75</span></div><p>На двух открытых комплектах</p><div class="closing-scores"><p><strong>50/50</strong> онлайн</p><p><strong>24/25</strong> новый очный комплект</p></div></article>
+ <article><h3>Готовый Closed Harness</h3><p class="requirements">Python 3.12 и g++<br>Ключ в <code>HACK_TOKEN</code></p><p class="muted">Официальный <code>client.py</code><br>включён в поставку.</p></article>
+</div><div class="launch"><p class="eyebrow">Запуск</p><pre>python3 -B solutions/closed_harness/run.py --input tasks.zip</pre></div>
+<a class="repo" href="https://github.com/streetsoulZIP/FKN-hack/tree/main/solutions/closed_harness">github.com/streetsoulZIP/FKN-hack/tree/main/solutions/closed_harness ↗</a><footer><span>Фича <span class="footer-dot">/</span> ФКН × Авито</span><span>07 / 07</span></footer></section></main>
+<div class="slide-counter"><span id="current">1</span> / <span id="total">7</span></div><div class="keyboard-hint">← → &nbsp; слайды &nbsp; · &nbsp; F &nbsp; полный экран</div><div class="progress-bar" id="progress"></div>
+<nav class="nav-controls" aria-label="Переключение слайдов"><button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)" aria-label="Предыдущий слайд">←</button><button class="nav-btn" id="nextBtn" onclick="changeSlide(1)" aria-label="Следующий слайд">→</button></nav>
+<script src="assets/deck.js"></script></body></html>
