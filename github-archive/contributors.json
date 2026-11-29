@@ -1,0 +1,24 @@
+[
+  {
+    "login": "streetsoulZIP",
+    "id": 175880360,
+    "node_id": "U_kgDOCnu4qA",
+    "avatar_url": "https://avatars.githubusercontent.com/u/175880360?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/streetsoulZIP",
+    "html_url": "https://github.com/streetsoulZIP",
+    "followers_url": "https://api.github.com/users/streetsoulZIP/followers",
+    "following_url": "https://api.github.com/users/streetsoulZIP/following{/other_user}",
+    "gists_url": "https://api.github.com/users/streetsoulZIP/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/streetsoulZIP/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/streetsoulZIP/subscriptions",
+    "organizations_url": "https://api.github.com/users/streetsoulZIP/orgs",
+    "repos_url": "https://api.github.com/users/streetsoulZIP/repos",
+    "events_url": "https://api.github.com/users/streetsoulZIP/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/streetsoulZIP/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "contributions": 76
+  }
+]

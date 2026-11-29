@@ -1,0 +1,35 @@
+{
+  "source": {
+    "refs/heads/AK_solve": "1ab47dfa262d2db56de2d66cad9457b6281a6b61",
+    "refs/heads/codex/ak-solve-baseline": "510926654160407b46d05ceb4a295c0887824258",
+    "refs/heads/codex/closed-harness-20261129": "2dc1b24f695269aaa53472322d044948cac331be",
+    "refs/heads/codex/closed-harness-idempotency-20261129": "ae5e17b0aa66b3a55cdff6384c67b70c77c33a6f",
+    "refs/heads/codex/closed-harness-linux-20261129": "89f133c67d27979b918bb710baeeca166bd21494",
+    "refs/heads/codex/closed-harness-llm-20261129": "0e14e2788ab8e63dcde6b42325614cb381917956",
+    "refs/heads/codex/closed-harness-release-20261129": "bade45a2c91c97a9debcb15863b4b59c3e336ed6",
+    "refs/heads/codex/closed-harness-retry-20261129": "1d3e7c8ec295bea228f7b4697cf2558f4554565b",
+    "refs/heads/codex/closed-harness-roles-20261129": "2ae92e807503e216aca30eb9fa153c1f9966e0d1",
+    "refs/heads/codex/current-onsite-baseline": "6e61f95c5a657f9db0eb2ab4427f06f74d45b86d",
+    "refs/heads/codex/future-task-pool": "66d416bba82b188a70a5070672f72bde04266389",
+    "refs/heads/codex/historical-baseline-labels": "f561964c31d3662c0727f5214f9a2660dd685f12",
+    "refs/heads/codex/prompt-control-11-20261129": "4b0bd33073fe5afc1f773b7c2bf6b21260b2764d",
+    "refs/heads/main": "f6585e9be820f6fad22ba195d69320e41724c5f1"
+  },
+  "destination": {
+    "refs/heads/AK_solve": "1ab47dfa262d2db56de2d66cad9457b6281a6b61",
+    "refs/heads/codex/ak-solve-baseline": "510926654160407b46d05ceb4a295c0887824258",
+    "refs/heads/codex/closed-harness-20261129": "2dc1b24f695269aaa53472322d044948cac331be",
+    "refs/heads/codex/closed-harness-idempotency-20261129": "ae5e17b0aa66b3a55cdff6384c67b70c77c33a6f",
+    "refs/heads/codex/closed-harness-linux-20261129": "89f133c67d27979b918bb710baeeca166bd21494",
+    "refs/heads/codex/closed-harness-llm-20261129": "0e14e2788ab8e63dcde6b42325614cb381917956",
+    "refs/heads/codex/closed-harness-release-20261129": "bade45a2c91c97a9debcb15863b4b59c3e336ed6",
+    "refs/heads/codex/closed-harness-retry-20261129": "1d3e7c8ec295bea228f7b4697cf2558f4554565b",
+    "refs/heads/codex/closed-harness-roles-20261129": "2ae92e807503e216aca30eb9fa153c1f9966e0d1",
+    "refs/heads/codex/current-onsite-baseline": "6e61f95c5a657f9db0eb2ab4427f06f74d45b86d",
+    "refs/heads/codex/future-task-pool": "66d416bba82b188a70a5070672f72bde04266389",
+    "refs/heads/codex/historical-baseline-labels": "f561964c31d3662c0727f5214f9a2660dd685f12",
+    "refs/heads/codex/prompt-control-11-20261129": "4b0bd33073fe5afc1f773b7c2bf6b21260b2764d",
+    "refs/heads/main": "f6585e9be820f6fad22ba195d69320e41724c5f1"
+  },
+  "identical": true
+}

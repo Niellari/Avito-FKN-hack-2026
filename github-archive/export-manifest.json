@@ -1,0 +1,38 @@
+{
+  "source": "streetsoulZIP/FKN-hack",
+  "destination": "Niellari/Avito-FKN-hack-2026",
+  "exported_at": "2026-11-29T21:41:06.237837+00:00",
+  "counts": {
+    "repository.json": "object",
+    "review-comments.json": 0,
+    "pull-requests.json": 12,
+    "labels.json": 10,
+    "commit-comments.json": 0,
+    "milestones.json": 0,
+    "releases.json": 0,
+    "issue-comments.json": 153,
+    "workflows.json": 0,
+    "workflow-runs.json": 0,
+    "contributors.json": 1,
+    "artifacts.json": 0,
+    "pull-53-reviews.json": 0,
+    "pull-58-reviews.json": 0,
+    "pull-50-reviews.json": 0,
+    "pull-52-reviews.json": 0,
+    "pull-48-reviews.json": 0,
+    "pull-46-reviews.json": 0,
+    "pull-47-reviews.json": 0,
+    "pull-45-reviews.json": 0,
+    "issue-events.json": 203,
+    "pull-43-reviews.json": 0,
+    "pull-42-reviews.json": 0,
+    "pull-34-reviews.json": 0,
+    "pull-30-reviews.json": 0
+  },
+  "failed_endpoints": {},
+  "notes": [
+    "Архив исходных публичных данных GitHub. Не создаёт новые Issues или Pull Requests.",
+    "Настройки доступа, секреты, вебхуки и подписчики не копировались.",
+    "Журналы Actions и содержимое артефактов не выгружались; сохранены метаданные."
+  ]
+}
