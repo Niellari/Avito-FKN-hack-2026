@@ -124,7 +124,7 @@ def model_client(replay: Path | None, pair: str):
         key = token_file.read_text(encoding="utf-8").strip()
     if not key:
         raise BaselineError("Ключ API организаторов не найден в HACK_TOKEN или локальном хранилище")
-    return OpenAIChatClient(ApiSettings(DEFAULT_ENDPOINT, DEFAULT_MODEL, key, 35.0, 1))
+    return OpenAIChatClient(ApiSettings(DEFAULT_ENDPOINT, DEFAULT_MODEL, key, 30.0, 2))
 
 
 def load_token() -> None:
