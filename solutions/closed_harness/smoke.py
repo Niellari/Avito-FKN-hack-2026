@@ -103,7 +103,7 @@ def main() -> None:
             "assert sys.argv[4] == hashlib.sha256(Path(sys.argv[2]).read_bytes()).hexdigest()\n"
             "with zipfile.ZipFile(sys.argv[2]) as z:\n"
             "    assert 1 <= len(z.namelist()) <= 2\n"
-            "    assert all(n in ('1-1.in', '2-1.in', '3-1.in') for n in z.namelist())\n"
+            "    assert all(n in ('1-1.in', '2-1.in', '3-1.in', '4-1.in') for n in z.namelist())\n"
             "    assert all(z.read(n) == b'1\\n' or "
             "(n == '1-1.in' and z.read(n) == b'1' + b'0' * 5000 + b'\\n') "
             "for n in z.namelist())\n"
@@ -153,6 +153,41 @@ def main() -> None:
             assert generated.read("1-1.in") == b"1" + b"0" * 5000 + b"\n"
         print(json.dumps({"smoke": "template", "input_bytes": 5002,
                           "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
+
+        five = root / "materials" / "4"
+        five.mkdir()
+        (five / "statement.md").write_text("Для целого n выведите n + 1.\n", encoding="utf-8")
+        (five / "4-correct.py").write_text("print(int(input()) + 1)\n", encoding="utf-8")
+        five_replay = root / "five_replay"
+        five_replay.mkdir()
+        for wrong in range(1, 6):
+            (five / f"4-{wrong}.py").write_text(
+                f"print(int(input()) + {2 if wrong == 1 else 1})\n", encoding="utf-8")
+            (five_replay / f"4-{wrong}.txt").write_text(
+                json.dumps(response, ensure_ascii=False), encoding="utf-8")
+        for mode in ("roles", "direct_then_roles"):
+            receipt.unlink(missing_ok=True)
+            command = [sys.executable, "-B", str(HERE / "run.py"), "--input", str(five),
+                       "--prompt-mode", mode, "--client", str(client),
+                       "--replay-dir", str(five_replay)]
+            result = subprocess.run(command, text=True, capture_output=True,
+                                    timeout=45, check=False)
+            if result.returncode:
+                raise RuntimeError(f"{mode} smoke failed: {result.stderr[-1000:]}")
+            output = json.loads(result.stdout)
+            assert output["candidates"] == 1 and receipt.is_file()
+            task_dir = Path(output["archive"]).parent / "task_4"
+            stages = [json.loads(line)["stage"] for line in
+                      (task_dir / "schedule.jsonl").read_text(encoding="utf-8").splitlines()]
+            assert stages[:5] == ["first"] * 5
+            if mode == "roles":
+                assert stages[5:] == ["repair"] * 4
+            else:
+                assert stages[5:9] == ["fallback"] * 4
+                assert stages[9:] == ["repair"] * 4
+            print(json.dumps({"smoke": mode, "first_chances": 5,
+                              "followups": len(stages) - 5,
+                              "elapsed_seconds": output["elapsed_seconds"]}))
 
         if shutil.which("g++"):
             task = root / "materials" / "3"
@@ -212,6 +247,18 @@ def main() -> None:
             assert json.loads(client_output.read_text())["submission_id"] == "smoke-id"
             print(json.dumps({"smoke": "official_client_dry_run", "archive_entries": 1,
                               "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
+
+            official_receipt.unlink()
+            command = [sys.executable, "-B", str(HERE / "run.py"), "--input",
+                       str(root / "materials" / "1"), "--replay-dir", str(replay)]
+            result = subprocess.run(command, text=True, capture_output=True,
+                                    timeout=30, check=False, env=environment)
+            if result.returncode:
+                raise RuntimeError(f"default client smoke failed: {result.stderr[-1000:]}")
+            output = json.loads(result.stdout)
+            assert output["client_exit"] == 0 and official_receipt.read_text() == "called"
+            print(json.dumps({"smoke": "bundled_client_default", "client_called": True,
+                              "elapsed_seconds": output["elapsed_seconds"]}))
 
             if args.live_model:
                 live_receipt = root / "live-receipt"
