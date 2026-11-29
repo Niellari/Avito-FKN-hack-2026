@@ -71,3 +71,10 @@ body:hover .keyboard-hint{opacity:.9}.nav-controls{opacity:0;transition:opacity 
 .nav-controls{top:50%;bottom:auto;right:12px;transform:translateY(-50%);flex-direction:column}
 .hero-number,.closing-number{letter-spacing:-.055em}
 .hero-number span,.closing-number span{margin-left:4px}
+
+/* Фаззер: генерация входов, наблюдение и новая гипотеза. */
+.fuzz-flow{margin-top:92px;min-height:335px}
+.fuzz-flow .eyebrow{margin-bottom:30px}
+.fuzz-flow h3{font-size:40px;margin-bottom:38px}
+.fuzz-flow article>p:last-child{font-size:29px;line-height:1.45}
+.fuzz-takeaway{margin-top:auto;border-top:1.5px solid var(--border);padding-top:27px;color:var(--text-muted);font-size:29px;line-height:1.4}
