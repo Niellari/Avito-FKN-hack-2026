@@ -1,0 +1,5753 @@
+{
+  "dataset": "deepmind/code_contests",
+  "revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+  "split": "train",
+  "rows": [
+    {
+      "row_index": 900,
+      "name": "99_B. Help Chef Gerasim",
+      "source": 2,
+      "cf_contest_id": 99,
+      "cf_index": "B",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "implementation",
+        "sortings"
+      ],
+      "description_chars": 2293,
+      "public_examples": 3,
+      "correct_languages": {
+        "4": 140,
+        "3": 48,
+        "2": 186,
+        "1": 35
+      },
+      "incorrect_languages": {
+        "3": 181,
+        "4": 230,
+        "2": 292,
+        "1": 79
+      }
+    },
+    {
+      "row_index": 901,
+      "name": "benny-and-the-broken-odometer",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1454,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 14
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 902,
+      "name": "composition",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 954,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 903,
+      "name": "fill-the-box",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1194,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 11
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 904,
+      "name": "ikshu-and-his-new-year-matrix",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1472,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 7
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 905,
+      "name": "marut-and-girls",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1559,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 48
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 906,
+      "name": "number-theory",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1173,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 3
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 907,
+      "name": "raghu-vs-sayan",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1758,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 40
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 908,
+      "name": "shils-romantic-message",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1504,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 3
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 909,
+      "name": "the-reversed-numbers",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2054,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 46
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1000,
+      "name": "878_B. Teams Formation",
+      "source": 2,
+      "cf_contest_id": 878,
+      "cf_index": "B",
+      "cf_rating": 2300,
+      "cf_tags": [
+        "data structures",
+        "implementation"
+      ],
+      "description_chars": 1581,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 248,
+        "4": 28,
+        "3": 4,
+        "1": 1
+      },
+      "incorrect_languages": {
+        "2": 503,
+        "4": 206,
+        "1": 16,
+        "3": 45
+      }
+    },
+    {
+      "row_index": 1001,
+      "name": "901_D. Weighting a Tree",
+      "source": 2,
+      "cf_contest_id": 901,
+      "cf_index": "D",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs"
+      ],
+      "description_chars": 1615,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 145,
+        "3": 1,
+        "4": 6
+      },
+      "incorrect_languages": {
+        "4": 18,
+        "2": 176
+      }
+    },
+    {
+      "row_index": 1002,
+      "name": "924_A. Mystical Mosaic",
+      "source": 2,
+      "cf_contest_id": 924,
+      "cf_index": "A",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "greedy",
+        "implementation"
+      ],
+      "description_chars": 1857,
+      "public_examples": 3,
+      "correct_languages": {
+        "1": 25,
+        "2": 307,
+        "4": 128,
+        "3": 93
+      },
+      "incorrect_languages": {
+        "4": 66,
+        "2": 266,
+        "3": 44,
+        "1": 8
+      }
+    },
+    {
+      "row_index": 1003,
+      "name": "952_C. Ravioli Sort",
+      "source": 2,
+      "cf_contest_id": 952,
+      "cf_index": "C",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1885,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 198,
+        "4": 128,
+        "2": 198,
+        "1": 41
+      },
+      "incorrect_languages": {
+        "2": 197,
+        "4": 105,
+        "3": 115,
+        "1": 20
+      }
+    },
+    {
+      "row_index": 1004,
+      "name": "979_E. Kuro and Topological Parity",
+      "source": 2,
+      "cf_contest_id": 979,
+      "cf_index": "E",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "dp"
+      ],
+      "description_chars": 2582,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 185,
+        "4": 8,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 145,
+        "4": 7
+      }
+    },
+    {
+      "row_index": 1005,
+      "name": "999_F. Cards and Joy",
+      "source": 2,
+      "cf_contest_id": 999,
+      "cf_index": "F",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "dp"
+      ],
+      "description_chars": 2214,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 182,
+        "3": 17,
+        "4": 59,
+        "1": 3
+      },
+      "incorrect_languages": {
+        "2": 194,
+        "3": 12,
+        "4": 45,
+        "1": 7
+      }
+    },
+    {
+      "row_index": 1006,
+      "name": "benny-and-shopping",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1714,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 43
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1007,
+      "name": "compiler-version-2",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 650,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 43
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1008,
+      "name": "fight-for-chocolate",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1177,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 3
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1009,
+      "name": "ikshu-and-his-class-1",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1686,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 5
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1100,
+      "name": "765_E. Tree Folding",
+      "source": 2,
+      "cf_contest_id": 765,
+      "cf_index": "E",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "description_chars": 1545,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 170,
+        "4": 42,
+        "3": 4,
+        "1": 2
+      },
+      "incorrect_languages": {
+        "2": 283,
+        "3": 24,
+        "4": 103,
+        "1": 11
+      }
+    },
+    {
+      "row_index": 1101,
+      "name": "789_B. Masha and geometric depression",
+      "source": 2,
+      "cf_contest_id": 789,
+      "cf_index": "B",
+      "cf_rating": 1700,
+      "cf_tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ],
+      "description_chars": 2253,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 187,
+        "4": 150,
+        "3": 75,
+        "1": 35
+      },
+      "incorrect_languages": {
+        "4": 515,
+        "1": 138,
+        "2": 533,
+        "3": 244
+      }
+    },
+    {
+      "row_index": 1102,
+      "name": "80_D. Falling Anvils",
+      "source": 2,
+      "cf_contest_id": 80,
+      "cf_index": "D",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "math",
+        "probabilities"
+      ],
+      "description_chars": 1512,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 127,
+        "2": 243,
+        "1": 19,
+        "3": 23
+      },
+      "incorrect_languages": {
+        "2": 420,
+        "4": 225,
+        "3": 46,
+        "1": 38
+      }
+    },
+    {
+      "row_index": 1103,
+      "name": "835_B. The number on the board",
+      "source": 2,
+      "cf_contest_id": 835,
+      "cf_index": "B",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "greedy"
+      ],
+      "description_chars": 848,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 206,
+        "3": 318,
+        "2": 203,
+        "1": 91
+      },
+      "incorrect_languages": {
+        "4": 180,
+        "1": 91,
+        "3": 174,
+        "2": 199
+      }
+    },
+    {
+      "row_index": 1104,
+      "name": "855_E. Salazar Slytherin's Locket",
+      "source": 2,
+      "cf_contest_id": 855,
+      "cf_index": "E",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "bitmasks",
+        "dp"
+      ],
+      "description_chars": 1655,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 25,
+        "2": 174,
+        "1": 1
+      },
+      "incorrect_languages": {
+        "2": 191,
+        "4": 11,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 1105,
+      "name": "87_C. Interesting Game",
+      "source": 2,
+      "cf_contest_id": 87,
+      "cf_index": "C",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "dp",
+        "games",
+        "math"
+      ],
+      "description_chars": 901,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 362,
+        "4": 60,
+        "1": 4,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 343,
+        "4": 67,
+        "1": 12,
+        "3": 5
+      }
+    },
+    {
+      "row_index": 1106,
+      "name": "903_E. Swapping Characters",
+      "source": 2,
+      "cf_contest_id": 903,
+      "cf_index": "E",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "brute force",
+        "hashing",
+        "implementation",
+        "strings"
+      ],
+      "description_chars": 1571,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 167,
+        "4": 31,
+        "1": 5,
+        "3": 6
+      },
+      "incorrect_languages": {
+        "2": 425,
+        "4": 144,
+        "3": 43,
+        "1": 26
+      }
+    },
+    {
+      "row_index": 1107,
+      "name": "925_F. Parametric Circulation",
+      "source": 2,
+      "cf_contest_id": 925,
+      "cf_index": "F",
+      "cf_rating": 3100,
+      "cf_tags": [
+        "binary search",
+        "flows"
+      ],
+      "description_chars": 2438,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 30
+      },
+      "incorrect_languages": {
+        "2": 32
+      }
+    },
+    {
+      "row_index": 1108,
+      "name": "954_G. Castle Defense",
+      "source": 2,
+      "cf_contest_id": 954,
+      "cf_index": "G",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "binary search",
+        "data structures",
+        "greedy",
+        "two pointers"
+      ],
+      "description_chars": 1822,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 164,
+        "4": 37,
+        "3": 2
+      },
+      "incorrect_languages": {
+        "3": 40,
+        "4": 80,
+        "2": 302,
+        "1": 2
+      }
+    },
+    {
+      "row_index": 1109,
+      "name": "980_F. Cactus to Tree",
+      "source": 2,
+      "cf_contest_id": 980,
+      "cf_index": "F",
+      "cf_rating": 2900,
+      "cf_tags": [
+        "dp",
+        "graphs",
+        "trees"
+      ],
+      "description_chars": 1411,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 83,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "4": 5,
+        "2": 153,
+        "3": 2
+      }
+    },
+    {
+      "row_index": 1200,
+      "name": "665_F. Four Divisors",
+      "source": 2,
+      "cf_contest_id": 665,
+      "cf_index": "F",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "data structures",
+        "dp",
+        "math",
+        "number theory",
+        "sortings",
+        "two pointers"
+      ],
+      "description_chars": 695,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 141,
+        "4": 7
+      },
+      "incorrect_languages": {
+        "2": 187,
+        "4": 78,
+        "3": 12,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1201,
+      "name": "68_D. Half-decay tree",
+      "source": 2,
+      "cf_contest_id": 68,
+      "cf_index": "D",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "data structures",
+        "divide and conquer",
+        "dp",
+        "math",
+        "probabilities"
+      ],
+      "description_chars": 1838,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 172,
+        "4": 19
+      },
+      "incorrect_languages": {
+        "2": 221,
+        "4": 32,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 1202,
+      "name": "712_B. Memory and Trident",
+      "source": 2,
+      "cf_contest_id": 712,
+      "cf_index": "B",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "implementation",
+        "strings"
+      ],
+      "description_chars": 1613,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 207,
+        "4": 190,
+        "2": 205,
+        "1": 90
+      },
+      "incorrect_languages": {
+        "2": 198,
+        "4": 167,
+        "3": 150,
+        "1": 71
+      }
+    },
+    {
+      "row_index": 1203,
+      "name": "733_A. Grasshopper And the String",
+      "source": 2,
+      "cf_contest_id": 733,
+      "cf_index": "A",
+      "cf_rating": 1000,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1175,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 553,
+        "2": 187,
+        "4": 179,
+        "1": 180
+      },
+      "incorrect_languages": {
+        "4": 242,
+        "3": 214,
+        "2": 233,
+        "1": 158
+      }
+    },
+    {
+      "row_index": 1204,
+      "name": "757_B. Bash's Big Day",
+      "source": 2,
+      "cf_contest_id": 757,
+      "cf_index": "B",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "description_chars": 1467,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 172,
+        "3": 101,
+        "2": 185,
+        "1": 43
+      },
+      "incorrect_languages": {
+        "4": 299,
+        "3": 223,
+        "2": 289,
+        "1": 142
+      }
+    },
+    {
+      "row_index": 1205,
+      "name": "778_D. Parquet Re-laying",
+      "source": 2,
+      "cf_contest_id": 778,
+      "cf_index": "D",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "constructive algorithms"
+      ],
+      "description_chars": 1906,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 166,
+        "4": 3,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 178,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 1206,
+      "name": "802_G. Fake News (easy)",
+      "source": 2,
+      "cf_contest_id": 802,
+      "cf_index": "G",
+      "cf_rating": 800,
+      "cf_tags": [
+        "implementation",
+        "strings"
+      ],
+      "description_chars": 736,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 155,
+        "2": 211,
+        "3": 252,
+        "1": 16
+      },
+      "incorrect_languages": {
+        "3": 180,
+        "2": 195,
+        "4": 145,
+        "1": 12
+      }
+    },
+    {
+      "row_index": 1207,
+      "name": "825_C. Multi-judge Solving",
+      "source": 2,
+      "cf_contest_id": 825,
+      "cf_index": "C",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "greedy",
+        "implementation"
+      ],
+      "description_chars": 2146,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 186,
+        "4": 138,
+        "3": 113,
+        "1": 32
+      },
+      "incorrect_languages": {
+        "2": 287,
+        "3": 182,
+        "1": 100,
+        "4": 220
+      }
+    },
+    {
+      "row_index": 1208,
+      "name": "848_A. From Y to Y",
+      "source": 2,
+      "cf_contest_id": 848,
+      "cf_index": "A",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "constructive algorithms"
+      ],
+      "description_chars": 1777,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 140,
+        "3": 64,
+        "2": 285,
+        "1": 36
+      },
+      "incorrect_languages": {
+        "2": 293,
+        "4": 136,
+        "3": 53,
+        "1": 33
+      }
+    },
+    {
+      "row_index": 1209,
+      "name": "86_D. Powerful array",
+      "source": 2,
+      "cf_contest_id": 86,
+      "cf_index": "D",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "data structures",
+        "implementation",
+        "math",
+        "two pointers"
+      ],
+      "description_chars": 1454,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 354,
+        "4": 266
+      },
+      "incorrect_languages": {
+        "3": 27,
+        "4": 202,
+        "2": 393,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1300,
+      "name": "555_D. Case of a Top Secret",
+      "source": 2,
+      "cf_contest_id": 555,
+      "cf_index": "D",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "binary search",
+        "implementation",
+        "math"
+      ],
+      "description_chars": 2532,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 164,
+        "4": 22
+      },
+      "incorrect_languages": {
+        "2": 272,
+        "3": 1,
+        "4": 29
+      }
+    },
+    {
+      "row_index": 1301,
+      "name": "581_C. Developing Skills",
+      "source": 2,
+      "cf_contest_id": 581,
+      "cf_index": "C",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ],
+      "description_chars": 2891,
+      "public_examples": 3,
+      "correct_languages": {
+        "4": 209,
+        "2": 372,
+        "3": 96,
+        "1": 62
+      },
+      "incorrect_languages": {
+        "2": 699,
+        "1": 152,
+        "4": 329,
+        "3": 210
+      }
+    },
+    {
+      "row_index": 1302,
+      "name": "603_B. Moodular Arithmetic",
+      "source": 2,
+      "cf_contest_id": 603,
+      "cf_index": "B",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "combinatorics",
+        "dfs and similar",
+        "dsu",
+        "math",
+        "number theory"
+      ],
+      "description_chars": 1256,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 350,
+        "3": 30,
+        "4": 84,
+        "1": 17
+      },
+      "incorrect_languages": {
+        "2": 430,
+        "4": 147,
+        "3": 52,
+        "1": 49
+      }
+    },
+    {
+      "row_index": 1303,
+      "name": "625_E. Frog Fights",
+      "source": 2,
+      "cf_contest_id": 625,
+      "cf_index": "E",
+      "cf_rating": 2800,
+      "cf_tags": [
+        "data structures",
+        "greedy"
+      ],
+      "description_chars": 2378,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 116,
+        "4": 11
+      },
+      "incorrect_languages": {
+        "4": 26,
+        "2": 178,
+        "3": 8,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 1304,
+      "name": "64_G. Path Canonization",
+      "source": 2,
+      "cf_contest_id": 64,
+      "cf_index": "G",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "*special"
+      ],
+      "description_chars": 1463,
+      "public_examples": 2,
+      "correct_languages": {},
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1305,
+      "name": "675_A. Infinite Sequence",
+      "source": 2,
+      "cf_contest_id": 675,
+      "cf_index": "A",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 1319,
+      "public_examples": 4,
+      "correct_languages": {
+        "1": 173,
+        "4": 268,
+        "3": 418,
+        "2": 288
+      },
+      "incorrect_languages": {
+        "4": 375,
+        "3": 241,
+        "2": 368,
+        "1": 155
+      }
+    },
+    {
+      "row_index": 1306,
+      "name": "699_B. One Bomb",
+      "source": 2,
+      "cf_contest_id": 699,
+      "cf_index": "B",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1447,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 185,
+        "4": 162,
+        "3": 85,
+        "1": 50
+      },
+      "incorrect_languages": {
+        "3": 163,
+        "2": 292,
+        "4": 265,
+        "1": 115
+      }
+    },
+    {
+      "row_index": 1307,
+      "name": "71_D. Solitaire",
+      "source": 2,
+      "cf_contest_id": 71,
+      "cf_index": "D",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "brute force",
+        "implementation"
+      ],
+      "description_chars": 3117,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 128,
+        "4": 29,
+        "3": 11,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "3": 56,
+        "4": 94,
+        "2": 365,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1308,
+      "name": "741_A. Arpa's loud Owf and Mehrdad's evil plan",
+      "source": 2,
+      "cf_contest_id": 741,
+      "cf_index": "A",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "dfs and similar",
+        "math"
+      ],
+      "description_chars": 2436,
+      "public_examples": 3,
+      "correct_languages": {
+        "4": 56,
+        "2": 57,
+        "3": 26,
+        "1": 10
+      },
+      "incorrect_languages": {
+        "4": 56,
+        "2": 100,
+        "3": 21,
+        "1": 3
+      }
+    },
+    {
+      "row_index": 1309,
+      "name": "764_E. Timofey and remoduling",
+      "source": 2,
+      "cf_contest_id": 764,
+      "cf_index": "E",
+      "cf_rating": 2600,
+      "cf_tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "description_chars": 1336,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 90,
+        "4": 2,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 184,
+        "4": 2,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 1400,
+      "name": "437_E. The Child and Polygon",
+      "source": 2,
+      "cf_contest_id": 437,
+      "cf_index": "E",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "dp",
+        "geometry"
+      ],
+      "description_chars": 1434,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 208,
+        "4": 17
+      },
+      "incorrect_languages": {
+        "2": 281,
+        "4": 47,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 1401,
+      "name": "45_G. Prime Problem",
+      "source": 2,
+      "cf_contest_id": 45,
+      "cf_index": "G",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "number theory"
+      ],
+      "description_chars": 1663,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 17,
+        "2": 172
+      },
+      "incorrect_languages": {
+        "2": 217,
+        "4": 53,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 1402,
+      "name": "483_A. Counterexample ",
+      "source": 2,
+      "cf_contest_id": 483,
+      "cf_index": "A",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "description_chars": 1629,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 418,
+        "1": 152,
+        "4": 217,
+        "2": 178
+      },
+      "incorrect_languages": {
+        "1": 110,
+        "2": 200,
+        "3": 179,
+        "4": 191
+      }
+    },
+    {
+      "row_index": 1403,
+      "name": "507_A. Amr and Music",
+      "source": 2,
+      "cf_contest_id": 507,
+      "cf_index": "A",
+      "cf_rating": 1000,
+      "cf_tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ],
+      "description_chars": 1345,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 508,
+        "4": 403,
+        "1": 185,
+        "3": 375
+      },
+      "incorrect_languages": {
+        "2": 490,
+        "4": 326,
+        "3": 248,
+        "1": 149
+      }
+    },
+    {
+      "row_index": 1404,
+      "name": "530_B. String inside out",
+      "source": 2,
+      "cf_contest_id": 530,
+      "cf_index": "B",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "*special"
+      ],
+      "description_chars": 623,
+      "public_examples": 2,
+      "correct_languages": {},
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 1405,
+      "name": "556_B. Case of Fake Numbers",
+      "source": 2,
+      "cf_contest_id": 556,
+      "cf_index": "B",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "brute force",
+        "implementation"
+      ],
+      "description_chars": 1878,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 146,
+        "2": 228,
+        "4": 215,
+        "1": 129
+      },
+      "incorrect_languages": {
+        "3": 45,
+        "4": 142,
+        "2": 196,
+        "1": 40
+      }
+    },
+    {
+      "row_index": 1406,
+      "name": "581_F. Zublicanes and Mumocrates",
+      "source": 2,
+      "cf_contest_id": 581,
+      "cf_index": "F",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "dp",
+        "trees",
+        "two pointers"
+      ],
+      "description_chars": 2003,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 244,
+        "4": 23
+      },
+      "incorrect_languages": {
+        "2": 239,
+        "4": 25,
+        "3": 3,
+        "1": 3
+      }
+    },
+    {
+      "row_index": 1407,
+      "name": "603_E. Pastoral Oddities",
+      "source": 2,
+      "cf_contest_id": 603,
+      "cf_index": "E",
+      "cf_rating": 3000,
+      "cf_tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "math",
+        "trees"
+      ],
+      "description_chars": 2373,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 244,
+        "4": 4
+      },
+      "incorrect_languages": {
+        "2": 241,
+        "4": 5
+      }
+    },
+    {
+      "row_index": 1408,
+      "name": "626_C. Block Towers",
+      "source": 2,
+      "cf_contest_id": 626,
+      "cf_index": "C",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "brute force",
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "description_chars": 1279,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 192,
+        "4": 165,
+        "3": 53,
+        "1": 31
+      },
+      "incorrect_languages": {
+        "3": 115,
+        "1": 67,
+        "2": 200,
+        "4": 171
+      }
+    },
+    {
+      "row_index": 1409,
+      "name": "650_A. Watchmen",
+      "source": 2,
+      "cf_contest_id": 650,
+      "cf_index": "A",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "data structures",
+        "geometry",
+        "math"
+      ],
+      "description_chars": 1493,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 297,
+        "3": 256,
+        "1": 94,
+        "4": 263
+      },
+      "incorrect_languages": {
+        "4": 281,
+        "3": 178,
+        "2": 297,
+        "1": 43
+      }
+    },
+    {
+      "row_index": 1500,
+      "name": "325_A. Square and Rectangles",
+      "source": 2,
+      "cf_contest_id": 325,
+      "cf_index": "A",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1206,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 252,
+        "4": 119,
+        "1": 38,
+        "3": 19
+      },
+      "incorrect_languages": {
+        "2": 288,
+        "4": 131,
+        "1": 48,
+        "3": 28
+      }
+    },
+    {
+      "row_index": 1501,
+      "name": "348_B. Apple Tree",
+      "source": 2,
+      "cf_contest_id": 348,
+      "cf_index": "B",
+      "cf_rating": 2100,
+      "cf_tags": [
+        "dfs and similar",
+        "number theory",
+        "trees"
+      ],
+      "description_chars": 1513,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 132,
+        "4": 55,
+        "1": 3
+      },
+      "incorrect_languages": {
+        "2": 412,
+        "4": 156,
+        "1": 22,
+        "3": 9
+      }
+    },
+    {
+      "row_index": 1502,
+      "name": "371_C. Hamburgers",
+      "source": 2,
+      "cf_contest_id": 371,
+      "cf_index": "C",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "binary search",
+        "brute force"
+      ],
+      "description_chars": 2182,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 243,
+        "4": 185,
+        "2": 183,
+        "1": 53
+      },
+      "incorrect_languages": {
+        "4": 224,
+        "2": 224,
+        "3": 181,
+        "1": 55
+      }
+    },
+    {
+      "row_index": 1503,
+      "name": "392_E. Deleting Substrings",
+      "source": 2,
+      "cf_contest_id": 392,
+      "cf_index": "E",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1294,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 112,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 172,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 1504,
+      "name": "416_A. Guess a number!",
+      "source": 2,
+      "cf_contest_id": 416,
+      "cf_index": "A",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "greedy",
+        "implementation",
+        "two pointers"
+      ],
+      "description_chars": 1776,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 191,
+        "3": 157,
+        "4": 174,
+        "1": 88
+      },
+      "incorrect_languages": {
+        "2": 277,
+        "3": 261,
+        "4": 233,
+        "1": 150
+      }
+    },
+    {
+      "row_index": 1505,
+      "name": "442_D. Adam and Tree",
+      "source": 2,
+      "cf_contest_id": 442,
+      "cf_index": "D",
+      "cf_rating": 2600,
+      "cf_tags": [
+        "data structures",
+        "trees"
+      ],
+      "description_chars": 1666,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 206,
+        "4": 9
+      },
+      "incorrect_languages": {
+        "1": 2,
+        "2": 178,
+        "4": 6
+      }
+    },
+    {
+      "row_index": 1506,
+      "name": "464_E. The Classic Problem",
+      "source": 2,
+      "cf_contest_id": 464,
+      "cf_index": "E",
+      "cf_rating": 3000,
+      "cf_tags": [
+        "data structures",
+        "graphs",
+        "shortest paths"
+      ],
+      "description_chars": 1817,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 69,
+        "4": 10
+      },
+      "incorrect_languages": {
+        "2": 329,
+        "4": 43,
+        "3": 19
+      }
+    },
+    {
+      "row_index": 1507,
+      "name": "488_D. Strip",
+      "source": 2,
+      "cf_contest_id": 488,
+      "cf_index": "D",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "two pointers"
+      ],
+      "description_chars": 1014,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 88,
+        "1": 1,
+        "4": 20,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 135,
+        "4": 24,
+        "3": 3,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 1508,
+      "name": "512_C. Fox And Dinner",
+      "source": 2,
+      "cf_contest_id": 512,
+      "cf_index": "C",
+      "cf_rating": 2300,
+      "cf_tags": [
+        "flows"
+      ],
+      "description_chars": 1769,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 240,
+        "4": 69,
+        "3": 6
+      },
+      "incorrect_languages": {
+        "2": 281,
+        "4": 42,
+        "3": 6
+      }
+    },
+    {
+      "row_index": 1509,
+      "name": "536_D. Tavas in Kansas",
+      "source": 2,
+      "cf_contest_id": 536,
+      "cf_index": "D",
+      "cf_rating": 2900,
+      "cf_tags": [
+        "dp",
+        "games"
+      ],
+      "description_chars": 2665,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 149,
+        "4": 8
+      },
+      "incorrect_languages": {
+        "2": 280,
+        "4": 10
+      }
+    },
+    {
+      "row_index": 1600,
+      "name": "234_E. Champions' League",
+      "source": 2,
+      "cf_contest_id": 234,
+      "cf_index": "E",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 3905,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 51,
+        "2": 1
+      },
+      "incorrect_languages": {
+        "4": 27,
+        "2": 176,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1601,
+      "name": "25_C. Roads in Berland",
+      "source": 2,
+      "cf_contest_id": 25,
+      "cf_index": "C",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "graphs",
+        "shortest paths"
+      ],
+      "description_chars": 2259,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 167,
+        "4": 150,
+        "3": 10
+      },
+      "incorrect_languages": {
+        "4": 204,
+        "2": 224,
+        "1": 25,
+        "3": 17
+      }
+    },
+    {
+      "row_index": 1602,
+      "name": "283_C. Coin Troubles",
+      "source": 2,
+      "cf_contest_id": 283,
+      "cf_index": "C",
+      "cf_rating": 2100,
+      "cf_tags": [
+        "dp"
+      ],
+      "description_chars": 1899,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 241,
+        "4": 43
+      },
+      "incorrect_languages": {
+        "2": 294,
+        "4": 31,
+        "1": 2
+      }
+    },
+    {
+      "row_index": 1603,
+      "name": "306_B. Optimizer",
+      "source": 2,
+      "cf_contest_id": 306,
+      "cf_index": "B",
+      "cf_rating": 2100,
+      "cf_tags": [
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "description_chars": 1539,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 141,
+        "4": 22,
+        "1": 3
+      },
+      "incorrect_languages": {
+        "2": 248,
+        "4": 51,
+        "1": 8,
+        "3": 8
+      }
+    },
+    {
+      "row_index": 1604,
+      "name": "331_D1. Escaping on Beaveractor",
+      "source": 2,
+      "cf_contest_id": 331,
+      "cf_index": "D1",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "dfs and similar",
+        "implementation"
+      ],
+      "description_chars": 2864,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 151,
+        "4": 7
+      },
+      "incorrect_languages": {
+        "2": 457,
+        "4": 19,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1605,
+      "name": "354_A. Vasya and Robot",
+      "source": 2,
+      "cf_contest_id": 354,
+      "cf_index": "A",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "brute force",
+        "greedy",
+        "math"
+      ],
+      "description_chars": 1955,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 279,
+        "4": 202,
+        "3": 30,
+        "1": 38
+      },
+      "incorrect_languages": {
+        "2": 294,
+        "4": 164,
+        "1": 30,
+        "3": 29
+      }
+    },
+    {
+      "row_index": 1606,
+      "name": "378_B. Semifinals",
+      "source": 2,
+      "cf_contest_id": 378,
+      "cf_index": "B",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "implementation",
+        "sortings"
+      ],
+      "description_chars": 2393,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 115,
+        "3": 89,
+        "2": 151,
+        "1": 53
+      },
+      "incorrect_languages": {
+        "2": 142,
+        "3": 49,
+        "4": 99,
+        "1": 41
+      }
+    },
+    {
+      "row_index": 1607,
+      "name": "39_D. Cubical Planet",
+      "source": 2,
+      "cf_contest_id": 39,
+      "cf_index": "D",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 921,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 92,
+        "2": 220,
+        "1": 16,
+        "4": 121
+      },
+      "incorrect_languages": {
+        "2": 189,
+        "4": 43,
+        "3": 56,
+        "1": 8
+      }
+    },
+    {
+      "row_index": 1608,
+      "name": "424_E. Colored Jenga",
+      "source": 2,
+      "cf_contest_id": 424,
+      "cf_index": "E",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "dfs and similar",
+        "dp",
+        "probabilities"
+      ],
+      "description_chars": 3116,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 79
+      },
+      "incorrect_languages": {
+        "2": 52
+      }
+    },
+    {
+      "row_index": 1609,
+      "name": "449_C. Jzzhu and Apples",
+      "source": 2,
+      "cf_contest_id": 449,
+      "cf_index": "C",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "constructive algorithms",
+        "number theory"
+      ],
+      "description_chars": 906,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 276,
+        "4": 55,
+        "3": 9,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "4": 67,
+        "2": 294,
+        "3": 4,
+        "1": 8
+      }
+    },
+    {
+      "row_index": 1700,
+      "name": "1547_E. Air Conditioners",
+      "source": 2,
+      "cf_contest_id": 1547,
+      "cf_index": "E",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "data structures",
+        "dp",
+        "implementation",
+        "shortest paths",
+        "sortings",
+        "two pointers"
+      ],
+      "description_chars": 2746,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 102,
+        "3": 149,
+        "4": 131,
+        "1": 7
+      },
+      "incorrect_languages": {
+        "4": 89,
+        "2": 100,
+        "3": 91
+      }
+    },
+    {
+      "row_index": 1701,
+      "name": "175_B. Plane of Tanks: Pro",
+      "source": 2,
+      "cf_contest_id": 175,
+      "cf_index": "B",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 3349,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 179,
+        "3": 10,
+        "4": 74,
+        "1": 22
+      },
+      "incorrect_languages": {
+        "2": 196,
+        "1": 25,
+        "4": 92,
+        "3": 14
+      }
+    },
+    {
+      "row_index": 1702,
+      "name": "195_C. Try and Catch",
+      "source": 2,
+      "cf_contest_id": 195,
+      "cf_index": "C",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "expression parsing",
+        "implementation"
+      ],
+      "description_chars": 4528,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 15,
+        "4": 84,
+        "1": 26,
+        "2": 170
+      },
+      "incorrect_languages": {
+        "2": 230,
+        "1": 64,
+        "4": 90,
+        "3": 9
+      }
+    },
+    {
+      "row_index": 1703,
+      "name": "219_C. Color Stripe",
+      "source": 2,
+      "cf_contest_id": 219,
+      "cf_index": "C",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "brute force",
+        "dp",
+        "greedy"
+      ],
+      "description_chars": 848,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 187,
+        "3": 47,
+        "4": 165,
+        "1": 46
+      },
+      "incorrect_languages": {
+        "2": 231,
+        "4": 202,
+        "1": 102,
+        "3": 126
+      }
+    },
+    {
+      "row_index": 1704,
+      "name": "242_E. XOR on Segment",
+      "source": 2,
+      "cf_contest_id": 242,
+      "cf_index": "E",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "bitmasks",
+        "data structures"
+      ],
+      "description_chars": 2076,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 169,
+        "4": 149
+      },
+      "incorrect_languages": {
+        "4": 146,
+        "2": 194,
+        "3": 4,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 1705,
+      "name": "268_C. Beautiful Sets of Points",
+      "source": 2,
+      "cf_contest_id": 268,
+      "cf_index": "C",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "constructive algorithms",
+        "implementation"
+      ],
+      "description_chars": 1286,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 182,
+        "2": 188,
+        "3": 199,
+        "1": 99
+      },
+      "incorrect_languages": {
+        "4": 174,
+        "3": 180,
+        "2": 200,
+        "1": 118
+      }
+    },
+    {
+      "row_index": 1706,
+      "name": "290_F. Greedy Petya",
+      "source": 2,
+      "cf_contest_id": 290,
+      "cf_index": "F",
+      "cf_rating": 2800,
+      "cf_tags": [
+        "*special",
+        "dfs and similar",
+        "graphs",
+        "greedy"
+      ],
+      "description_chars": 967,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 43,
+        "4": 3
+      },
+      "incorrect_languages": {
+        "2": 205,
+        "4": 85,
+        "1": 11,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 1707,
+      "name": "316_C2. Tidying Up",
+      "source": 2,
+      "cf_contest_id": 316,
+      "cf_index": "C2",
+      "cf_rating": 2300,
+      "cf_tags": [
+        "flows",
+        "graph matchings"
+      ],
+      "description_chars": 2518,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 102,
+        "4": 13
+      },
+      "incorrect_languages": {
+        "2": 100,
+        "4": 10
+      }
+    },
+    {
+      "row_index": 1708,
+      "name": "339_C. Xenia and Weights",
+      "source": 2,
+      "cf_contest_id": 339,
+      "cf_index": "C",
+      "cf_rating": 1700,
+      "cf_tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths"
+      ],
+      "description_chars": 1873,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 160,
+        "1": 34,
+        "3": 69,
+        "2": 188
+      },
+      "incorrect_languages": {
+        "4": 246,
+        "3": 176,
+        "2": 277,
+        "1": 111
+      }
+    },
+    {
+      "row_index": 1709,
+      "name": "361_E. Levko and Strings",
+      "source": 2,
+      "cf_contest_id": 361,
+      "cf_index": "E",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "combinatorics",
+        "dp"
+      ],
+      "description_chars": 1186,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 154,
+        "4": 17
+      },
+      "incorrect_languages": {
+        "2": 144,
+        "4": 11,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 1800,
+      "name": "1437_B. Reverse Binary Strings",
+      "source": 2,
+      "cf_contest_id": 1437,
+      "cf_index": "B",
+      "cf_rating": 1200,
+      "cf_tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "description_chars": 1385,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 192,
+        "3": 602,
+        "4": 192,
+        "1": 18
+      },
+      "incorrect_languages": {
+        "3": 194,
+        "4": 186,
+        "2": 201,
+        "1": 27
+      }
+    },
+    {
+      "row_index": 1801,
+      "name": "1461_F. Mathematical Expression",
+      "source": 2,
+      "cf_contest_id": 1461,
+      "cf_index": "F",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "constructive algorithms",
+        "dp",
+        "greedy"
+      ],
+      "description_chars": 1741,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 84,
+        "4": 6,
+        "3": 5
+      },
+      "incorrect_languages": {
+        "3": 100,
+        "2": 100,
+        "4": 81,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 1802,
+      "name": "1487_A. Arena",
+      "source": 2,
+      "cf_contest_id": 1487,
+      "cf_index": "A",
+      "cf_rating": 800,
+      "cf_tags": [
+        "implementation",
+        "sortings"
+      ],
+      "description_chars": 1584,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 100,
+        "4": 100,
+        "1": 20,
+        "2": 93
+      },
+      "incorrect_languages": {
+        "4": 99,
+        "3": 100,
+        "2": 100,
+        "1": 2
+      }
+    },
+    {
+      "row_index": 1803,
+      "name": "1510_I. Is It Rated?",
+      "source": 2,
+      "cf_contest_id": 1510,
+      "cf_index": "I",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "greedy",
+        "interactive",
+        "math",
+        "probabilities"
+      ],
+      "description_chars": 2707,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 78
+      },
+      "incorrect_languages": {
+        "3": 6,
+        "2": 100,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 1804,
+      "name": "1538_C. Number of Pairs",
+      "source": 2,
+      "cf_contest_id": 1538,
+      "cf_index": "C",
+      "cf_rating": 0,
+      "cf_tags": [
+        "binary search",
+        "data structures",
+        "math",
+        "two pointers"
+      ],
+      "description_chars": 994,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 98,
+        "4": 98,
+        "2": 91,
+        "1": 9
+      },
+      "incorrect_languages": {
+        "3": 100,
+        "4": 100,
+        "2": 100,
+        "1": 2
+      }
+    },
+    {
+      "row_index": 1805,
+      "name": "164_C. Machine Programming",
+      "source": 2,
+      "cf_contest_id": 164,
+      "cf_index": "C",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "flows",
+        "graphs"
+      ],
+      "description_chars": 1695,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 45,
+        "2": 138
+      },
+      "incorrect_languages": {
+        "2": 193,
+        "4": 99,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 1806,
+      "name": "185_D. Visit of the Great",
+      "source": 2,
+      "cf_contest_id": 185,
+      "cf_index": "D",
+      "cf_rating": 2600,
+      "cf_tags": [
+        "math",
+        "number theory"
+      ],
+      "description_chars": 1705,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 130,
+        "4": 8
+      },
+      "incorrect_languages": {
+        "2": 331,
+        "4": 36
+      }
+    },
+    {
+      "row_index": 1807,
+      "name": "207_D10. The Beaver's Problem - 3",
+      "source": 2,
+      "cf_contest_id": 207,
+      "cf_index": "D10",
+      "cf_rating": 2100,
+      "cf_tags": [],
+      "description_chars": 2254,
+      "public_examples": 0,
+      "correct_languages": {
+        "2": 5,
+        "4": 3
+      },
+      "incorrect_languages": {
+        "4": 4,
+        "2": 1
+      }
+    },
+    {
+      "row_index": 1808,
+      "name": "231_E. Cactus",
+      "source": 2,
+      "cf_contest_id": 231,
+      "cf_index": "E",
+      "cf_rating": 2100,
+      "cf_tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "trees"
+      ],
+      "description_chars": 2360,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 1,
+        "2": 170,
+        "4": 31
+      },
+      "incorrect_languages": {
+        "2": 195,
+        "4": 24,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 1809,
+      "name": "257_D. Sum",
+      "source": 2,
+      "cf_contest_id": 257,
+      "cf_index": "D",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "greedy",
+        "math"
+      ],
+      "description_chars": 1333,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 178,
+        "4": 75,
+        "3": 9,
+        "1": 17
+      },
+      "incorrect_languages": {
+        "2": 196,
+        "3": 10,
+        "4": 80,
+        "1": 20
+      }
+    },
+    {
+      "row_index": 1900,
+      "name": "1350_D. Orac and Medians",
+      "source": 2,
+      "cf_contest_id": 1350,
+      "cf_index": "D",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "description_chars": 1689,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 85,
+        "4": 62,
+        "3": 73,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "2": 179,
+        "3": 139,
+        "4": 129,
+        "1": 5
+      }
+    },
+    {
+      "row_index": 1901,
+      "name": "1370_F2. The Hidden Pair (Hard Version)",
+      "source": 2,
+      "cf_contest_id": 1370,
+      "cf_index": "F2",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "interactive",
+        "shortest paths",
+        "trees"
+      ],
+      "description_chars": 4222,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 47,
+        "4": 18
+      },
+      "incorrect_languages": {
+        "2": 268,
+        "4": 47,
+        "3": 22,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1902,
+      "name": "1393_C. Pinkie Pie Eats Patty-cakes",
+      "source": 2,
+      "cf_contest_id": 1393,
+      "cf_index": "C",
+      "cf_rating": 1700,
+      "cf_tags": [
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "description_chars": 2275,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 179,
+        "2": 178,
+        "3": 329,
+        "1": 14
+      },
+      "incorrect_languages": {
+        "4": 168,
+        "1": 22,
+        "2": 204,
+        "3": 177
+      }
+    },
+    {
+      "row_index": 1903,
+      "name": "1418_B. Negative Prefixes",
+      "source": 2,
+      "cf_contest_id": 1418,
+      "cf_index": "B",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "greedy",
+        "sortings"
+      ],
+      "description_chars": 3161,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 561,
+        "1": 18,
+        "4": 186,
+        "2": 186
+      },
+      "incorrect_languages": {
+        "4": 164,
+        "3": 178,
+        "2": 198,
+        "1": 5
+      }
+    },
+    {
+      "row_index": 1904,
+      "name": "1436_A. Reorder",
+      "source": 2,
+      "cf_contest_id": 1436,
+      "cf_index": "A",
+      "cf_rating": 800,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 1145,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 953,
+        "4": 239,
+        "2": 229,
+        "1": 25
+      },
+      "incorrect_languages": {
+        "2": 197,
+        "3": 172,
+        "4": 152
+      }
+    },
+    {
+      "row_index": 1905,
+      "name": "145_D. Lucky Pair",
+      "source": 2,
+      "cf_contest_id": 145,
+      "cf_index": "D",
+      "cf_rating": 2900,
+      "cf_tags": [
+        "combinatorics",
+        "data structures",
+        "implementation"
+      ],
+      "description_chars": 1859,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 103,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 223,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 1906,
+      "name": "1485_F. Copy or Prefix Sum",
+      "source": 2,
+      "cf_contest_id": 1485,
+      "cf_index": "F",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "combinatorics",
+        "data structures",
+        "dp",
+        "sortings"
+      ],
+      "description_chars": 1229,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 93,
+        "4": 18,
+        "3": 20,
+        "1": 1
+      },
+      "incorrect_languages": {
+        "3": 7,
+        "2": 100,
+        "4": 27
+      }
+    },
+    {
+      "row_index": 1907,
+      "name": "150_D. Mission Impassable",
+      "source": 2,
+      "cf_contest_id": 150,
+      "cf_index": "D",
+      "cf_rating": 2600,
+      "cf_tags": [
+        "dp",
+        "strings"
+      ],
+      "description_chars": 2689,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 148,
+        "4": 13
+      },
+      "incorrect_languages": {
+        "2": 233,
+        "4": 28,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1908,
+      "name": "1536_B. Prinzessin der Verurteilung",
+      "source": 2,
+      "cf_contest_id": 1536,
+      "cf_index": "B",
+      "cf_rating": 1200,
+      "cf_tags": [
+        "brute force",
+        "constructive algorithms",
+        "strings"
+      ],
+      "description_chars": 1949,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 90,
+        "4": 99,
+        "3": 100,
+        "1": 12
+      },
+      "incorrect_languages": {
+        "4": 100,
+        "3": 100,
+        "2": 100,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 1909,
+      "name": "163_A. Substring and Subsequence",
+      "source": 2,
+      "cf_contest_id": 163,
+      "cf_index": "A",
+      "cf_rating": 1700,
+      "cf_tags": [
+        "dp"
+      ],
+      "description_chars": 2049,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 311,
+        "4": 100,
+        "3": 4,
+        "1": 2
+      },
+      "incorrect_languages": {
+        "2": 272,
+        "4": 24,
+        "3": 4
+      }
+    },
+    {
+      "row_index": 2000,
+      "name": "1276_E. Four Stones",
+      "source": 2,
+      "cf_contest_id": 1276,
+      "cf_index": "E",
+      "cf_rating": 3500,
+      "cf_tags": [
+        "constructive algorithms"
+      ],
+      "description_chars": 2284,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 14,
+        "3": 2
+      },
+      "incorrect_languages": {
+        "2": 62
+      }
+    },
+    {
+      "row_index": 2001,
+      "name": "1296_E2. String Coloring (hard version)",
+      "source": 2,
+      "cf_contest_id": 1296,
+      "cf_index": "E2",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "data structures",
+        "dp"
+      ],
+      "description_chars": 1878,
+      "public_examples": 4,
+      "correct_languages": {
+        "4": 103,
+        "2": 106,
+        "3": 72,
+        "1": 5
+      },
+      "incorrect_languages": {
+        "2": 101,
+        "3": 41,
+        "4": 76,
+        "1": 7
+      }
+    },
+    {
+      "row_index": 2002,
+      "name": "131_F. Present to Mom",
+      "source": 2,
+      "cf_contest_id": 131,
+      "cf_index": "F",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "binary search",
+        "two pointers"
+      ],
+      "description_chars": 2336,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 201,
+        "4": 37
+      },
+      "incorrect_languages": {
+        "2": 216,
+        "4": 22,
+        "1": 8
+      }
+    },
+    {
+      "row_index": 2003,
+      "name": "1339_C. Powered Addition",
+      "source": 2,
+      "cf_contest_id": 1339,
+      "cf_index": "C",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "greedy",
+        "math"
+      ],
+      "description_chars": 1680,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 272,
+        "4": 276,
+        "3": 647,
+        "1": 34
+      },
+      "incorrect_languages": {
+        "2": 362,
+        "4": 304,
+        "3": 328,
+        "1": 46
+      }
+    },
+    {
+      "row_index": 2004,
+      "name": "1360_G. A/B Matrix",
+      "source": 2,
+      "cf_contest_id": 1360,
+      "cf_index": "G",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "description_chars": 1407,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 249,
+        "1": 21,
+        "4": 142,
+        "2": 163
+      },
+      "incorrect_languages": {
+        "3": 209,
+        "4": 189,
+        "2": 218,
+        "1": 24
+      }
+    },
+    {
+      "row_index": 2005,
+      "name": "1381_A1. Prefix Flip (Easy Version)",
+      "source": 2,
+      "cf_contest_id": 1381,
+      "cf_index": "A1",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "constructive algorithms",
+        "data structures",
+        "strings"
+      ],
+      "description_chars": 1791,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 440,
+        "4": 380,
+        "3": 990,
+        "1": 43
+      },
+      "incorrect_languages": {
+        "2": 496,
+        "4": 343,
+        "3": 375,
+        "1": 43
+      }
+    },
+    {
+      "row_index": 2006,
+      "name": "1401_A. Distance and Axis",
+      "source": 2,
+      "cf_contest_id": 1401,
+      "cf_index": "A",
+      "cf_rating": 900,
+      "cf_tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "description_chars": 1273,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 1315,
+        "4": 200,
+        "1": 32,
+        "2": 199
+      },
+      "incorrect_languages": {
+        "2": 199,
+        "4": 191,
+        "3": 197,
+        "1": 25
+      }
+    },
+    {
+      "row_index": 2007,
+      "name": "1424_H. Lookup Tables",
+      "source": 2,
+      "cf_contest_id": 1424,
+      "cf_index": "H",
+      "cf_rating": 3000,
+      "cf_tags": [
+        "bitmasks"
+      ],
+      "description_chars": 2587,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 27
+      },
+      "incorrect_languages": {
+        "2": 67,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 2008,
+      "name": "1445_D. Divide and Sum",
+      "source": 2,
+      "cf_contest_id": 1445,
+      "cf_index": "D",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "combinatorics",
+        "math",
+        "sortings"
+      ],
+      "description_chars": 1787,
+      "public_examples": 4,
+      "correct_languages": {
+        "4": 49,
+        "3": 64,
+        "2": 84,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "4": 36,
+        "2": 100,
+        "3": 20,
+        "1": 3
+      }
+    },
+    {
+      "row_index": 2009,
+      "name": "146_D. Lucky Number 2",
+      "source": 2,
+      "cf_contest_id": 146,
+      "cf_index": "D",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "constructive algorithms"
+      ],
+      "description_chars": 1130,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 93,
+        "4": 31,
+        "3": 4,
+        "1": 15
+      },
+      "incorrect_languages": {
+        "2": 315,
+        "4": 60,
+        "3": 11,
+        "1": 37
+      }
+    },
+    {
+      "row_index": 2100,
+      "name": "1184_B1. The Doctor Meets Vader (Easy)",
+      "source": 2,
+      "cf_contest_id": 1184,
+      "cf_index": "B1",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "binary search",
+        "sortings"
+      ],
+      "description_chars": 1802,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 71,
+        "3": 92,
+        "2": 188,
+        "1": 2
+      },
+      "incorrect_languages": {
+        "2": 203,
+        "3": 90,
+        "4": 54,
+        "1": 2
+      }
+    },
+    {
+      "row_index": 2101,
+      "name": "1202_A. You Are Given Two Binary Strings...",
+      "source": 2,
+      "cf_contest_id": 1202,
+      "cf_index": "A",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "bitmasks",
+        "greedy"
+      ],
+      "description_chars": 2574,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 233,
+        "3": 255,
+        "4": 160,
+        "1": 23
+      },
+      "incorrect_languages": {
+        "2": 192,
+        "3": 114,
+        "1": 21,
+        "4": 67
+      }
+    },
+    {
+      "row_index": 2102,
+      "name": "1219_F. Guarding warehouses",
+      "source": 2,
+      "cf_contest_id": 1219,
+      "cf_index": "F",
+      "cf_rating": 3000,
+      "cf_tags": [
+        "data structures",
+        "geometry"
+      ],
+      "description_chars": 2906,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 26,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "3": 1,
+        "2": 68,
+        "4": 3
+      }
+    },
+    {
+      "row_index": 2103,
+      "name": "1244_A. Pens and Pencils",
+      "source": 2,
+      "cf_contest_id": 1244,
+      "cf_index": "A",
+      "cf_rating": 800,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 2689,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 1048,
+        "4": 282,
+        "2": 399,
+        "1": 38
+      },
+      "incorrect_languages": {
+        "2": 291,
+        "3": 181,
+        "4": 162,
+        "1": 15
+      }
+    },
+    {
+      "row_index": 2104,
+      "name": "1263_E. Editor",
+      "source": 2,
+      "cf_contest_id": 1263,
+      "cf_index": "E",
+      "cf_rating": 2100,
+      "cf_tags": [
+        "data structures",
+        "implementation"
+      ],
+      "description_chars": 3670,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 159,
+        "4": 75,
+        "3": 10,
+        "1": 5
+      },
+      "incorrect_languages": {
+        "2": 222,
+        "4": 121,
+        "3": 40,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 2105,
+      "name": "1285_A. Mezo Playing Zoma",
+      "source": 2,
+      "cf_contest_id": 1285,
+      "cf_index": "A",
+      "cf_rating": 800,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 1440,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 1255,
+        "1": 39,
+        "2": 247,
+        "4": 259
+      },
+      "incorrect_languages": {
+        "3": 159,
+        "2": 197,
+        "4": 129,
+        "1": 5
+      }
+    },
+    {
+      "row_index": 2106,
+      "name": "1304_C. Air Conditioner",
+      "source": 2,
+      "cf_contest_id": 1304,
+      "cf_index": "C",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "dp",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ],
+      "description_chars": 3493,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 427,
+        "4": 182,
+        "2": 187,
+        "1": 17
+      },
+      "incorrect_languages": {
+        "2": 198,
+        "3": 191,
+        "4": 186,
+        "1": 14
+      }
+    },
+    {
+      "row_index": 2107,
+      "name": "1328_D. Carousel",
+      "source": 2,
+      "cf_contest_id": 1328,
+      "cf_index": "D",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "constructive algorithms",
+        "dp",
+        "graphs",
+        "greedy",
+        "math"
+      ],
+      "description_chars": 2090,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 24,
+        "3": 365,
+        "4": 170,
+        "2": 172
+      },
+      "incorrect_languages": {
+        "4": 328,
+        "2": 310,
+        "3": 310,
+        "1": 93
+      }
+    },
+    {
+      "row_index": 2108,
+      "name": "1348_D. Phoenix and Science",
+      "source": 2,
+      "cf_contest_id": 1348,
+      "cf_index": "D",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "binary search",
+        "constructive algorithms",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "description_chars": 3015,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 248,
+        "4": 159,
+        "1": 21,
+        "2": 171
+      },
+      "incorrect_languages": {
+        "3": 146,
+        "2": 200,
+        "4": 134,
+        "1": 26
+      }
+    },
+    {
+      "row_index": 2109,
+      "name": "1369_B. AccurateLee",
+      "source": 2,
+      "cf_contest_id": 1369,
+      "cf_index": "B",
+      "cf_rating": 1200,
+      "cf_tags": [
+        "greedy",
+        "implementation",
+        "strings"
+      ],
+      "description_chars": 2096,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 224,
+        "3": 1084,
+        "4": 229,
+        "1": 32
+      },
+      "incorrect_languages": {
+        "4": 176,
+        "2": 201,
+        "3": 183,
+        "1": 8
+      }
+    },
+    {
+      "row_index": 2200,
+      "name": "1105_E. Helping Hiasat ",
+      "source": 2,
+      "cf_contest_id": 1105,
+      "cf_index": "E",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "meet-in-the-middle"
+      ],
+      "description_chars": 1650,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 167,
+        "4": 43,
+        "1": 1,
+        "3": 2
+      },
+      "incorrect_languages": {
+        "2": 249,
+        "3": 63,
+        "4": 124,
+        "1": 14
+      }
+    },
+    {
+      "row_index": 2201,
+      "name": "1133_A. Middle of the Contest",
+      "source": 2,
+      "cf_contest_id": 1133,
+      "cf_index": "A",
+      "cf_rating": 1000,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1465,
+      "public_examples": 3,
+      "correct_languages": {
+        "3": 845,
+        "4": 187,
+        "2": 206,
+        "1": 77
+      },
+      "incorrect_languages": {
+        "2": 200,
+        "3": 191,
+        "4": 177,
+        "1": 42
+      }
+    },
+    {
+      "row_index": 2202,
+      "name": "1153_D. Serval and Rooted Tree",
+      "source": 2,
+      "cf_contest_id": 1153,
+      "cf_index": "D",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "binary search",
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ],
+      "description_chars": 2419,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 218,
+        "4": 104,
+        "1": 7,
+        "3": 33
+      },
+      "incorrect_languages": {
+        "2": 195,
+        "3": 48,
+        "4": 96,
+        "1": 9
+      }
+    },
+    {
+      "row_index": 2203,
+      "name": "1175_C. Electrification",
+      "source": 2,
+      "cf_contest_id": 1175,
+      "cf_index": "C",
+      "cf_rating": 1600,
+      "cf_tags": [
+        "binary search",
+        "brute force",
+        "greedy"
+      ],
+      "description_chars": 1260,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 23,
+        "2": 175,
+        "4": 140,
+        "3": 94
+      },
+      "incorrect_languages": {
+        "4": 161,
+        "3": 133,
+        "2": 224,
+        "1": 33
+      }
+    },
+    {
+      "row_index": 2204,
+      "name": "1194_B. Yet Another Crosses Problem",
+      "source": 2,
+      "cf_contest_id": 1194,
+      "cf_index": "B",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 2612,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 281,
+        "2": 161,
+        "1": 27,
+        "4": 169
+      },
+      "incorrect_languages": {
+        "4": 170,
+        "2": 200,
+        "3": 173,
+        "1": 16
+      }
+    },
+    {
+      "row_index": 2205,
+      "name": "1210_F2. Marek and Matching (hard version)",
+      "source": 2,
+      "cf_contest_id": 1210,
+      "cf_index": "F2",
+      "cf_rating": 3200,
+      "cf_tags": [
+        "brute force",
+        "probabilities"
+      ],
+      "description_chars": 1892,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 1,
+        "2": 13
+      },
+      "incorrect_languages": {
+        "2": 6
+      }
+    },
+    {
+      "row_index": 2206,
+      "name": "1231_E. Middle-Out",
+      "source": 2,
+      "cf_contest_id": 1231,
+      "cf_index": "E",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ],
+      "description_chars": 2623,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 181,
+        "3": 5,
+        "4": 17
+      },
+      "incorrect_languages": {
+        "2": 160,
+        "1": 1,
+        "4": 8,
+        "3": 7
+      }
+    },
+    {
+      "row_index": 2207,
+      "name": "1252_H. Twin Buildings",
+      "source": 2,
+      "cf_contest_id": 1252,
+      "cf_index": "H",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "greedy",
+        "implementation"
+      ],
+      "description_chars": 2234,
+      "public_examples": 3,
+      "correct_languages": {},
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2208,
+      "name": "1276_A. As Simple as One and Two",
+      "source": 2,
+      "cf_contest_id": 1276,
+      "cf_index": "A",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "dp",
+        "greedy"
+      ],
+      "description_chars": 2790,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 109,
+        "3": 291,
+        "4": 100,
+        "1": 6
+      },
+      "incorrect_languages": {
+        "3": 118,
+        "2": 99,
+        "4": 96
+      }
+    },
+    {
+      "row_index": 2209,
+      "name": "1296_B. Food Buying",
+      "source": 2,
+      "cf_contest_id": 1296,
+      "cf_index": "B",
+      "cf_rating": 900,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 1398,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 1331,
+        "4": 224,
+        "2": 222,
+        "1": 36
+      },
+      "incorrect_languages": {
+        "4": 178,
+        "2": 197,
+        "3": 185,
+        "1": 7
+      }
+    },
+    {
+      "row_index": 2300,
+      "name": "1009_D. Relatively Prime Graph",
+      "source": 2,
+      "cf_contest_id": 1009,
+      "cf_index": "D",
+      "cf_rating": 1700,
+      "cf_tags": [
+        "brute force",
+        "constructive algorithms",
+        "graphs",
+        "greedy",
+        "math"
+      ],
+      "description_chars": 1402,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 77,
+        "4": 142,
+        "3": 64,
+        "1": 20
+      },
+      "incorrect_languages": {
+        "4": 165,
+        "1": 28,
+        "3": 88,
+        "2": 233
+      }
+    },
+    {
+      "row_index": 2301,
+      "name": "1032_A. Kitchen Utensils",
+      "source": 2,
+      "cf_contest_id": 1032,
+      "cf_index": "A",
+      "cf_rating": 900,
+      "cf_tags": [],
+      "description_chars": 2265,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 451,
+        "4": 146,
+        "2": 224,
+        "1": 13
+      },
+      "incorrect_languages": {
+        "3": 166,
+        "2": 196,
+        "4": 108,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 2302,
+      "name": "1054_G. New Road Network",
+      "source": 2,
+      "cf_contest_id": 1054,
+      "cf_index": "G",
+      "cf_rating": 3300,
+      "cf_tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "description_chars": 3162,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 87,
+        "4": 2
+      },
+      "incorrect_languages": {
+        "2": 179
+      }
+    },
+    {
+      "row_index": 2303,
+      "name": "1076_G. Array Game",
+      "source": 2,
+      "cf_contest_id": 1076,
+      "cf_index": "G",
+      "cf_rating": 3000,
+      "cf_tags": [
+        "data structures",
+        "games"
+      ],
+      "description_chars": 1967,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 162,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 210,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 2304,
+      "name": "1097_G. Vladislav and a Great Legend",
+      "source": 2,
+      "cf_contest_id": 1097,
+      "cf_index": "G",
+      "cf_rating": 3000,
+      "cf_tags": [
+        "combinatorics",
+        "dp",
+        "trees"
+      ],
+      "description_chars": 1608,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 151,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 167
+      }
+    },
+    {
+      "row_index": 2305,
+      "name": "1118_F2. Tree Cutting (Hard Version)",
+      "source": 2,
+      "cf_contest_id": 1118,
+      "cf_index": "F2",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "combinatorics",
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "description_chars": 2212,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 84,
+        "4": 4
+      },
+      "incorrect_languages": {
+        "2": 171,
+        "4": 2
+      }
+    },
+    {
+      "row_index": 2306,
+      "name": "1145_D. Pigeon d'Or",
+      "source": 2,
+      "cf_contest_id": 1145,
+      "cf_index": "D",
+      "cf_rating": 0,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1315,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 173,
+        "3": 90,
+        "1": 15,
+        "4": 42
+      },
+      "incorrect_languages": {
+        "2": 246,
+        "3": 184,
+        "4": 121,
+        "1": 56
+      }
+    },
+    {
+      "row_index": 2307,
+      "name": "1166_C. A Tale of Two Lands",
+      "source": 2,
+      "cf_contest_id": 1166,
+      "cf_index": "C",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "binary search",
+        "sortings",
+        "two pointers"
+      ],
+      "description_chars": 2437,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 204,
+        "2": 190,
+        "4": 158,
+        "1": 27
+      },
+      "incorrect_languages": {
+        "3": 173,
+        "2": 207,
+        "4": 201,
+        "1": 26
+      }
+    },
+    {
+      "row_index": 2308,
+      "name": "1185_A. Ropewalkers",
+      "source": 2,
+      "cf_contest_id": 1185,
+      "cf_index": "A",
+      "cf_rating": 800,
+      "cf_tags": [
+        "math"
+      ],
+      "description_chars": 2000,
+      "public_examples": 4,
+      "correct_languages": {
+        "3": 750,
+        "1": 53,
+        "2": 234,
+        "4": 233
+      },
+      "incorrect_languages": {
+        "3": 163,
+        "4": 151,
+        "2": 197,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 2309,
+      "name": "1203_E. Boxers",
+      "source": 2,
+      "cf_contest_id": 1203,
+      "cf_index": "E",
+      "cf_rating": 1500,
+      "cf_tags": [
+        "greedy",
+        "sortings"
+      ],
+      "description_chars": 1404,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 182,
+        "3": 363,
+        "4": 166,
+        "1": 29
+      },
+      "incorrect_languages": {
+        "2": 259,
+        "4": 204,
+        "3": 190,
+        "1": 29
+      }
+    },
+    {
+      "row_index": 2400,
+      "name": "equality",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2776,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 28
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2401,
+      "name": "knightmv",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1761,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 39
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2402,
+      "name": "pairing",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1939,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 19
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2403,
+      "name": "sreeni",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1754,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 5
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2404,
+      "name": "1006_F. Xor-Paths",
+      "source": 2,
+      "cf_contest_id": 1006,
+      "cf_index": "F",
+      "cf_rating": 2100,
+      "cf_tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "meet-in-the-middle"
+      ],
+      "description_chars": 1802,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 185,
+        "4": 75,
+        "3": 19,
+        "1": 3
+      },
+      "incorrect_languages": {
+        "2": 197,
+        "4": 80,
+        "3": 10,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 2405,
+      "name": "102_E. Vectors",
+      "source": 2,
+      "cf_contest_id": 102,
+      "cf_index": "E",
+      "cf_rating": 2000,
+      "cf_tags": [
+        "implementation",
+        "math"
+      ],
+      "description_chars": 871,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 83,
+        "4": 12
+      },
+      "incorrect_languages": {
+        "2": 195,
+        "4": 22
+      }
+    },
+    {
+      "row_index": 2406,
+      "name": "1051_E. Vasya and Big Integers",
+      "source": 2,
+      "cf_contest_id": 1051,
+      "cf_index": "E",
+      "cf_rating": 2600,
+      "cf_tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "hashing",
+        "strings"
+      ],
+      "description_chars": 1494,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 153,
+        "4": 13,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "4": 34,
+        "2": 320,
+        "3": 20,
+        "1": 3
+      }
+    },
+    {
+      "row_index": 2407,
+      "name": "1073_F. Choosing Two Paths",
+      "source": 2,
+      "cf_contest_id": 1073,
+      "cf_index": "F",
+      "cf_rating": 2500,
+      "cf_tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ],
+      "description_chars": 2480,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 146,
+        "3": 3,
+        "4": 2
+      },
+      "incorrect_languages": {
+        "2": 260,
+        "4": 11,
+        "3": 5
+      }
+    },
+    {
+      "row_index": 2408,
+      "name": "1095_F. Make It Connected",
+      "source": 2,
+      "cf_contest_id": 1095,
+      "cf_index": "F",
+      "cf_rating": 1900,
+      "cf_tags": [
+        "dsu",
+        "graphs",
+        "greedy"
+      ],
+      "description_chars": 1876,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 161,
+        "4": 113,
+        "3": 16,
+        "1": 13
+      },
+      "incorrect_languages": {
+        "2": 206,
+        "4": 168,
+        "3": 65,
+        "1": 15
+      }
+    },
+    {
+      "row_index": 2409,
+      "name": "1117_A. Best Subsegment",
+      "source": 2,
+      "cf_contest_id": 1117,
+      "cf_index": "A",
+      "cf_rating": 1100,
+      "cf_tags": [
+        "implementation",
+        "math"
+      ],
+      "description_chars": 701,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 413,
+        "2": 203,
+        "4": 181,
+        "1": 51
+      },
+      "incorrect_languages": {
+        "2": 202,
+        "1": 53,
+        "4": 182,
+        "3": 174
+      }
+    },
+    {
+      "row_index": 2500,
+      "name": "p02206 Prize",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 978,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 63,
+        "3": 4,
+        "4": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2501,
+      "name": "p02360 The Maximum Number of Overlaps",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 786,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 110,
+        "4": 3,
+        "3": 8
+      },
+      "incorrect_languages": {
+        "2": 40,
+        "4": 1,
+        "0": 17,
+        "3": 3
+      }
+    },
+    {
+      "row_index": 2502,
+      "name": "chefa",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 918,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 38
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2503,
+      "name": "devperf",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2039,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2504,
+      "name": "insm06",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 728,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2505,
+      "name": "newsch",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 3111,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 13
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2506,
+      "name": "sad",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2564,
+      "public_examples": 3,
+      "correct_languages": {
+        "1": 17
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2507,
+      "name": "ynoutput",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1376,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 2
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2508,
+      "name": "1023_G. Pisces",
+      "source": 2,
+      "cf_contest_id": 1023,
+      "cf_index": "G",
+      "cf_rating": 3400,
+      "cf_tags": [
+        "data structures",
+        "flows",
+        "trees"
+      ],
+      "description_chars": 2686,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 33,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 85,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 2509,
+      "name": "1045_B. Space Isaac",
+      "source": 2,
+      "cf_contest_id": 1045,
+      "cf_index": "B",
+      "cf_rating": 2400,
+      "cf_tags": [
+        "hashing",
+        "number theory"
+      ],
+      "description_chars": 1860,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 94,
+        "3": 1,
+        "4": 3
+      },
+      "incorrect_languages": {
+        "2": 99,
+        "4": 7
+      }
+    },
+    {
+      "row_index": 2600,
+      "name": "p01752 Prowler",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2642,
+      "public_examples": 5,
+      "correct_languages": {
+        "2": 107,
+        "3": 2
+      },
+      "incorrect_languages": {
+        "2": 88
+      }
+    },
+    {
+      "row_index": 2601,
+      "name": "p01892 SNS",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1866,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 2,
+        "2": 59,
+        "4": 2
+      },
+      "incorrect_languages": {
+        "2": 39,
+        "0": 9,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 2602,
+      "name": "p02029 Chisaki and Picnic",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2348,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 16,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 11
+      }
+    },
+    {
+      "row_index": 2603,
+      "name": "p02171 Ukunichia Query",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2033,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 7
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2604,
+      "name": "p02312 Intersection of a Circle and a Polygon",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1159,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 3,
+        "2": 66,
+        "1": 1
+      },
+      "incorrect_languages": {
+        "2": 85,
+        "1": 3
+      }
+    },
+    {
+      "row_index": 2605,
+      "name": "p02460 Map: Delete",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 994,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 36,
+        "4": 19,
+        "2": 137
+      },
+      "incorrect_languages": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 2606,
+      "name": "ai04",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1794,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 2
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2607,
+      "name": "chefstlt",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2299,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 47
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2608,
+      "name": "dream",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1819,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2609,
+      "name": "johny",
+      "source": 1,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2298,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 48
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2700,
+      "name": "p01024 Sum of Last Digits",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 501,
+      "public_examples": 5,
+      "correct_languages": {
+        "2": 20
+      },
+      "incorrect_languages": {
+        "2": 3
+      }
+    },
+    {
+      "row_index": 2701,
+      "name": "p01156 Hyper Rock-Scissors-Paper",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1550,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 49,
+        "4": 10
+      },
+      "incorrect_languages": {
+        "2": 49,
+        "0": 23,
+        "4": 9
+      }
+    },
+    {
+      "row_index": 2702,
+      "name": "p01295 Champernowne Constant",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 700,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 10,
+        "2": 100,
+        "1": 2,
+        "3": 2
+      },
+      "incorrect_languages": {
+        "2": 151,
+        "4": 28,
+        "0": 8,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 2703,
+      "name": "p01464 Sunny Graph",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1589,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 10
+      },
+      "incorrect_languages": {
+        "2": 3
+      }
+    },
+    {
+      "row_index": 2704,
+      "name": "p01624 Ononokomachi's Edit War",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 5152,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 27,
+        "3": 4,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 87,
+        "4": 1,
+        "0": 5,
+        "3": 3
+      }
+    },
+    {
+      "row_index": 2705,
+      "name": "p01776 Do You Divide It?",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2200,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 7
+      },
+      "incorrect_languages": {
+        "2": 1
+      }
+    },
+    {
+      "row_index": 2706,
+      "name": "p01910 Card Game",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1208,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 26,
+        "4": 3
+      },
+      "incorrect_languages": {
+        "2": 33,
+        "4": 19,
+        "0": 4
+      }
+    },
+    {
+      "row_index": 2707,
+      "name": "p02049 The Genome Database of All Space Life Returns",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2760,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 6
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2708,
+      "name": "p02191 Range Count Query",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 580,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 81,
+        "3": 1,
+        "4": 3
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 2709,
+      "name": "p02345 Range Minimum Query (RMQ)",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 871,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 196,
+        "4": 102,
+        "3": 199,
+        "1": 11
+      },
+      "incorrect_languages": {
+        "2": 1309,
+        "3": 101,
+        "1": 48,
+        "4": 135,
+        "0": 207
+      }
+    },
+    {
+      "row_index": 2800,
+      "name": "p00503 Fish",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2740,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 196,
+        "3": 6,
+        "4": 7
+      },
+      "incorrect_languages": {
+        "2": 107,
+        "4": 2,
+        "0": 9,
+        "3": 5
+      }
+    },
+    {
+      "row_index": 2801,
+      "name": "p00687 Unable Count",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1914,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 92,
+        "3": 7,
+        "4": 14,
+        "1": 5
+      },
+      "incorrect_languages": {
+        "2": 117,
+        "0": 40,
+        "3": 4,
+        "4": 20,
+        "1": 6
+      }
+    },
+    {
+      "row_index": 2802,
+      "name": "p00829 Leaky Cryptography",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 3737,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 147,
+        "4": 14,
+        "1": 2,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "0": 7,
+        "2": 37,
+        "4": 4,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 2803,
+      "name": "p00960 Making Perimeter of the Convex Hull Shortest",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1971,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 5
+      },
+      "incorrect_languages": {
+        "2": 9
+      }
+    },
+    {
+      "row_index": 2804,
+      "name": "p01093 Selection of Participants of an Experiment",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1607,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 199,
+        "3": 87,
+        "4": 61,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "2": 166,
+        "0": 72,
+        "3": 14,
+        "4": 15
+      }
+    },
+    {
+      "row_index": 2805,
+      "name": "p01229 Enegy Transporter",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2771,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 41,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 34,
+        "0": 7,
+        "4": 2
+      }
+    },
+    {
+      "row_index": 2806,
+      "name": "p01363 Alice and Bomb",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 3381,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 20
+      },
+      "incorrect_languages": {
+        "2": 50
+      }
+    },
+    {
+      "row_index": 2807,
+      "name": "p01545 House Moving",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1481,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 182,
+        "3": 11,
+        "4": 5,
+        "1": 1
+      },
+      "incorrect_languages": {
+        "2": 223,
+        "0": 17,
+        "3": 1,
+        "4": 8,
+        "1": 1
+      }
+    },
+    {
+      "row_index": 2808,
+      "name": "p01701 North North West",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1723,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 157,
+        "4": 15,
+        "1": 7,
+        "3": 10
+      },
+      "incorrect_languages": {
+        "2": 246,
+        "4": 22,
+        "3": 6,
+        "0": 20,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 2809,
+      "name": "p01845 Curry Making",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 3510,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 198,
+        "3": 37,
+        "4": 23,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "2": 89,
+        "3": 3,
+        "4": 3,
+        "1": 2,
+        "0": 18
+      }
+    },
+    {
+      "row_index": 2900,
+      "name": "p03840 AtCoder Grand Contest 008 - Tetromino Tiling",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1180,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 200,
+        "3": 149,
+        "4": 45,
+        "1": 6
+      },
+      "incorrect_languages": {
+        "2": 3435,
+        "3": 393,
+        "0": 334,
+        "4": 150,
+        "1": 25
+      }
+    },
+    {
+      "row_index": 2901,
+      "name": "p04007 AtCoder Grand Contest 004 - AND Grid",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2239,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 199,
+        "4": 35,
+        "3": 46,
+        "1": 6
+      },
+      "incorrect_languages": {
+        "2": 824,
+        "3": 20,
+        "0": 57,
+        "4": 20,
+        "1": 10
+      }
+    },
+    {
+      "row_index": 2902,
+      "name": "p00093 Leap Year",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 682,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 197,
+        "4": 88,
+        "1": 21,
+        "3": 42
+      },
+      "incorrect_languages": {
+        "0": 613,
+        "2": 994,
+        "4": 164,
+        "1": 24,
+        "3": 47
+      }
+    },
+    {
+      "row_index": 2903,
+      "name": "p00225 Kobutanukitsuneko",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1461,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 145,
+        "3": 5,
+        "4": 23,
+        "1": 3
+      },
+      "incorrect_languages": {
+        "2": 490,
+        "0": 99,
+        "4": 114,
+        "1": 29,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 2904,
+      "name": "p00387 Party Dress",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 973,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 95,
+        "4": 9,
+        "3": 10
+      },
+      "incorrect_languages": {
+        "4": 3,
+        "0": 3,
+        "2": 3,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 2905,
+      "name": "p00603 Riffle Shuffle",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2197,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 70,
+        "4": 10,
+        "3": 4,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "3": 3,
+        "2": 14,
+        "0": 11,
+        "4": 5
+      }
+    },
+    {
+      "row_index": 2906,
+      "name": "p00740 Next Mayor",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 2544,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 17,
+        "4": 117,
+        "2": 194,
+        "3": 56
+      },
+      "incorrect_languages": {
+        "3": 22,
+        "2": 113,
+        "4": 34,
+        "0": 75
+      }
+    },
+    {
+      "row_index": 2907,
+      "name": "p00879 Chemist's Math",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 5640,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 24,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 41,
+        "0": 3,
+        "4": 3
+      }
+    },
+    {
+      "row_index": 2908,
+      "name": "p01010 Light Source",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 3132,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 4
+      },
+      "incorrect_languages": {
+        "2": 33
+      }
+    },
+    {
+      "row_index": 2909,
+      "name": "p01142 Karakuri Doll",
+      "source": 6,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 9388,
+      "public_examples": 1,
+      "correct_languages": {
+        "2": 56,
+        "4": 3,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 69,
+        "4": 7,
+        "0": 15
+      }
+    },
+    {
+      "row_index": 3200,
+      "name": "our-coach-and-messi",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1258,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 18
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3201,
+      "name": "ranking-4",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1289,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3202,
+      "name": "snack-ruiner",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1953,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3203,
+      "name": "tic-tac-toe-alphabets",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 815,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 41
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3204,
+      "name": "p02558 AtCoder Library Practice Contest - Disjoint Set Union",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 554,
+      "public_examples": 1,
+      "correct_languages": {
+        "4": 46,
+        "3": 171,
+        "2": 2
+      },
+      "incorrect_languages": {
+        "3": 53,
+        "0": 50,
+        "2": 649,
+        "4": 11
+      }
+    },
+    {
+      "row_index": 3205,
+      "name": "p02689 AtCoder Beginner Contest 166 - Peaks",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 989,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 183,
+        "4": 200,
+        "3": 200,
+        "1": 13
+      },
+      "incorrect_languages": {
+        "2": 5323,
+        "3": 4015,
+        "0": 1226,
+        "4": 581,
+        "1": 4
+      }
+    },
+    {
+      "row_index": 3206,
+      "name": "p02818 AtCoder Beginner Contest 149 - Greedy Takahashi",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 732,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 200,
+        "4": 200,
+        "1": 15,
+        "2": 198
+      },
+      "incorrect_languages": {
+        "3": 2746,
+        "0": 1501,
+        "2": 5016,
+        "4": 559,
+        "1": 17
+      }
+    },
+    {
+      "row_index": 3207,
+      "name": "p02954 AtCoder Beginner Contest 136 - Gathering Children",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1243,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 191,
+        "4": 200,
+        "3": 198,
+        "1": 15
+      },
+      "incorrect_languages": {
+        "4": 256,
+        "2": 2653,
+        "0": 862,
+        "3": 2073,
+        "1": 10
+      }
+    },
+    {
+      "row_index": 3208,
+      "name": "p03090 AtCoder Grand Contest 032 - Balanced Neighbors",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 845,
+      "public_examples": 1,
+      "correct_languages": {
+        "3": 199,
+        "4": 75,
+        "2": 200,
+        "1": 7
+      },
+      "incorrect_languages": {
+        "3": 275,
+        "2": 995,
+        "0": 132,
+        "4": 50,
+        "1": 5
+      }
+    },
+    {
+      "row_index": 3209,
+      "name": "p03235 AtCoder Grand Contest 028 - High Elements",
+      "source": 5,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [
+        ""
+      ],
+      "description_chars": 1316,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 148,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "4": 3,
+        "2": 192,
+        "0": 3,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 3400,
+      "name": "960_G. Bandit Blues",
+      "source": 2,
+      "cf_contest_id": 960,
+      "cf_index": "G",
+      "cf_rating": 2900,
+      "cf_tags": [
+        "combinatorics",
+        "dp",
+        "fft",
+        "math"
+      ],
+      "description_chars": 1592,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 199,
+        "4": 2
+      },
+      "incorrect_languages": {
+        "2": 178,
+        "4": 1
+      }
+    },
+    {
+      "row_index": 3401,
+      "name": "988_D. Points and Powers of Two",
+      "source": 2,
+      "cf_contest_id": 988,
+      "cf_index": "D",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "brute force",
+        "math"
+      ],
+      "description_chars": 1489,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 182,
+        "3": 125,
+        "4": 162,
+        "1": 31
+      },
+      "incorrect_languages": {
+        "4": 209,
+        "2": 226,
+        "3": 149,
+        "1": 48
+      }
+    },
+    {
+      "row_index": 3402,
+      "name": "amazing-race-3",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1840,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 2
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3403,
+      "name": "candy-1",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1893,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 3
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3404,
+      "name": "defuse-the-bomb-3",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1071,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 15
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3405,
+      "name": "game-of-thrones",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1322,
+      "public_examples": 0,
+      "correct_languages": {
+        "1": 27
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3406,
+      "name": "kth-shortest-path",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1696,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 2
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3407,
+      "name": "monk-and-iq",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2265,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 1
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3408,
+      "name": "passing-the-parcel",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 2513,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 10
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3409,
+      "name": "roy-and-counting-sorted-substrings-1",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 1439,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 31
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3500,
+      "name": "870_B. Maximum of Maximums of Minimums",
+      "source": 2,
+      "cf_contest_id": 870,
+      "cf_index": "B",
+      "cf_rating": 1200,
+      "cf_tags": [
+        "greedy"
+      ],
+      "description_chars": 1669,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 190,
+        "4": 144,
+        "3": 195,
+        "1": 20
+      },
+      "incorrect_languages": {
+        "2": 202,
+        "3": 167,
+        "4": 197,
+        "1": 25
+      }
+    },
+    {
+      "row_index": 3501,
+      "name": "897_A. Scarborough Fair",
+      "source": 2,
+      "cf_contest_id": 897,
+      "cf_index": "A",
+      "cf_rating": 800,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1398,
+      "public_examples": 2,
+      "correct_languages": {
+        "4": 214,
+        "3": 559,
+        "1": 76,
+        "2": 258
+      },
+      "incorrect_languages": {
+        "3": 126,
+        "2": 192,
+        "4": 83,
+        "1": 14
+      }
+    },
+    {
+      "row_index": 3502,
+      "name": "918_B. Radio Station",
+      "source": 2,
+      "cf_contest_id": 918,
+      "cf_index": "B",
+      "cf_rating": 900,
+      "cf_tags": [
+        "implementation",
+        "strings"
+      ],
+      "description_chars": 2359,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 234,
+        "2": 238,
+        "1": 98,
+        "4": 212
+      },
+      "incorrect_languages": {
+        "3": 116,
+        "4": 104,
+        "2": 195,
+        "1": 15
+      }
+    },
+    {
+      "row_index": 3503,
+      "name": "940_B. Our Tanya is Crying Out Loud",
+      "source": 2,
+      "cf_contest_id": 940,
+      "cf_index": "B",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "dp",
+        "greedy"
+      ],
+      "description_chars": 1286,
+      "public_examples": 3,
+      "correct_languages": {
+        "4": 164,
+        "2": 193,
+        "3": 221,
+        "1": 38
+      },
+      "incorrect_languages": {
+        "2": 198,
+        "1": 45,
+        "3": 169,
+        "4": 174
+      }
+    },
+    {
+      "row_index": 3504,
+      "name": "967_E. Big Secret",
+      "source": 2,
+      "cf_contest_id": 967,
+      "cf_index": "E",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "description_chars": 2039,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 92,
+        "4": 5
+      },
+      "incorrect_languages": {
+        "2": 99
+      }
+    },
+    {
+      "row_index": 3505,
+      "name": "993_E. Nikita and Order Statistics",
+      "source": 2,
+      "cf_contest_id": 993,
+      "cf_index": "E",
+      "cf_rating": 2300,
+      "cf_tags": [
+        "chinese remainder theorem",
+        "fft",
+        "math"
+      ],
+      "description_chars": 960,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 193,
+        "4": 17,
+        "3": 1
+      },
+      "incorrect_languages": {
+        "2": 265,
+        "4": 5,
+        "3": 1
+      }
+    },
+    {
+      "row_index": 3506,
+      "name": "atul-and-multiplication-2",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 826,
+      "public_examples": 0,
+      "correct_languages": {
+        "1": 38
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3507,
+      "name": "choclate-weight",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 808,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 18
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3508,
+      "name": "dummy-4",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 836,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 5
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3509,
+      "name": "guess-the-triangle",
+      "source": 3,
+      "cf_contest_id": 0,
+      "cf_index": "",
+      "cf_rating": 0,
+      "cf_tags": [],
+      "description_chars": 653,
+      "public_examples": 1,
+      "correct_languages": {
+        "1": 31
+      },
+      "incorrect_languages": {}
+    },
+    {
+      "row_index": 3600,
+      "name": "774_F. Pens And Days Of Week",
+      "source": 2,
+      "cf_contest_id": 774,
+      "cf_index": "F",
+      "cf_rating": 2700,
+      "cf_tags": [
+        "*special",
+        "binary search",
+        "number theory"
+      ],
+      "description_chars": 2592,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 23,
+        "3": 1,
+        "4": 1
+      },
+      "incorrect_languages": {
+        "2": 57,
+        "3": 3
+      }
+    },
+    {
+      "row_index": 3601,
+      "name": "799_F. Beautiful fountains rows",
+      "source": 2,
+      "cf_contest_id": 799,
+      "cf_index": "F",
+      "cf_rating": 3500,
+      "cf_tags": [
+        "data structures"
+      ],
+      "description_chars": 1631,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 134,
+        "4": 4
+      },
+      "incorrect_languages": {
+        "4": 13,
+        "2": 180
+      }
+    },
+    {
+      "row_index": 3602,
+      "name": "81_A. Plug-in",
+      "source": 2,
+      "cf_contest_id": 81,
+      "cf_index": "A",
+      "cf_rating": 1400,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1557,
+      "public_examples": 3,
+      "correct_languages": {
+        "1": 119,
+        "2": 210,
+        "4": 209,
+        "3": 132
+      },
+      "incorrect_languages": {
+        "1": 66,
+        "3": 132,
+        "2": 198,
+        "4": 176
+      }
+    },
+    {
+      "row_index": 3603,
+      "name": "845_D. Driving Test",
+      "source": 2,
+      "cf_contest_id": 845,
+      "cf_index": "D",
+      "cf_rating": 1800,
+      "cf_tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "description_chars": 3194,
+      "public_examples": 3,
+      "correct_languages": {
+        "4": 93,
+        "2": 180,
+        "3": 23,
+        "1": 12
+      },
+      "incorrect_languages": {
+        "4": 196,
+        "3": 74,
+        "2": 240,
+        "1": 45
+      }
+    },
+    {
+      "row_index": 3604,
+      "name": "865_F. Egg Roulette",
+      "source": 2,
+      "cf_contest_id": 865,
+      "cf_index": "F",
+      "cf_rating": 3300,
+      "cf_tags": [
+        "bitmasks",
+        "brute force",
+        "divide and conquer",
+        "math",
+        "meet-in-the-middle"
+      ],
+      "description_chars": 2325,
+      "public_examples": 3,
+      "correct_languages": {
+        "2": 14
+      },
+      "incorrect_languages": {
+        "2": 14
+      }
+    },
+    {
+      "row_index": 3605,
+      "name": "892_A. Greed",
+      "source": 2,
+      "cf_contest_id": 892,
+      "cf_index": "A",
+      "cf_rating": 900,
+      "cf_tags": [
+        "greedy",
+        "implementation"
+      ],
+      "description_chars": 996,
+      "public_examples": 4,
+      "correct_languages": {
+        "2": 201,
+        "4": 185,
+        "1": 88,
+        "3": 499
+      },
+      "incorrect_languages": {
+        "2": 200,
+        "4": 183,
+        "3": 137,
+        "1": 21
+      }
+    },
+    {
+      "row_index": 3606,
+      "name": "914_A. Perfect Squares",
+      "source": 2,
+      "cf_contest_id": 914,
+      "cf_index": "A",
+      "cf_rating": 900,
+      "cf_tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ],
+      "description_chars": 823,
+      "public_examples": 2,
+      "correct_languages": {
+        "3": 437,
+        "2": 103,
+        "4": 100,
+        "1": 91
+      },
+      "incorrect_languages": {
+        "3": 99,
+        "4": 111,
+        "2": 101,
+        "1": 59
+      }
+    },
+    {
+      "row_index": 3607,
+      "name": "936_C. Lock Puzzle",
+      "source": 2,
+      "cf_contest_id": 936,
+      "cf_index": "C",
+      "cf_rating": 2300,
+      "cf_tags": [
+        "constructive algorithms",
+        "implementation",
+        "strings"
+      ],
+      "description_chars": 1870,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 254,
+        "4": 23,
+        "3": 18,
+        "1": 4
+      },
+      "incorrect_languages": {
+        "2": 286,
+        "4": 33,
+        "1": 6,
+        "3": 30
+      }
+    },
+    {
+      "row_index": 3608,
+      "name": "962_A. Equator",
+      "source": 2,
+      "cf_contest_id": 962,
+      "cf_index": "A",
+      "cf_rating": 1300,
+      "cf_tags": [
+        "implementation"
+      ],
+      "description_chars": 1381,
+      "public_examples": 2,
+      "correct_languages": {
+        "2": 208,
+        "3": 457,
+        "1": 60,
+        "4": 209
+      },
+      "incorrect_languages": {
+        "1": 47,
+        "4": 173,
+        "3": 161,
+        "2": 197
+      }
+    },
+    {
+      "row_index": 3609,
+      "name": "98_B. Help King",
+      "source": 2,
+      "cf_contest_id": 98,
+      "cf_index": "B",
+      "cf_rating": 2200,
+      "cf_tags": [
+        "implementation",
+        "probabilities",
+        "trees"
+      ],
+      "description_chars": 2283,
+      "public_examples": 3,
+      "correct_languages": {
+        "4": 17,
+        "1": 8,
+        "3": 8,
+        "2": 18
+      },
+      "incorrect_languages": {
+        "4": 124,
+        "2": 215,
+        "3": 7,
+        "1": 31
+      }
+    }
+  ]
+}
