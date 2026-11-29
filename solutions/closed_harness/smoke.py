@@ -43,6 +43,32 @@ def main() -> None:
             [{"role": "system", "content": "old"}, {"role": "user", "content": "task"}], 20)
         assert "template" in capture.messages[0]["content"]
         assert capture.messages[1]["content"] == "task"
+        from role_agents import RoleClient
+
+        class RoleCapture:
+            def __init__(self):
+                self.prompts = []
+                self.responses = [
+                    '{"mechanism":"граница","trigger":"x=0","constraints":"x>=0","skills":["arithmetic"]}',
+                    '{"candidates":[{"input":"1\\n","rationale":"граница"}]}',
+                    '{"candidates":[{"input":"0\\n","rationale":"исправлено"}]}',
+                ]
+
+            def complete(self, messages, max_tokens):
+                self.prompts.append(messages)
+                return Completion(self.responses.pop(0), {}, None, 0.0)
+
+        roles = RoleCapture()
+        client_roles = RoleClient(roles, root / "role_raw", "probe")
+        first = client_roles.complete([{"role": "system", "content": "base"},
+                                       {"role": "user", "content": "task"}], 1000)
+        assert "arithmetic" in roles.prompts[1][0]["content"]
+        client_roles.complete([{"role": "system", "content": "base"},
+                               {"role": "user", "content": "task"},
+                               {"role": "assistant", "content": first.content},
+                               {"role": "user", "content": "локально одинаковый вывод"}], 1000)
+        assert "локально одинаковый вывод" in roles.prompts[2][1]["content"]
+        assert len(client_roles.requests) == 3
         for invalid in (True, 200_000):
             template = {"candidates": [{"template": {"prefix": "", "repeat": "0123456789",
                                                     "count": invalid, "suffix": ""}}]}

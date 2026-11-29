@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 import os
@@ -24,6 +25,7 @@ from agent import CountertestAgent, SYSTEM_PROMPT as LEGACY_SYSTEM_PROMPT  # noq
 from api import ApiSettings, Completion, DEFAULT_ENDPOINT, DEFAULT_MODEL, OpenAIChatClient  # noqa: E402
 from core import BaselineError, CandidateCheck, ProgramRunner, load_target  # noqa: E402
 from prompting import MAX_INPUT_BYTES, SYSTEM_PROMPT, PromptedClient  # noqa: E402
+from role_agents import ANALYST_PROMPT, REPAIR_PROMPT, RoleClient  # noqa: E402
 
 
 CPP_FLAGS = ("-std=c++17", "-O2", "-pipe", "-fmax-errors=3")
@@ -115,7 +117,7 @@ def task_dirs(source: Path, destination: Path) -> dict[int, Path]:
     return found
 
 
-def model_client(replay: Path | None, pair: str):
+def model_client(replay: Path | None, pair: str, attempts: int = 2):
     if replay is not None:
         path = replay / f"{pair}.txt"
         return ReplayClient(path.read_text(encoding="utf-8")) if path.is_file() else None
@@ -125,7 +127,7 @@ def model_client(replay: Path | None, pair: str):
         key = token_file.read_text(encoding="utf-8").strip()
     if not key:
         raise BaselineError("Ключ API организаторов не найден в HACK_TOKEN или локальном хранилище")
-    return OpenAIChatClient(ApiSettings(DEFAULT_ENDPOINT, DEFAULT_MODEL, key, 30.0, 2))
+    return OpenAIChatClient(ApiSettings(DEFAULT_ENDPOINT, DEFAULT_MODEL, key, 30.0, attempts))
 
 
 def load_token() -> None:
@@ -141,32 +143,48 @@ def worker(args) -> int:
     replay = Path(args.replay_dir) if args.replay_dir else None
     os.environ["PYTHONINTMAXSTRDIGITS"] = "0"
     os.environ["LANG"] = "C.UTF-8"
-    runner = ContestRunner(run_dir / "cache", args.python, args.compiler)
     summary = {}
-    for wrong in range(1, 6):
+    def search_pair(wrong: int) -> tuple[str, str]:
         pair = f"{args.task}-{wrong}"
         try:
             target = load_target(root, args.task, wrong)
-            client = model_client(replay, pair)
+            client = model_client(replay, pair, 1 if args.prompt_mode == "roles" else 2)
             if client is None:
-                summary[pair] = "no_replay_response"
-                continue
-            if args.prompt_mode == "template":
+                return pair, "no_replay_response"
+            if args.prompt_mode == "roles":
+                client = RoleClient(client, run_dir / "raw_model", pair, replay=replay is not None)
+            elif args.prompt_mode == "template":
                 client = PromptedClient(client, run_dir / "raw_model", pair)
-            prompt = SYSTEM_PROMPT if args.prompt_mode == "template" else LEGACY_SYSTEM_PROMPT
+            prompt = (SYSTEM_PROMPT + ANALYST_PROMPT + REPAIR_PROMPT
+                      if args.prompt_mode == "roles" else
+                      SYSTEM_PROMPT if args.prompt_mode == "template" else LEGACY_SYSTEM_PROMPT)
+            runner = ContestRunner(run_dir / f"cache_{pair}", args.python, args.compiler)
             agent = CountertestAgent(client, runner, run_dir / "model_runs",
                                      run_dir / "countertests", {"endpoint": DEFAULT_ENDPOINT,
                                      "model": DEFAULT_MODEL, "replay": replay is not None,
                                      "prompt_mode": args.prompt_mode,
                                      "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest()},
                                      max_candidates_per_call=8,
-                                     max_input_bytes=MAX_INPUT_BYTES if args.prompt_mode == "template" else 4096,
+                                     max_input_bytes=MAX_INPUT_BYTES if args.prompt_mode != "direct" else 4096,
                                      confirmations=2, max_completion_tokens=2048)
-            result = agent.search(target, rounds=1)
-            summary[pair] = result.status
+            result = agent.search(target, rounds=2 if args.prompt_mode == "roles" else 1)
+            return pair, result.status
         except (BaselineError, OSError, ValueError, subprocess.TimeoutExpired) as error:
-            summary[pair] = f"error:{type(error).__name__}"
-        (run_dir / "task-status.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+            return pair, f"error:{type(error).__name__}"
+    if args.prompt_mode == "roles":
+        with ThreadPoolExecutor(max_workers=args.parallel_pairs) as pool:
+            futures = [pool.submit(search_pair, wrong) for wrong in range(1, 6)]
+            for future in as_completed(futures):
+                pair, status = future.result()
+                summary[pair] = status
+                (run_dir / "task-status.json").write_text(
+                    json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    else:
+        for wrong in range(1, 6):
+            pair, status = search_pair(wrong)
+            summary[pair] = status
+            (run_dir / "task-status.json").write_text(
+                json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     return 0
 
 
@@ -206,12 +224,15 @@ def main(argv=None) -> int:
     parser.add_argument("--client", type=Path, default=Path("client.py"),
                         help="Выданный организаторами client.py (по умолчанию ./client.py)")
     parser.add_argument("--replay-dir", type=Path, help="Локальные ответы модели <пара>.txt для проверки без API")
-    parser.add_argument("--prompt-mode", choices=("template", "direct"), default="template")
+    parser.add_argument("--prompt-mode", choices=("roles", "template", "direct"), default="roles")
+    parser.add_argument("--parallel-pairs", type=int, default=3)
     parser.add_argument("--python", default=sys.executable)
     parser.add_argument("--compiler", default=shutil.which("g++"))
     parser.add_argument("client_args", nargs=argparse.REMAINDER,
                         help="При необходимости: аргументы после -- с {archive}")
     args = parser.parse_args(argv)
+    if not 1 <= args.parallel_pairs <= 5:
+        parser.error("--parallel-pairs должен быть от 1 до 5")
     client_args = args.client_args[1:] if args.client_args[:1] == ["--"] else args.client_args
     client_args = client_args or ["submit", "{archive}", "--key", "{key}"]
     if not args.client.is_file() or "{archive}" not in client_args:
@@ -240,7 +261,7 @@ def main(argv=None) -> int:
             command = [args.python, "-B", str(Path(__file__).resolve()), "_worker",
                        "--root", str(folders[task].parent), "--task", str(task),
                        "--run-dir", str(task_dir), "--python", args.python]
-            command += ["--prompt-mode", args.prompt_mode]
+            command += ["--prompt-mode", args.prompt_mode, "--parallel-pairs", str(args.parallel_pairs)]
             if args.compiler:
                 command += ["--compiler", args.compiler]
             if args.replay_dir:
@@ -296,7 +317,8 @@ def worker_main(argv) -> int:
     parser.add_argument("--python", required=True)
     parser.add_argument("--compiler")
     parser.add_argument("--replay-dir")
-    parser.add_argument("--prompt-mode", choices=("template", "direct"), required=True)
+    parser.add_argument("--prompt-mode", choices=("roles", "template", "direct"), required=True)
+    parser.add_argument("--parallel-pairs", type=int, required=True)
     return worker(parser.parse_args(argv))
 
 
