@@ -25,6 +25,30 @@ def main() -> None:
         parser.error("Для --live-model нужен --official-client")
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary)
+        sys.path.insert(0, str(HERE.parents[1] / "solutions" / "llm_baseline"))
+        from api import Completion
+        from prompting import MAX_INPUT_BYTES, SYSTEM_PROMPT, PromptedClient, expand_response
+
+        for line in SYSTEM_PROMPT.splitlines():
+            if line.startswith('{"candidates":'):
+                json.loads(line)
+
+        class CaptureClient:
+            def complete(self, messages, max_tokens):
+                self.messages = messages
+                return Completion('{"candidates":[]}', {}, None, 0.0)
+
+        capture = CaptureClient()
+        PromptedClient(capture, root / "raw", "probe").complete(
+            [{"role": "system", "content": "old"}, {"role": "user", "content": "task"}], 20)
+        assert "template" in capture.messages[0]["content"]
+        assert capture.messages[1]["content"] == "task"
+        for invalid in (True, 200_000):
+            template = {"candidates": [{"template": {"prefix": "", "repeat": "0123456789",
+                                                    "count": invalid, "suffix": ""}}]}
+            expanded = json.loads(expand_response(json.dumps(template)))
+            if invalid is True or 10 * invalid > MAX_INPUT_BYTES:
+                assert "input" not in expanded["candidates"][0]
         for number in (1, 2):
             task = root / "materials" / str(number)
             task.mkdir(parents=True)
@@ -54,7 +78,9 @@ def main() -> None:
             "with zipfile.ZipFile(sys.argv[2]) as z:\n"
             "    assert 1 <= len(z.namelist()) <= 2\n"
             "    assert all(n in ('1-1.in', '2-1.in', '3-1.in') for n in z.namelist())\n"
-            "    assert all(z.read(n) == b'1\\n' for n in z.namelist())\n"
+            "    assert all(z.read(n) == b'1\\n' or "
+            "(n == '1-1.in' and z.read(n) == b'1' + b'0' * 5000 + b'\\n') "
+            "for n in z.namelist())\n"
             "Path(__file__).with_suffix('.receipt').write_text(json.dumps({'called': True}))\n",
             encoding="utf-8",
         )
@@ -62,6 +88,7 @@ def main() -> None:
         for label, source, selected, count in (
             ("archive", archive_path, [], 2),
             ("single_dir", root / "materials" / "1", ["--task", "1"], 1),
+            ("direct", root / "materials" / "1", ["--prompt-mode", "direct"], 1),
         ):
             receipt = client.with_suffix(".receipt")
             receipt.unlink(missing_ok=True)
@@ -76,8 +103,30 @@ def main() -> None:
             assert json.loads(receipt.read_text(encoding="utf-8"))["called"]
             if label == "single_dir":
                 single_archive_hash = output["archive_sha256"]
+            if label == "direct":
+                assert output["archive_sha256"] == single_archive_hash
             print(json.dumps({"smoke": label, "archive_entries": count,
                               "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
+
+        template_replay = root / "template_replay"
+        template_replay.mkdir()
+        template = {"candidates": [{"template": {"prefix": "1", "repeat": "0",
+                                                "count": 5000, "suffix": "\n"},
+                                    "rationale": "Граничное большое целое"}]}
+        (template_replay / "1-1.txt").write_text(json.dumps(template), encoding="utf-8")
+        receipt.unlink(missing_ok=True)
+        command = [sys.executable, "-B", str(HERE / "run.py"), "--input",
+                   str(root / "materials" / "1"), "--client", str(client),
+                   "--replay-dir", str(template_replay)]
+        result = subprocess.run(command, text=True, capture_output=True, timeout=30, check=False)
+        if result.returncode:
+            raise RuntimeError(f"template smoke failed: {result.stderr[-1000:]}")
+        output = json.loads(result.stdout)
+        assert output["candidates"] == 1 and receipt.is_file()
+        with zipfile.ZipFile(output["archive"]) as generated:
+            assert generated.read("1-1.in") == b"1" + b"0" * 5000 + b"\n"
+        print(json.dumps({"smoke": "template", "input_bytes": 5002,
+                          "client_called": True, "elapsed_seconds": output["elapsed_seconds"]}))
 
         if shutil.which("g++"):
             task = root / "materials" / "3"
