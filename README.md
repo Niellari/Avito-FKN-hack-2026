@@ -114,7 +114,7 @@
 
 | Решение | Закрыто пар | Проверено | Первичный артефакт |
 |---|---:|---|---|
-| `baseline` | 31 / 50 | локальное расхождение + официальное принятие | [`progress.json`](baseline/results/progress.json) |
+| `baseline` | 50 / 50 | локальное расхождение + официальное принятие | [`progress.json`](baseline/results/progress.json) |
 
 Дата снимка платформы: 28 ноября 2026 года, 08:25 UTC. Актуальный статус можно получить командой `python contest.py progress`, а сохранить без повторной отправки — `python contest.py snapshot`.
 
